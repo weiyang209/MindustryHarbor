@@ -8,6 +8,17 @@
 |---|---|---|---|---|
 | Mindustry v160.7 | Harbor 0.31.0 | Docker Linux/amd64 | 受迷雾限制的结构化战报和局部地图 | 独立引擎重放，0～1 连续奖励 |
 
+## 选择运行方式
+
+| 目的 | 入口 | 是否调用模型 |
+|---|---|---|
+| 验收题包和标准解 | `python tools/oracle.py eval` | 否 |
+| 复核九局历史得分和分项 | `python tools/replay.py all --details` | 否 |
+| 检查原生客户端与游戏的连接 | `python tools/evaluate.py --profile kimi --smoke` | 否，使用本地测试回复 |
+| 用自己的 API 重新评测 | [模型接入与复核说明](RUN_MODELS.md) | 仅显式指定 `--live` 时调用 |
+
+[九局索引](replays/index.json)记录实际模型名、客户端版本、回合数、游戏指令数、分数和校验值。可以不持有原模型的访问权限，直接用游戏引擎复核结果。重新调用模型将产生新的决策和成绩。
+
 ## 快速验证
 
 从官方战役中盘开始跑一局标准解。需要 Python 3.12、Git、Docker 和 Compose 插件。首次运行需联网安装依赖、拉取相应的公开镜像。游戏推进与判分期间容器断网。以下命令不调用任何付费模型，无需密钥。
@@ -98,4 +109,4 @@ harbor run -p eval_tasks/stronghold-mobilization -a oracle -n 1 -k 1 --max-retri
 - [eval_tasks/](eval_tasks/) 和 [train_tasks/](train_tasks/) 提供完整 Harbor 任务。每题都有 `task.toml`、题面、环境、独立测试和标准解。
 - [Eval 引擎源码](eval_tasks/stronghold-mobilization/environment/engine/) 与 [训练题引擎源码](src/) 包含观测裁剪、事件推进、指令校验和判分逻辑。每题的玩家客户端在 `environment/Client.java`。
 - [docker/](docker/) 记录 Hugging Face 上的 23 个镜像及其内容摘要。只运行一题时使用一个共享玩家镜像和该题的引擎、判分镜像。
-- [tools/](tools/) 提供标准解验收和源码复编译检查。已打包的游戏运行时可直接使用，常规运行不需要安装 Java。
+- [tools/](tools/) 提供标准解验收、模型评测、指令重放和源码复编译检查。已打包的游戏运行时可直接使用，常规运行不需要安装 Java。

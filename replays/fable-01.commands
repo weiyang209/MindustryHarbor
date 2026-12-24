@@ -1,0 +1,367 @@
+help
+look
+view 380 495
+view 400 490
+view 420 490
+inspect 382 493
+inspect 385 493
+inspect 391 493
+inspect 394 493
+inspect 381 491
+inspect 383 491
+inspect 384 491
+inspect 386 491
+inspect 390 491
+inspect 392 491
+inspect 393 491
+inspect 395 491
+inspect 382 488
+inspect 385 488
+inspect 391 488
+inspect 394 488
+inspect 380 492
+inspect 381 492
+inspect 382 492
+inspect 383 492
+inspect 384 492
+inspect 385 492
+inspect 386 492
+inspect 387 492
+inspect 388 492
+inspect 389 492
+inspect 390 492
+inspect 391 492
+inspect 392 492
+inspect 393 492
+inspect 394 492
+inspect 395 492
+inspect 396 492
+inspect 380 491
+inspect 381 491
+inspect 382 491
+inspect 383 491
+inspect 384 491
+inspect 385 491
+inspect 386 491
+inspect 387 491
+inspect 388 491
+inspect 389 491
+inspect 390 491
+inspect 391 491
+inspect 392 491
+inspect 393 491
+inspect 394 491
+inspect 395 491
+inspect 396 491
+inspect 380 490
+inspect 381 490
+inspect 382 490
+inspect 383 490
+inspect 384 490
+inspect 385 490
+inspect 386 490
+inspect 387 490
+inspect 388 490
+inspect 389 490
+inspect 390 490
+inspect 391 490
+inspect 392 490
+inspect 393 490
+inspect 394 490
+inspect 395 490
+inspect 396 490
+inspect 380 489
+inspect 381 489
+inspect 382 489
+inspect 383 489
+inspect 384 489
+inspect 385 489
+inspect 386 489
+inspect 387 489
+inspect 388 489
+inspect 389 489
+inspect 390 489
+inspect 391 489
+inspect 392 489
+inspect 393 489
+inspect 394 489
+inspect 395 489
+inspect 396 489
+inspect 401 486
+inspect 402 486
+inspect 403 486
+inspect 403 478
+inspect 403 477
+inspect 403 479
+inspect 385 486
+inspect 394 486
+inspect 395 486
+inspect 404 473
+inspect 405 473
+inspect 407 473
+inspect 407 470
+inspect 384 496
+inspect 381 496
+inspect 407 474
+inspect 406 473
+view 450 400
+view 350 400
+view 500 350
+view 300 350
+view 430 450
+view 330 450
+inspect 412 501
+inspect 415 488
+inspect 404 487
+inspect 411 487
+inspect 411 494
+inspect 405 502
+inspect 415 502
+inspect 390 496
+view 425 486
+inspect 430 473
+inspect 398 492
+inspect 398 489
+inspect 382 501
+inspect 383 501
+inspect 385 501
+inspect 380 501
+inspect 383 508
+inspect 387 509
+inspect 387 511
+inspect 389 510
+inspect 385 510
+inspect 391 514
+inspect 394 515
+inspect 387 515
+step [{"op":"fly","x":398,"y":492},{"op":"build","block":"duct","x":381,"y":490,"rot":3},{"op":"build","block":"duct","x":383,"y":490,"rot":3},{"op":"build","block":"duct","x":384,"y":490,"rot":3},{"op":"build","block":"duct","x":386,"y":490,"rot":3},{"op":"build","block":"duct","x":390,"y":490,"rot":3},{"op":"build","block":"duct","x":392,"y":490,"rot":3},{"op":"build","block":"duct","x":393,"y":490,"rot":3},{"op":"build","block":"duct","x":395,"y":490,"rot":3},{"op":"build","block":"reinforced-conduit","x":401,"y":486,"rot":2},{"op":"build","block":"reinforced-conduit","x":403,"y":478,"rot":1}]
+view 395 478
+view 370 480
+view 425 478
+inspect 418 495
+inspect 429 484
+inspect 430 484
+inspect 431 484
+step [{"op":"build","block":"reinforced-conduit","x":401,"y":486,"rot":2},{"op":"build","block":"reinforced-conduit","x":403,"y":478,"rot":1},{"op":"fly","x":418,"y":495}]
+view 405 450
+view 340 460
+inspect 351 491
+inspect 351 493
+inspect 351 496
+inspect 351 498
+inspect 385 486
+inspect 394 486
+inspect 407 473
+inspect 403 478
+inspect 401 486
+step [{"op":"build","block":"turbine-condenser","x":430,"y":484,"rot":0}]
+inspect 430 484
+view 430 484
+inspect 412 501
+inspect 415 488
+inspect 430 484
+inspect 382 488
+inspect 415 497
+inspect 411 487
+view 345 500
+inspect 420 484
+inspect 420 487
+step [{"op":"build","block":"beam-node","x":420,"y":484,"rot":0},{"op":"build","block":"beam-node","x":420,"y":487,"rot":0},{"op":"move","units":[17],"x":414,"y":470}]
+inspect 340 498
+inspect 342 487
+view 414 470
+inspect 334 488
+inspect 334 491
+inspect 334 494
+view 382 530
+view 360 520
+inspect 353 491
+inspect 354 491
+inspect 356 491
+inspect 396 521
+inspect 398 520
+inspect 400 516
+inspect 402 516
+inspect 374 519
+inspect 374 522
+inspect 374 525
+inspect 380 520
+view 400 515
+view 405 470
+step [{"op":"fly","x":390,"y":495},{"op":"move","units":[1,2,3,4,5,7,8,9,10,11],"x":410,"y":478},{"op":"move","units":[12,13,14,15],"x":418,"y":478},{"op":"move","units":[6],"x":420,"y":478},{"op":"move","units":[16],"x":414,"y":480},{"op":"move","units":[17],"x":414,"y":472}]
+inspect 391 505
+inspect 389 496
+inspect 390 499
+step [{"op":"remove","x":381,"y":499},{"op":"remove","x":384,"y":496},{"op":"remove","x":381,"y":496},{"op":"build","block":"turbine-condenser","x":381,"y":496,"rot":0}]
+inspect 381 496
+inspect 384 499
+inspect 382 514
+step []
+inspect 407 470
+inspect 407 473
+inspect 403 473
+inspect 403 486
+inspect 385 486
+inspect 394 486
+inspect 385 488
+inspect 394 488
+inspect 382 488
+inspect 391 488
+inspect 381 496
+inspect 384 496
+inspect 384 499
+inspect 385 488
+step [{"op":"remove","x":384,"y":499},{"op":"move","units":[18],"x":410,"y":482}]
+view 414 472
+step [{"op":"move","units":[17],"x":414,"y":468},{"op":"move","units":[18],"x":412,"y":479},{"op":"move","units":[16],"x":414,"y":476},{"op":"move","units":[19],"x":414,"y":481}]
+view 414 468
+step [{"op":"move","units":[17],"x":412,"y":461}]
+view 412 461
+step []
+step []
+look
+view 420 470
+step [{"op":"move","units":[1,2,3,4,5,16,19],"x":420,"y":472},{"op":"move","units":[6,7,8,9,10,11,20],"x":422,"y":470},{"op":"move","units":[12,13,21],"x":425,"y":470},{"op":"move","units":[14,15],"x":422,"y":472},{"op":"move","units":[17],"x":410,"y":478}]
+step [{"op":"move","units":[1,6,7,9],"x":432,"y":438}]
+view 432 438
+inspect 451 425
+view 450 428
+view 440 415
+step [{"op":"move","units":[1,6,7,9],"x":464,"y":440},{"op":"move","units":[12,13,21],"x":437,"y":446},{"op":"move","units":[14,15,16,19],"x":438,"y":449},{"op":"move","units":[2,3,4,5,8,10,11,20],"x":434,"y":450}]
+view 464 440
+view 472 419
+view 430 455
+step [{"op":"move","units":[9],"x":480,"y":449},{"op":"move","units":[1],"x":441,"y":446}]
+view 480 449
+step [{"op":"move","units":[9],"x":474,"y":460},{"op":"move","units":[2,3,4,5,8,10,11,12,13,14,15,16,19,20,21],"x":449,"y":439}]
+view 474 460
+step [{"op":"attack","units":[2,3,4,5,8,10,11,12,13,14,15,16,19,20,21],"x":459,"y":428},{"op":"move","units":[9],"x":470,"y":470}]
+view 470 470
+view 459 420
+step [{"op":"move","units":[12],"x":443,"y":444},{"op":"attack","units":[2,3,4,5,8,10,11,13,14,15,16,20,21],"x":459,"y":420},{"op":"move","units":[9],"x":465,"y":455}]
+step [{"op":"move","units":[2,3,4,5,8,10,11,13,14,15,16,20,21],"x":458,"y":408},{"op":"move","units":[12],"x":416,"y":480},{"op":"move","units":[9],"x":460,"y":435}]
+view 458 408
+view 450 390
+step [{"op":"move","units":[2,3,4,5,8,10,11,13,14,15,16,20,21],"x":442,"y":386}]
+view 490 390
+view 500 400
+step [{"op":"move","units":[2,3,4,5,8,10,11,13,14,15,16,20,21],"x":506,"y":390}]
+step [{"op":"attack","units":[2,3,4,5,8,10,11,13,14,15,16,20,21],"x":519,"y":389}]
+step [{"op":"move","units":[3,8,10,11,13,14,15,16,20,21],"x":412,"y":478},{"op":"move","units":[2,4,5],"x":517,"y":390},{"op":"move","units":[9],"x":418,"y":480}]
+step [{"op":"move","units":[24,25,28,29],"x":412,"y":474},{"op":"move","units":[17,18,22,23,26,27,30],"x":414,"y":478},{"op":"move","units":[12],"x":417,"y":481}]
+step []
+step []
+step [{"op":"move","units":[3,8,10,11,13,14,15,16,20,24,25,28,29],"x":430,"y":464},{"op":"move","units":[9,17,22,23,26,27,30],"x":424,"y":469},{"op":"move","units":[12],"x":418,"y":480}]
+step [{"op":"move","units":[3,8,10,11,13,14,15,16,17,20,21,22,23,24,25,26,27,28,29,30],"x":404,"y":490},{"op":"move","units":[18],"x":408,"y":486}]
+step [{"op":"move","units":[3,8,10,11,13,14,15,16,17,18,20,21,22,23,24,25,26,27,28,29,30,31,32,33],"x":386,"y":506}]
+view 330 470
+view 360 440
+view 345 500
+view 517 389
+step [{"op":"move","units":[8,11,23,32],"x":318,"y":480}]
+view 370 505
+view 360 490
+view 365 520
+view 340 535
+step [{"op":"move","units":[3,8,10,11,13,14,15,16,17,18,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34],"x":445,"y":415}]
+view 435 396
+step [{"op":"attack","units":[3,8,10,11,13,14,15,16,17,18,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34],"x":435,"y":396}]
+step []
+view 419 405
+step [{"op":"move","units":[3,8,10,11,13,14,15,16,17,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34],"x":405,"y":385}]
+view 405 385
+step [{"op":"move","units":[8,10,11,17,20,23,27,32],"x":390,"y":368},{"op":"move","units":[3,13,14,15,16,21,22,24,25,26,28,29,30,31,33,34],"x":398,"y":370}]
+view 395 370
+step [{"op":"move","units":[8,10,11,17,20,23,27,32],"x":398,"y":348},{"op":"move","units":[3,13,14,15,16,21,22,24,25,26,28,29,30,31,33,34],"x":398,"y":358}]
+step [{"op":"attack","units":[3,10,13,14,15,16,21,22,23,24,25,26,28,29,30,31,33,34],"x":390,"y":335},{"op":"move","units":[8,17,27],"x":402,"y":362}]
+step [{"op":"attack","units":[3,10,13,14,15,16,21,22,23,24,25,26,28,29,30,31,33,34],"x":390,"y":330},{"op":"move","units":[8,17,27],"x":404,"y":366}]
+step [{"op":"attack","units":[3,10,13,14,15,16,21,22,23,24,25,26,28,29,30,31,33,34],"x":390,"y":324},{"op":"move","units":[8,17,27],"x":404,"y":366}]
+step [{"op":"attack","units":[3,14,16,21,24,25,26,28,29,30,31,33,34],"x":390,"y":317},{"op":"move","units":[8,13,17,27],"x":404,"y":352}]
+step [{"op":"attack","units":[3,16,21,25,26,28,29,30,31],"x":390,"y":317},{"op":"move","units":[13,14,34],"x":404,"y":352},{"op":"move","units":[35,36,37,38,39],"x":405,"y":380}]
+step [{"op":"attack","units":[3,16,21,25,26,28,29,30,31],"x":390,"y":312}]
+view 390 310
+step [{"op":"attack","units":[3,25,26,28,29,30,31],"x":393,"y":305},{"op":"move","units":[21],"x":404,"y":352}]
+step [{"op":"move","units":[17],"x":395,"y":285},{"op":"move","units":[8],"x":405,"y":275},{"op":"move","units":[13,14,21,27,34],"x":406,"y":368},{"op":"move","units":[35,36,37,38,39],"x":406,"y":372}]
+view 388 342
+step [{"op":"move","units":[35,38],"x":407,"y":318},{"op":"move","units":[37,39],"x":405,"y":317},{"op":"move","units":[36],"x":405,"y":315},{"op":"move","units":[40,41,42],"x":405,"y":380}]
+step []
+inspect 390 312
+inspect 389 312
+inspect 393 305
+inspect 390 309
+inspect 388 305
+inspect 395 301
+inspect 393 300
+inspect 400 300
+step [{"op":"move","units":[36],"x":409,"y":335}]
+inspect 405 318
+inspect 404 315
+inspect 402 313
+inspect 400 311
+inspect 398 309
+inspect 396 307
+inspect 394 306
+inspect 392 306
+inspect 391 305
+inspect 394 309
+inspect 395 312
+inspect 396 314
+step [{"op":"move","units":[39],"x":409,"y":336},{"op":"move","units":[41],"x":406,"y":320}]
+step []
+step [{"op":"move","units":[35,38,41],"x":398,"y":290},{"op":"move","units":[43,44,45],"x":405,"y":380}]
+inspect 374 308
+view 376 305
+step [{"op":"move","units":[38,41],"x":402,"y":348},{"op":"move","units":[43,44,45],"x":402,"y":348}]
+inspect 377 308
+inspect 379 308
+inspect 381 308
+inspect 383 308
+inspect 385 308
+inspect 380 306
+inspect 380 310
+inspect 372 292
+inspect 373 292
+inspect 374 294
+inspect 373 290
+step [{"op":"move","units":[36,38,41],"x":380,"y":309},{"op":"move","units":[40,42],"x":383,"y":314},{"op":"move","units":[43,44,45],"x":392,"y":330}]
+step []
+view 380 305
+step [{"op":"move","units":[36,38,41],"x":372,"y":288},{"op":"move","units":[40,42],"x":388,"y":291},{"op":"move","units":[43,44,45],"x":385,"y":310},{"op":"move","units":[46,47],"x":405,"y":380}]
+view 372 287
+view 350 290
+view 355 275
+view 368 285
+view 368 285
+view 360 290
+step [{"op":"move","units":[40,42],"x":350,"y":286},{"op":"move","units":[44],"x":352,"y":300},{"op":"move","units":[43,45],"x":372,"y":300},{"op":"move","units":[46,47],"x":400,"y":350}]
+inspect 335 296
+inspect 343 308
+view 350 300
+step [{"op":"attack","units":[43,44,45],"x":335,"y":296},{"op":"move","units":[46,47],"x":400,"y":350},{"op":"move","units":[48],"x":405,"y":380}]
+step [{"op":"attack","units":[43,46,47,48,49],"x":335,"y":296},{"op":"attack","units":[13,14,21,27,34],"x":335,"y":296}]
+view 350 300
+view 350 300
+step [{"op":"move","units":[46,47,48,49,13,21,34],"x":349,"y":303}]
+step [{"op":"move","units":[46,13,21,34,48,49],"x":346,"y":300}]
+help
+view 340 300
+view 340 300
+step [{"op":"attack","units":[46,48,49,50,51],"x":335,"y":296}]
+step [{"op":"move","units":[48,49,50,51],"x":350,"y":301}]
+step [{"op":"move","units":[49],"x":350,"y":301},{"op":"move","units":[50,51],"x":350,"y":301},{"op":"rally","fx":389,"fy":510,"x":385,"y":325}]
+step []
+step [{"op":"attack","units":[49],"x":335,"y":296},{"op":"move","units":[50,51],"x":350,"y":301},{"op":"move","units":[52],"x":350,"y":301}]
+inspect 330 288
+inspect 330 311
+inspect 343 308
+step []
+view 517 389
+step [{"op":"move","units":[2,4,5,52],"x":372,"y":315},{"op":"rally","fx":389,"fy":510,"x":372,"y":315}]
+step []
+step []
+step []
+step []
+step [{"op":"move","units":[52,2,4,5],"x":351,"y":301}]
+step [{"op":"move","units":[2,4,5],"x":349,"y":301}]
+step []
+step []

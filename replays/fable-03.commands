@@ -1,0 +1,481 @@
+look
+help
+view 388 490
+view 407 480
+inspect 382 493
+inspect 381 491
+inspect 383 491
+inspect 384 491
+inspect 385 488
+inspect 386 491
+inspect 385 493
+inspect 390 491
+inspect 391 488
+inspect 392 491
+inspect 393 491
+inspect 391 493
+inspect 394 488
+inspect 395 491
+inspect 394 493
+inspect 382 488
+inspect 381 490
+inspect 383 490
+inspect 384 490
+inspect 386 490
+inspect 390 490
+inspect 392 490
+inspect 393 490
+inspect 395 490
+inspect 401 486
+inspect 403 478
+inspect 406 473
+inspect 407 473
+inspect 407 470
+inspect 394 486
+inspect 403 486
+inspect 403 473
+inspect 405 473
+inspect 402 486
+inspect 399 486
+inspect 395 486
+inspect 389 486
+inspect 385 486
+inspect 394 487
+inspect 385 487
+view 400 520
+view 430 485
+view 382 545
+inspect 403 477
+inspect 403 479
+inspect 403 480
+inspect 404 473
+inspect 412 501
+inspect 415 488
+inspect 415 497
+inspect 411 487
+inspect 411 494
+inspect 415 502
+inspect 415 504
+inspect 385 505
+inspect 389 496
+inspect 397 488
+inspect 430 484
+inspect 430 485
+inspect 404 487
+inspect 411 494
+inspect 415 499
+inspect 380 520
+inspect 374 525
+view 395 535
+view 450 490
+view 470 450
+view 365 550
+step [{"op":"fly","x":405,"y":484},{"op":"build","block":"duct","x":381,"y":490,"rot":3},{"op":"build","block":"duct","x":383,"y":490,"rot":3},{"op":"build","block":"duct","x":384,"y":490,"rot":3},{"op":"build","block":"duct","x":386,"y":490,"rot":3},{"op":"build","block":"duct","x":390,"y":490,"rot":3},{"op":"build","block":"duct","x":392,"y":490,"rot":3},{"op":"build","block":"duct","x":393,"y":490,"rot":3},{"op":"build","block":"duct","x":395,"y":490,"rot":3},{"op":"build","block":"reinforced-conduit","x":403,"y":478,"rot":1},{"op":"build","block":"reinforced-conduit","x":401,"y":486,"rot":2},{"op":"build","block":"turbine-condenser","x":430,"y":484,"rot":0}]
+inspect 381 490
+inspect 395 490
+inspect 385 488
+inspect 394 488
+inspect 382 488
+inspect 391 488
+inspect 375 505
+inspect 379 488
+inspect 389 488
+inspect 397 488
+inspect 415 504
+inspect 404 470
+inspect 411 484
+inspect 421 484
+step [{"op":"build","block":"reinforced-conduit","x":403,"y":478,"rot":1},{"op":"build","block":"reinforced-conduit","x":401,"y":486,"rot":2},{"op":"build","block":"turbine-condenser","x":430,"y":484,"rot":0},{"op":"build","block":"beam-node","x":421,"y":484,"rot":0},{"op":"build","block":"beam-node","x":411,"y":484,"rot":0},{"op":"move","units":[16],"x":455,"y":490},{"op":"move","units":[17],"x":378,"y":535}]
+view 455 490
+view 379 533
+inspect 430 484
+inspect 421 484
+inspect 411 484
+inspect 403 478
+inspect 401 486
+inspect 381 496
+inspect 384 496
+inspect 384 499
+inspect 407 470
+inspect 407 473
+inspect 412 501
+inspect 382 514
+step [{"op":"remove","x":407,"y":470},{"op":"build","block":"turbine-condenser","x":407,"y":470,"rot":0},{"op":"remove","x":381,"y":496},{"op":"build","block":"turbine-condenser","x":381,"y":496,"rot":0},{"op":"move","units":[16],"x":480,"y":470},{"op":"move","units":[17],"x":371,"y":537},{"op":"move","units":[12],"x":379,"y":528},{"op":"move","units":[14,15],"x":383,"y":528}]
+inspect 407 473
+inspect 394 488
+inspect 385 488
+inspect 403 486
+inspect 385 486
+inspect 384 496
+view 480 470
+view 371 537
+step [{"op":"move","units":[16],"x":476,"y":448},{"op":"move","units":[17],"x":377,"y":534}]
+view 476 448
+inspect 407 473
+inspect 385 488
+inspect 394 488
+inspect 381 499
+inspect 384 499
+inspect 407 470
+inspect 381 496
+inspect 384 496
+inspect 430 484
+inspect 412 501
+inspect 415 488
+inspect 382 488
+inspect 391 488
+inspect 409 473
+inspect 415 486
+inspect 415 482
+inspect 415 476
+inspect 413 473
+inspect 412 473
+inspect 412 474
+inspect 411 473
+inspect 410 473
+inspect 415 490
+inspect 413 488
+inspect 409 475
+inspect 407 475
+inspect 405 475
+view 470 450
+look
+step [{"op":"move","units":[16],"x":470,"y":436},{"op":"move","units":[13],"x":468,"y":468}]
+view 422 468
+view 478 432
+step [{"op":"move","units":[16],"x":475,"y":430},{"op":"move","units":[10,11],"x":424,"y":470},{"op":"move","units":[13],"x":440,"y":480}]
+view 475 430
+view 382 525
+inspect 374 530
+inspect 373 529
+inspect 375 531
+inspect 374 531
+inspect 376 530
+inspect 380 516
+inspect 380 520
+inspect 430 473
+inspect 374 519
+inspect 374 522
+step [{"op":"rally","fx":385,"fy":488,"x":387,"y":523},{"op":"rally","fx":394,"fy":488,"x":386,"y":524},{"op":"move","units":[10,11],"x":390,"y":520},{"op":"move","units":[13],"x":392,"y":516},{"op":"move","units":[18],"x":388,"y":520},{"op":"move","units":[17],"x":380,"y":531}]
+step [{"op":"rally","fx":394,"fy":488,"x":386,"y":524},{"op":"move","units":[20],"x":388,"y":522},{"op":"move","units":[19],"x":386,"y":521}]
+view 406 506
+view 380 528
+step [{"op":"move","units":[4],"x":386,"y":520}]
+inspect 400 516
+inspect 396 521
+inspect 391 505
+inspect 380 520
+inspect 387 509
+inspect 387 515
+inspect 394 515
+step []
+step []
+inspect 382 488
+inspect 385 488
+inspect 391 488
+inspect 394 488
+inspect 385 493
+inspect 382 493
+view 382 515
+inspect 407 473
+inspect 407 470
+inspect 384 496
+inspect 385 488
+inspect 394 488
+inspect 403 486
+inspect 385 486
+inspect 394 486
+inspect 415 485
+inspect 415 480
+inspect 415 475
+inspect 415 474
+inspect 415 473
+inspect 413 473
+inspect 411 473
+inspect 409 473
+inspect 409 474
+inspect 410 473
+inspect 414 490
+inspect 413 490
+inspect 412 490
+inspect 411 490
+inspect 410 490
+inspect 409 490
+inspect 408 490
+inspect 407 490
+inspect 407 489
+inspect 407 488
+inspect 407 487
+inspect 407 486
+inspect 407 485
+inspect 407 484
+inspect 407 483
+inspect 407 482
+inspect 407 481
+inspect 407 480
+inspect 407 479
+inspect 407 478
+inspect 407 477
+inspect 407 476
+inspect 407 475
+inspect 409 489
+inspect 409 488
+inspect 409 487
+inspect 409 486
+inspect 409 485
+inspect 409 484
+inspect 409 483
+inspect 409 482
+inspect 409 481
+inspect 409 480
+inspect 409 479
+inspect 409 478
+inspect 409 477
+inspect 409 476
+inspect 409 475
+inspect 408 475
+inspect 409 475
+inspect 410 475
+inspect 408 476
+inspect 408 477
+inspect 410 489
+inspect 410 488
+inspect 410 487
+inspect 410 486
+inspect 410 485
+inspect 410 484
+inspect 410 483
+inspect 410 482
+inspect 410 481
+inspect 410 480
+inspect 410 479
+inspect 410 478
+inspect 410 477
+inspect 410 476
+inspect 410 475
+inspect 406 475
+inspect 410 481
+inspect 411 481
+inspect 408 490
+inspect 410 490
+inspect 415 490
+inspect 408 490
+inspect 408 489
+inspect 408 488
+inspect 408 487
+inspect 408 486
+inspect 408 485
+inspect 408 484
+inspect 408 483
+inspect 408 482
+inspect 408 481
+inspect 408 480
+inspect 408 479
+inspect 408 478
+inspect 408 477
+inspect 408 476
+inspect 408 475
+inspect 411 481
+inspect 412 481
+inspect 413 481
+inspect 414 481
+inspect 415 481
+inspect 406 490
+inspect 406 489
+inspect 406 488
+inspect 406 487
+inspect 406 486
+inspect 406 485
+inspect 406 484
+inspect 406 483
+inspect 406 482
+inspect 406 481
+inspect 406 480
+inspect 406 479
+inspect 406 478
+inspect 406 477
+inspect 406 476
+inspect 406 475
+inspect 405 490
+inspect 405 489
+inspect 405 488
+inspect 405 487
+inspect 405 486
+inspect 405 485
+inspect 405 484
+inspect 405 483
+inspect 405 482
+inspect 405 481
+inspect 405 480
+inspect 405 479
+inspect 405 478
+inspect 405 477
+inspect 405 476
+inspect 405 475
+step [{"op":"remove","x":407,"y":470},{"op":"build","block":"vent-condenser","x":407,"y":470,"rot":0}]
+view 415 480
+view 425 470
+step [{"op":"rally","fx":385,"fy":488,"x":400,"y":492},{"op":"rally","fx":394,"fy":488,"x":400,"y":493},{"op":"move","units":[1,2,7,8],"x":406,"y":480},{"op":"move","units":[3,9,22],"x":416,"y":482},{"op":"move","units":[5,6],"x":423,"y":480},{"op":"move","units":[12,13,21],"x":402,"y":494},{"op":"move","units":[14,15],"x":398,"y":500},{"op":"move","units":[4,19,10,11,20],"x":394,"y":506},{"op":"move","units":[17,18],"x":396,"y":508}]
+inspect 394 488
+inspect 397 488
+inspect 397 496
+inspect 389 488
+inspect 389 496
+inspect 385 488
+inspect 407 473
+inspect 407 470
+inspect 385 493
+inspect 394 493
+inspect 379 496
+inspect 389 496
+inspect 390 496
+inspect 390 499
+inspect 375 496
+inspect 375 499
+inspect 395 505
+inspect 397 505
+inspect 404 487
+inspect 405 474
+inspect 404 474
+inspect 404 479
+inspect 411 487
+inspect 411 494
+inspect 415 497
+inspect 415 499
+inspect 385 505
+inspect 379 488
+inspect 370 505
+step [{"op":"move","units":[1,2,7,8],"x":401,"y":494},{"op":"move","units":[3,9,22],"x":401,"y":490},{"op":"move","units":[5,6],"x":404,"y":489},{"op":"move","units":[12],"x":398,"y":503},{"op":"move","units":[13],"x":392,"y":508},{"op":"move","units":[24,17,18],"x":388,"y":507}]
+step [{"op":"build","block":"beam-node","x":404,"y":487,"rot":0},{"op":"build","block":"beam-node","x":397,"y":496,"rot":0}]
+inspect 407 473
+inspect 407 470
+inspect 394 488
+inspect 385 488
+inspect 403 486
+inspect 385 486
+inspect 394 486
+inspect 363 0
+inspect 384 496
+inspect 381 499
+inspect 384 499
+inspect 374 519
+inspect 374 522
+inspect 374 525
+inspect 420 499
+inspect 421 497
+inspect 391 505
+inspect 400 516
+inspect 385 510
+inspect 389 510
+step [{"op":"remove","x":384,"y":496},{"op":"fly","x":382,"y":506}]
+step [{"op":"remove","x":374,"y":519},{"op":"remove","x":374,"y":522},{"op":"remove","x":374,"y":525},{"op":"move","units":[1,3,5,6,9,22],"x":412,"y":480}]
+view 435 478
+look
+step [{"op":"move","units":[1,3,5,6,9,22],"x":436,"y":474}]
+view 430 498
+view 455 485
+step [{"op":"move","units":[1,3,5,6,9,22],"x":470,"y":445}]
+step [{"op":"move","units":[1,3,5,6,9,22],"x":452,"y":466}]
+step [{"op":"move","units":[1,3,5,6,22],"x":412,"y":488}]
+step [{"op":"move","units":[23],"x":390,"y":440}]
+view 390 440
+view 420 435
+step [{"op":"move","units":[23],"x":340,"y":390}]
+view 340 390
+view 360 370
+step [{"op":"move","units":[23],"x":370,"y":350}]
+step [{"op":"move","units":[1,22,6],"x":402,"y":497}]
+step []
+view 420 463
+view 382 530
+step [{"op":"move","units":[3,5,27,31,28],"x":416,"y":472},{"op":"move","units":[21,26,29,25,30],"x":410,"y":478}]
+step [{"op":"move","units":[21,26,29,25,30],"x":420,"y":470},{"op":"move","units":[12,13,14,15,18,4,19],"x":412,"y":484},{"op":"move","units":[10,11,17,20,24],"x":410,"y":488},{"op":"move","units":[7,8],"x":412,"y":480},{"op":"move","units":[1,2,22],"x":400,"y":499}]
+step [{"op":"move","units":[21,26,29,25,30],"x":408,"y":486},{"op":"move","units":[3,27,28],"x":408,"y":480}]
+step [{"op":"move","units":[12,13,21,26,29],"x":392,"y":508},{"op":"move","units":[14,15,25,30],"x":390,"y":510},{"op":"move","units":[10,11,17,20,24],"x":396,"y":506},{"op":"move","units":[4,19,18],"x":394,"y":504},{"op":"move","units":[3,27,28],"x":392,"y":507},{"op":"move","units":[6,7,8],"x":392,"y":506},{"op":"move","units":[1,2],"x":390,"y":508}]
+inspect 397 496
+inspect 404 487
+inspect 397 488
+inspect 407 470
+inspect 407 473
+inspect 394 488
+inspect 385 488
+inspect 403 478
+inspect 411 487
+step [{"op":"fly","x":394,"y":499},{"op":"move","units":[12,13,21,26,29,32],"x":440,"y":482},{"op":"move","units":[14,15,25,30],"x":438,"y":484},{"op":"move","units":[3,4,19,27],"x":436,"y":486},{"op":"move","units":[10,11,17,20,24,7,8,28,6],"x":434,"y":488},{"op":"move","units":[18],"x":436,"y":486}]
+step [{"op":"build","block":"beam-node","x":404,"y":487,"rot":0},{"op":"build","block":"beam-node","x":397,"y":496,"rot":0},{"op":"move","units":[12,13,21,26,29,32],"x":456,"y":474},{"op":"move","units":[14,15,25,30],"x":454,"y":476},{"op":"move","units":[3,4,19,27],"x":452,"y":478},{"op":"move","units":[10,11,17,20,24,7,8,28,6],"x":450,"y":480},{"op":"move","units":[18],"x":454,"y":478}]
+step [{"op":"move","units":[12,13,21,26,29,32],"x":470,"y":452},{"op":"move","units":[14,15,25,30],"x":470,"y":455},{"op":"move","units":[3,4,19,27],"x":467,"y":455},{"op":"move","units":[10,11,17,20,24,7,8,28,6],"x":466,"y":457},{"op":"move","units":[18],"x":468,"y":454}]
+view 465 440
+view 470 425
+step [{"op":"move","units":[33],"x":417,"y":478},{"op":"move","units":[12,13,21,26,29,32],"x":470,"y":436},{"op":"move","units":[14,15,25,30],"x":471,"y":439},{"op":"move","units":[3,4,19,27],"x":467,"y":439},{"op":"move","units":[10,11,17,20,24,7,8,28,6],"x":468,"y":441},{"op":"move","units":[18],"x":469,"y":438}]
+step [{"op":"move","units":[12,13,21,26,29,32],"x":466,"y":431},{"op":"move","units":[14,15,25,30],"x":466,"y":434},{"op":"move","units":[3,4,19,27,10,11,17,20,24,7,8,28,6,18],"x":464,"y":432}]
+view 465 415
+view 480 400
+inspect 407 470
+inspect 407 473
+inspect 385 488
+inspect 394 488
+step [{"op":"fly","x":400,"y":492},{"op":"move","units":[12,13,21,26,29,32],"x":470,"y":412},{"op":"move","units":[14,15,25,30],"x":471,"y":415},{"op":"move","units":[3,4,19,27,10,17,20,24,7,28],"x":468,"y":416},{"op":"move","units":[6,8,18],"x":466,"y":418}]
+step [{"op":"build","block":"vent-condenser","x":407,"y":470,"rot":0},{"op":"move","units":[12,13,21,26,29,32],"x":470,"y":396},{"op":"move","units":[14,15,25,30],"x":471,"y":399},{"op":"move","units":[3,4,19,27,10,17,20,24,7,28],"x":468,"y":401},{"op":"move","units":[6,8,18],"x":466,"y":404}]
+view 470 390
+view 470 375
+step [{"op":"move","units":[12,13,21,26,29,32],"x":470,"y":376},{"op":"move","units":[14,15,25,30],"x":471,"y":379},{"op":"move","units":[3,4,19,27,10,17,20,24,7,28],"x":468,"y":381},{"op":"move","units":[6,8,18],"x":466,"y":384}]
+view 490 380
+view 478 360
+step [{"op":"move","units":[12,13,21,26,29,32],"x":508,"y":372},{"op":"move","units":[14,15,25,30],"x":494,"y":374},{"op":"move","units":[3,4,19,27,10,17,20,24,7,28],"x":488,"y":380},{"op":"move","units":[6,8,18],"x":484,"y":384}]
+view 519 389
+look
+step [{"op":"attack","units":[12,13,21,26,29,32],"x":519,"y":389},{"op":"move","units":[14,15,25,30],"x":514,"y":384},{"op":"move","units":[3,4,19,27,10,17,20,24,7,28],"x":512,"y":383},{"op":"move","units":[6,8,18],"x":508,"y":385}]
+view 519 389
+view 490 390
+view 450 390
+step [{"op":"move","units":[12,13,21,26,29,32],"x":440,"y":385},{"op":"move","units":[14,15,25,30],"x":450,"y":388},{"op":"move","units":[3,4,19,27,10,17,20,24,7,28],"x":460,"y":388},{"op":"move","units":[6,8,18],"x":512,"y":386}]
+step [{"op":"move","units":[12,13,21,26,29,32],"x":440,"y":375},{"op":"move","units":[14,15,25,30],"x":450,"y":382},{"op":"move","units":[3,4,19,27,10,17,20,24,7,28],"x":455,"y":385},{"op":"move","units":[6,8,18],"x":505,"y":386}]
+step [{"op":"attack","units":[12,13,21,26,29,32],"x":435,"y":375},{"op":"move","units":[14,15,25,30],"x":438,"y":382},{"op":"move","units":[3,4,19,27,10,17,20,24,7,28],"x":445,"y":390},{"op":"move","units":[6,8,18],"x":500,"y":386}]
+view 425 390
+view 400 390
+step [{"op":"move","units":[12,13,21,26,29,32],"x":415,"y":385},{"op":"move","units":[14,15,25,30],"x":420,"y":388},{"op":"move","units":[10,17,20,24,7,28],"x":430,"y":388},{"op":"move","units":[6,8,18],"x":497,"y":386}]
+view 470 365
+view 430 385
+view 410 385
+step [{"op":"move","units":[14,15,25,30],"x":405,"y":389},{"op":"move","units":[7,10,17,20,24,28],"x":408,"y":389},{"op":"move","units":[12,13,21,26,29,32],"x":420,"y":388},{"op":"move","units":[3,4,19,27],"x":415,"y":389}]
+view 390 390
+view 370 385
+view 500 370
+step [{"op":"move","units":[14,15,25,30],"x":375,"y":389},{"op":"move","units":[7,10,17,20,24,28],"x":380,"y":389},{"op":"move","units":[3,4,19,27],"x":400,"y":389},{"op":"move","units":[12,13,21,26,29,32],"x":405,"y":389},{"op":"move","units":[6,8,18],"x":516,"y":386}]
+step [{"op":"move","units":[14,15,25,30],"x":350,"y":389},{"op":"move","units":[7,10,17,20,24,28],"x":355,"y":389},{"op":"move","units":[3,4,19,27],"x":390,"y":392},{"op":"move","units":[12,13,21,26,29,32],"x":395,"y":398}]
+view 355 389
+view 345 389
+view 378 390
+step [{"op":"move","units":[7,10,17,20,24,28],"x":360,"y":365},{"op":"move","units":[14,15,25,30],"x":365,"y":375},{"op":"move","units":[3,4,19,27],"x":400,"y":395},{"op":"move","units":[12,13,21,26,29,32],"x":400,"y":400}]
+step [{"op":"move","units":[14,15,25,30],"x":372,"y":385},{"op":"move","units":[12,13,21,26,29,32],"x":372,"y":372},{"op":"move","units":[3,4,19,27],"x":380,"y":385}]
+step [{"op":"move","units":[12,13,21,26,29,32],"x":370,"y":368},{"op":"move","units":[3,4,19,27],"x":378,"y":376},{"op":"move","units":[15,25,30],"x":375,"y":380},{"op":"move","units":[14],"x":378,"y":388}]
+step [{"op":"attack","units":[12,21,26,29],"x":357,"y":359},{"op":"attack","units":[3,4,19,27],"x":357,"y":359},{"op":"move","units":[15,25,30],"x":362,"y":360},{"op":"move","units":[14],"x":372,"y":385}]
+step [{"op":"move","units":[12,21,3,4,19,27],"x":380,"y":382},{"op":"move","units":[36,37,40,35,39,33,34,38,41],"x":385,"y":405},{"op":"move","units":[14],"x":380,"y":386}]
+step [{"op":"move","units":[12],"x":348,"y":356},{"op":"move","units":[36,37,40,42],"x":385,"y":400},{"op":"move","units":[33,34,38,41],"x":388,"y":400},{"op":"move","units":[35,39],"x":400,"y":430}]
+step [{"op":"move","units":[12,21,3,4,19,27,14],"x":363,"y":357},{"op":"move","units":[36,37,40,42,35,39],"x":372,"y":385},{"op":"move","units":[33,34,38,41],"x":378,"y":390}]
+look
+view 357 353
+view 360 360
+help
+view 519 389
+view 516 386
+step [{"op":"move","units":[36,37,40,43],"x":371,"y":358},{"op":"move","units":[35,39,42],"x":374,"y":360},{"op":"move","units":[33,34,38,41],"x":377,"y":363},{"op":"move","units":[44],"x":382,"y":395},{"op":"rally","fx":394,"fy":488,"x":382,"y":400},{"op":"rally","fx":389,"fy":510,"x":384,"y":405},{"op":"rally","fx":385,"fy":488,"x":382,"y":402}]
+step [{"op":"move","units":[36,37,40],"x":371,"y":357},{"op":"move","units":[43],"x":371,"y":358},{"op":"move","units":[35,39,42],"x":378,"y":370},{"op":"move","units":[33,34,38,41],"x":381,"y":375},{"op":"move","units":[44],"x":385,"y":392}]
+step [{"op":"move","units":[36,37,40],"x":371,"y":357},{"op":"move","units":[43],"x":371,"y":358},{"op":"move","units":[35,39,42],"x":372,"y":358},{"op":"move","units":[33,34,38,41],"x":373,"y":360},{"op":"move","units":[44],"x":380,"y":382}]
+view 357 350
+view 365 340
+inspect 358 350
+inspect 359 350
+inspect 360 350
+inspect 361 350
+inspect 359 354
+inspect 360 356
+inspect 358 356
+inspect 357 356
+inspect 362 352
+inspect 361 347
+view 357 350
+view 357 350
+step [{"op":"attack","units":[33,36,37,38,42],"x":357,"y":353},{"op":"move","units":[43],"x":375,"y":359},{"op":"move","units":[44],"x":378,"y":366}]
+step [{"op":"attack","units":[43,44],"x":357,"y":353}]
+submit

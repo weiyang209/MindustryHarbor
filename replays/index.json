@@ -1,0 +1,137 @@
+{
+  "astra-01": {
+    "agent": "codex",
+    "version": "0.179.0",
+    "model": "gpt-6.3-astra",
+    "turns": 48,
+    "commands": 114,
+    "reward": "0.483355",
+    "sha256": {
+      "commands": "db682b108d23f26f2b5c4e92ca0d159781b0c279930a7cf4dfa698fd13c4c90e",
+      "frames": "3418c3bcebbed51cfd0cdcbdd9c0d595459ed4e9b101e65413401dd5e8f84d83",
+      "states": "60a934bc5eaa1ccda13bd1e22a2cd4faf5fbe9e41734ab793453b97d9ad649ea",
+      "final": "530095f3cb203e20a47d984e1fdb1e69627baf1464f06b1af8fd6681a2701704",
+      "breakdown.json": "b26c6ddd287c853a98bc6ce3a96ad0e4f404c92a09dd4524824eaf600d13d708"
+    }
+  },
+  "astra-02": {
+    "agent": "codex",
+    "version": "0.179.0",
+    "model": "gpt-6.3-astra",
+    "turns": 46,
+    "commands": 103,
+    "reward": "0.462217",
+    "sha256": {
+      "commands": "766ea0c0a17574ce523cb6c8ccac3acbdaa5145289a13f2b237c732dc1ce9819",
+      "frames": "050a6d7478014cc84592fd9c19fda16ed39ccdee39df64d2370a85085cea1bac",
+      "states": "d58e6743ffcf4411b0bfa2b542e4369377f8648ae5d1f14ded14205c29e515c3",
+      "final": "0026fef08f15eb8eb1396b2593afac1b2abad98ae4bcb8c62c79bbbb16d50c08",
+      "breakdown.json": "4587de6bbe097cece7bacfe610508b4b936a8b81aad130dc07d9227cbd60d857"
+    }
+  },
+  "astra-03": {
+    "agent": "codex",
+    "version": "0.179.0",
+    "model": "gpt-6.3-astra",
+    "turns": 37,
+    "commands": 117,
+    "reward": "0.463436",
+    "sha256": {
+      "commands": "176949beb71b0cbdeef5dedb54a5f1f8168e365f2d724420f12438313fae9f58",
+      "frames": "9fe50e42afe4207c4d90ca8ad13c957c09e606a7c4dbc8903e76845b30fb1505",
+      "states": "84ebc722940c444567a27c49c928edc490ee92c36f7288856a43b3b689da2552",
+      "final": "5fdb5d66966a5f540b22e0f0ddc9bf820578d6bf6a2dc559382bc24e180c03d8",
+      "breakdown.json": "d02e7c154d87fbf882d8fc03752408056a1a45c109f3e2e685f87ea00d164210"
+    }
+  },
+  "fable-01": {
+    "agent": "claude-code",
+    "version": "2.1.355",
+    "model": "claude-fable-5-2",
+    "turns": 138,
+    "commands": 367,
+    "reward": "0.540695",
+    "sha256": {
+      "commands": "2a71bef208a9da0afb4f3396e01eb4c9b9c5a69d341c5b5a22187badf789b41b",
+      "frames": "c7c87a4188b791c76085130d7f7060b55527a18ba36d214bd26a117ac062a0e4",
+      "states": "810cb7f60f4108106af917a178ebfbb3ada0e4226a67f75f0a96c758bc89dfdf",
+      "final": "f3bee6eecf1e2c542d0318780a37f56fbdbb71d04d181130aa4a58c607c3ec04",
+      "breakdown.json": "988432577ace43154671743430af75c878ba0a9cc434731cbfd9dc32d04c1312"
+    }
+  },
+  "fable-02": {
+    "agent": "claude-code",
+    "version": "2.1.355",
+    "model": "claude-fable-5-2",
+    "turns": 151,
+    "commands": 284,
+    "reward": "0.507283",
+    "sha256": {
+      "commands": "374e9a974b321cd5437778528d74dbc92a7f65e78078b4872f6999fdf5e43870",
+      "frames": "9eb99767f9434dc54ea6749aeeaa75ba684b90d1c68294bf91e755bd3ff56621",
+      "states": "9bc091742d7f87aafa2189c9c98f6dc3d3b0bb263eb45a9f0c5ba913df611155",
+      "final": "61f54890cf69b7f22f5b7a62e9f1822198275839f79a348ef580f3321e1d7bd1",
+      "breakdown.json": "767356f68d1ee2bd52c58b13775a90a71646e389ef906dcca0842a20af931d35"
+    }
+  },
+  "fable-03": {
+    "agent": "claude-code",
+    "version": "2.1.355",
+    "model": "claude-fable-5-2",
+    "turns": 141,
+    "commands": 481,
+    "reward": "0.488028",
+    "sha256": {
+      "commands": "ec14bf29f60c6e988e06ef9f50de4dc0999de221da179976b8ebf1261afae4a3",
+      "frames": "026380ea9e08c7cd918ac3c2535c5ef3187e77ec9e026b92f695d2b5f04f734b",
+      "states": "778bc4a205aaed8e7305361fbd4952bd93d9e682d99d7cdb35a16e842cad5e0a",
+      "final": "470e344c0f1a8cb0ded4c9ea09eff44e515e5c1dc04b933a33e014a6efaeaf58",
+      "breakdown.json": "caf04247e0bc1efde4bdbe42b446a6b911e3468ee05e5698a4623ee91631a478"
+    }
+  },
+  "kimi31-pro-01": {
+    "agent": "kimi-code",
+    "version": "2.10.2",
+    "model": "kimi-k3.1-pro",
+    "turns": 101,
+    "commands": 194,
+    "reward": "0.471387",
+    "sha256": {
+      "commands": "b99a09662a9667f22bcaf0f32fb2357a21d7b0d146d246562a1786356f1d5b20",
+      "frames": "93d2da782585b79761e11e00fb0b9bbed1f131d083f6691102ff6122a7f7bf1d",
+      "states": "ad9428b3960951112b94ef6b8f4e64d1ac85a2342ca46566b14bed8f4189c0d9",
+      "final": "71aaa244ef1ec91803fc2bfbc49f132b8f029cf871918098653f0909f4c561f1",
+      "breakdown.json": "f17a6332e58e5d86e9802280fdcf3c9e80fcf3c0bc6c465289e88046fb9e3f9c"
+    }
+  },
+  "kimi31-pro-02": {
+    "agent": "kimi-code",
+    "version": "2.10.2",
+    "model": "kimi-k3.1-pro",
+    "turns": 98,
+    "commands": 136,
+    "reward": "0.484338",
+    "sha256": {
+      "commands": "8fc61bc511f38a7938177d556245ca032270ae344e82e4cbccc3099b69423cf2",
+      "frames": "050f1556077f171dd2e9609dfbc044bfea3b35da821285d71254f594a79d63a5",
+      "states": "aa10b790627e81f98858751f206cc963fceb66f0fe6c231e8cb5bb7de68ba5b6",
+      "final": "75237b3c5048718773f43d9a9ba23cf3f66c6c0f750c8f6e9317d5d3e5c07987",
+      "breakdown.json": "632f509f0d286f106749306e4d8cd0ac9d27877fb62a3451210bd1686b8b68ae"
+    }
+  },
+  "kimi31-pro-03": {
+    "agent": "kimi-code",
+    "version": "2.10.2",
+    "model": "kimi-k3.1-pro",
+    "turns": 105,
+    "commands": 226,
+    "reward": "0.473373",
+    "sha256": {
+      "commands": "95348b96d0656785527b57d5b5adbb09fa0e07680f69a5d4492fc78631cedc75",
+      "frames": "e434a725d8ec6e5471b51c9e36b92b7e9734d9eb99a6c9314dbf3a4e198cbceb",
+      "states": "fc5ded25397624876c1bc642b7d38467353d27d11c0c9e86edf238e42e7e6acc",
+      "final": "b45b6ebfcd679568e3c2f76936b0f7708ffaf924957b05194d42fcc90fa81e22",
+      "breakdown.json": "dc5fef96f6089126a307fba37a6ed76de66e55fd21c27a93be6759872212c49f"
+    }
+  }
+}

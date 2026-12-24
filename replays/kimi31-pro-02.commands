@@ -1,0 +1,136 @@
+help
+look
+view 388 493
+view 405 474
+view 382 514
+inspect 381 491
+inspect 384 491
+inspect 407 473
+inspect 415 488
+inspect 404 487
+inspect 397 488
+inspect 403 477
+inspect 403 479
+step [{"op":"fly","x":400,"y":486},{"op":"build","block":"duct","x":381,"y":490,"rot":3},{"op":"build","block":"duct","x":383,"y":490,"rot":3},{"op":"build","block":"duct","x":384,"y":490,"rot":3},{"op":"build","block":"duct","x":386,"y":490,"rot":3},{"op":"build","block":"duct","x":390,"y":490,"rot":3},{"op":"build","block":"duct","x":392,"y":490,"rot":3},{"op":"build","block":"duct","x":393,"y":490,"rot":3},{"op":"build","block":"duct","x":395,"y":490,"rot":3},{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],"x":400,"y":480},{"op":"move","units":[16],"x":390,"y":465},{"op":"rally","fx":382,"fy":488,"x":404,"y":485}]
+view 430 490
+view 360 490
+view 400 450
+inspect 400 486
+inspect 407 470
+inspect 381 496
+step [{"op":"build","block":"reinforced-conduit","x":403,"y":478,"rot":1},{"op":"build","block":"reinforced-conduit","x":401,"y":486,"rot":2},{"op":"build","block":"beam-node","x":411,"y":485,"rot":0},{"op":"build","block":"beam-node","x":420,"y":485,"rot":0},{"op":"build","block":"radar","x":400,"y":460,"rot":0},{"op":"fly","x":414,"y":486},{"op":"rally","fx":391,"fy":488,"x":412,"y":485},{"op":"move","units":[16],"x":385,"y":465}]
+view 330 520
+view 440 510
+view 380 545
+inspect 430 485
+inspect 410 460
+inspect 340 498
+inspect 342 487
+inspect 412 501
+inspect 389 496
+inspect 411 487
+inspect 405 502
+inspect 397 505
+step [{"op":"build","block":"turbine-condenser","x":430,"y":485,"rot":0},{"op":"build","block":"radar","x":410,"y":460,"rot":0},{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],"x":395,"y":478},{"op":"rally","fx":385,"fy":488,"x":404,"y":485},{"op":"rally","fx":394,"fy":488,"x":412,"y":485}]
+look
+view 400 430
+inspect 410 460
+step [{"op":"build","block":"beam-node","x":410,"y":470,"rot":0},{"op":"fly","x":394,"y":496},{"op":"move","units":[17],"x":395,"y":478}]
+step [{"op":"remove","x":381,"y":499},{"op":"remove","x":384,"y":499},{"op":"remove","x":384,"y":496},{"op":"remove","x":381,"y":496},{"op":"remove","x":385,"y":510},{"op":"remove","x":389,"y":510}]
+view 450 450
+view 370 440
+inspect 407 473
+inspect 410 460
+inspect 403 486
+step []
+inspect 381 496
+inspect 384 496
+inspect 385 510
+inspect 389 510
+step [{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17],"x":418,"y":483},{"op":"rally","fx":382,"fy":488,"x":395,"y":478},{"op":"rally","fx":391,"fy":488,"x":395,"y":478}]
+step [{"op":"build","block":"turbine-condenser","x":381,"y":496,"rot":0},{"op":"move","units":[16],"x":400,"y":435}]
+step [{"op":"move","units":[16],"x":450,"y":440},{"op":"move","units":[1],"x":340,"y":440},{"op":"move","units":[2,3,4,5,6,7,8,9,10,11,12,13,14,15,17],"x":395,"y":465}]
+view 420 445
+inspect 415 470
+inspect 415 465
+step [{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,17],"x":415,"y":470}]
+step [{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,17],"x":415,"y":455}]
+inspect 415 488
+inspect 412 501
+inspect 381 496
+inspect 340 498
+inspect 342 487
+step [{"op":"fly","x":407,"y":486}]
+look
+step [{"op":"remove","x":407,"y":470}]
+step [{"op":"build","block":"turbine-condenser","x":407,"y":470,"rot":0},{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,17,18],"x":400,"y":497}]
+step [{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,17,18],"x":390,"y":510}]
+step [{"op":"move","units":[12],"x":450,"y":440},{"op":"move","units":[13],"x":415,"y":430},{"op":"move","units":[19],"x":390,"y":510}]
+step []
+step [{"op":"move","units":[20],"x":390,"y":510}]
+step [{"op":"move","units":[12],"x":450,"y":415},{"op":"fly","x":415,"y":455}]
+step [{"op":"build","block":"beam-node","x":415,"y":460,"rot":0},{"op":"build","block":"beam-node","x":415,"y":450,"rot":0},{"op":"build","block":"beam-node","x":415,"y":440,"rot":0},{"op":"build","block":"radar","x":415,"y":430,"rot":0},{"op":"move","units":[13],"x":360,"y":430}]
+step [{"op":"build","block":"beam-node","x":420,"y":440,"rot":0},{"op":"build","block":"radar","x":420,"y":430,"rot":0},{"op":"move","units":[13],"x":400,"y":430}]
+view 420 400
+view 380 430
+inspect 420 430
+inspect 420 440
+step [{"op":"build","block":"beam-node","x":430,"y":440,"rot":0},{"op":"build","block":"beam-node","x":430,"y":450,"rot":0},{"op":"build","block":"beam-node","x":430,"y":460,"rot":0},{"op":"build","block":"beam-node","x":420,"y":460,"rot":0},{"op":"build","block":"beam-node","x":420,"y":470,"rot":0},{"op":"move","units":[13],"x":395,"y":420},{"op":"move","units":[21,22],"x":390,"y":510}]
+step [{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,17,18,19,20,21,22],"x":395,"y":495},{"op":"move","units":[13],"x":385,"y":415}]
+step [{"op":"remove","x":407,"y":470},{"op":"move","units":[13],"x":360,"y":415}]
+step [{"op":"build","block":"vent-condenser","x":407,"y":470,"rot":0},{"op":"move","units":[13],"x":392,"y":410}]
+step [{"op":"move","units":[13],"x":395,"y":400}]
+view 395 390
+step [{"op":"move","units":[13],"x":350,"y":400}]
+step [{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,17,18,19,20,21,22,23],"x":420,"y":485},{"op":"move","units":[13],"x":395,"y":380}]
+step [{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,17,18,19,20,21,22,23,24],"x":400,"y":495},{"op":"move","units":[13],"x":360,"y":380}]
+step [{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,17,18,19,20,21,22,23],"x":385,"y":510},{"op":"move","units":[13],"x":330,"y":380}]
+step [{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,17,18,19,20,21,22,23],"x":450,"y":450}]
+step [{"op":"move","units":[25],"x":450,"y":450}]
+step [{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,17,18,19,20,21,22,23,25],"x":445,"y":440}]
+step [{"op":"attack","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,18,19,20,21,22,23,25],"x":459,"y":428}]
+step [{"op":"attack","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,18,19,20,21,22,23,25],"x":459,"y":420},{"op":"move","units":[26],"x":445,"y":440}]
+step [{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,18,19,20,21,22,23,25,26],"x":480,"y":400}]
+step [{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,18,19,20,21,22,23,25,26],"x":510,"y":380},{"op":"move","units":[27],"x":480,"y":400}]
+step [{"op":"attack","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,18,19,20,21,22,23,25,26],"x":519,"y":389},{"op":"move","units":[27],"x":510,"y":380}]
+step [{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,18,19,20,21,22,23,25,26,27],"x":380,"y":380}]
+step []
+step [{"op":"attack","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,18,19,20,21,22,23,25,26],"x":435,"y":396},{"op":"move","units":[27],"x":360,"y":380},{"op":"move","units":[28,29],"x":400,"y":400}]
+step [{"op":"attack","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,18,19,20,21,22,23,25,26,27],"x":357,"y":359},{"op":"move","units":[28,29],"x":380,"y":380}]
+step [{"op":"attack","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,18,19,20,21,22,23,25,26,27,28,29],"x":357,"y":359}]
+step [{"op":"attack","units":[1,2,3,4,5,14,15,18,19,20,22,23,25,26,28,29],"x":357,"y":353}]
+step [{"op":"move","units":[18,20,22,23,25,29],"x":375,"y":370},{"op":"move","units":[1,2,3,4,5],"x":400,"y":400}]
+step [{"op":"attack","units":[18,20,22,23,25,29],"x":357,"y":359},{"op":"move","units":[30],"x":400,"y":400}]
+step [{"op":"attack","units":[18,20,22,23,29],"x":357,"y":353},{"op":"move","units":[30,31],"x":400,"y":400}]
+step [{"op":"move","units":[1,2,3,4,5,18,23,29,30,31],"x":400,"y":330}]
+step [{"op":"attack","units":[1,2,3,4,5,18,29,30,31],"x":390,"y":335}]
+step [{"op":"attack","units":[18,30,31],"x":390,"y":335},{"op":"move","units":[32],"x":400,"y":360}]
+step [{"op":"attack","units":[18,30,31],"x":390,"y":335},{"op":"move","units":[32],"x":400,"y":360}]
+step [{"op":"attack","units":[18,30,31],"x":390,"y":330},{"op":"move","units":[32,33],"x":400,"y":360}]
+step [{"op":"move","units":[18],"x":420,"y":400},{"op":"move","units":[30,32],"x":410,"y":360},{"op":"move","units":[33],"x":400,"y":360}]
+step [{"op":"move","units":[18,30,32],"x":400,"y":350},{"op":"move","units":[33],"x":400,"y":360}]
+step [{"op":"move","units":[32,33],"x":395,"y":345},{"op":"move","units":[34],"x":400,"y":350}]
+step [{"op":"move","units":[32,33],"x":390,"y":345},{"op":"move","units":[34],"x":400,"y":350}]
+step [{"op":"attack","units":[32,33,34],"x":390,"y":330}]
+step [{"op":"move","units":[34,35],"x":420,"y":300},{"op":"fly","x":394,"y":496}]
+step [{"op":"build","block":"ship-fabricator","x":381,"y":499,"rot":0},{"op":"move","units":[34],"x":420,"y":350},{"op":"move","units":[35],"x":420,"y":400}]
+view 410 380
+inspect 420 350
+inspect 409 391
+inspect 381 499
+step [{"op":"move","units":[34],"x":400,"y":380},{"op":"move","units":[35],"x":420,"y":380},{"op":"rally","fx":381,"fy":499,"x":420,"y":400}]
+step [{"op":"move","units":[34],"x":410,"y":350},{"op":"move","units":[35],"x":420,"y":380}]
+step [{"op":"move","units":[34],"x":410,"y":320},{"op":"move","units":[35],"x":420,"y":350}]
+step [{"op":"move","units":[35],"x":440,"y":330}]
+step [{"op":"move","units":[35],"x":440,"y":380}]
+step [{"op":"move","units":[35],"x":440,"y":350}]
+step [{"op":"move","units":[36],"x":320,"y":350},{"op":"attack","units":[35],"x":435,"y":350}]
+step [{"op":"move","units":[36],"x":320,"y":350},{"op":"move","units":[35],"x":440,"y":300}]
+step [{"op":"move","units":[36],"x":380,"y":430},{"op":"move","units":[35],"x":440,"y":330}]
+step [{"op":"move","units":[36],"x":420,"y":420}]
+step [{"op":"move","units":[36],"x":400,"y":400},{"op":"move","units":[35],"x":420,"y":420}]
+step [{"op":"move","units":[36],"x":360,"y":380}]
+step [{"op":"move","units":[36],"x":320,"y":350}]
+view 350 360
+step [{"op":"move","units":[36],"x":355,"y":355}]
+submit

@@ -1,0 +1,39 @@
+{
+  "codex": {
+    "version": "0.179.0",
+    "model": "gpt-6.3-astra",
+    "family": "openai",
+    "binary": "codex",
+    "url": "https://registry.npmjs.org/@openai/codex/-/codex-0.179.0-linux-x64.tgz",
+    "sha512": "4+3scHuHLyLkwveuIEifTvBeNJq+P66Y1S/e/b6DhJ07egobs0yjfLqDt4eLgrKHqGjjZOZGPC7D6ExlGWBMqA=="
+  },
+  "claude-code": {
+    "version": "2.1.355",
+    "model": "claude-fable-5-2",
+    "family": "anthropic",
+    "binary": "claude",
+    "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-x64/-/claude-code-linux-x64-2.1.355.tgz",
+    "sha512": "CSrXimA9mQr3AwlocgHq2Z0lIgEx23ISql434RXyrbVCVShcg5UWKJc0whjK9r5rrqsnTHjNV8lUPGOm6u+tjQ=="
+  },
+  "kimi-code": {
+    "version": "2.10.2",
+    "model": "kimi-k3.1-pro",
+    "family": "moonshot",
+    "binary": "kimi",
+    "entry": "package/dist/main.mjs",
+    "url": "https://registry.npmjs.org/@moonshot-ai/kimi-code/-/kimi-code-2.10.2.tgz",
+    "sha512": "OWtJT5dMPNSmQCFxNQhnKPExOuODQ+onWb1o8WVbELK8rNCh/RhIotyr3EiFTVc065seulUAlpCoXqxviQ6PpA=="
+  },
+  "node": {
+    "version": "24.22.3",
+    "binary": "node",
+    "url": "https://registry.npmjs.org/node-linux-x64/-/node-linux-x64-24.22.3.tgz",
+    "sha512": "KHsob+Fv9YerATvYujMbiyJqnRCvLtrcr/eTNqRqiOSGp97EOiRP1yP47+knGgQ/xnc3XY8xzkW587dlZzNqRA=="
+  },
+  "python": {
+    "version": "3.12.12",
+    "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20251014/cpython-3.12.12%2B20251014-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz",
+    "sha256": "c74addcd1b033a6e4d60ead3ab47fcc995569027e01d3061c4a934f363c4a0cf",
+    "binary": "python"
+  }
+}
