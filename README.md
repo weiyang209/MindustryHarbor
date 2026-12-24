@@ -2,11 +2,29 @@
 
 在一张有战争迷雾的地图上，怎样让后方新造出的部队及时赶到第二座敌堡？这套长程 Agent 评测把侦察、生产、调兵与防守放在同一条游戏时间线上。一次调度失误可能在几分钟后才显出代价。
 
-[评测题面](eval_tasks/stronghold-mobilization/instruction.md) · [十道训练题](#训练题) · [公开 Docker 镜像](https://huggingface.co/containers/wei-1-yang/mindustry-harbor) · [镜像使用说明](docker/README.md) · [源码与许可](THIRD_PARTY/README.md)
+[评测题面](eval_tasks/stronghold-mobilization/instruction.md) · [九局轨迹与视频](rollouts/README.md) · [十道训练题](#训练题) · [公开 Docker 镜像](https://huggingface.co/containers/wei-1-yang/mindustry-harbor) · [镜像使用说明](docker/README.md) · [源码与许可](THIRD_PARTY/README.md)
 
 | 游戏引擎 | 评测框架 | 环境 | 观测 | 判分 |
 |---|---|---|---|---|
 | Mindustry v160.7 | Harbor 0.31.0 | Docker Linux/amd64 | 受迷雾限制的结构化战报和局部地图 | 独立引擎重放，0～1 连续奖励 |
+
+## 查看实测结果
+
+[九局实测索引](rollouts/README.md) 提供三种模型各三局的脱敏 Harbor 轨迹、逐条操作、完整游戏战报、自动判分和对应 MP4。九局都攻破过东南堡，完整通过 0/9。
+
+| 模型 | 原生客户端 | 三局得分 | 均分 |
+|---|---|---|---:|
+| GPT-6.3 Astra | Codex | 0.483355 · 0.462217 · 0.463436 | 0.469669 |
+| Claude Fable 5.2 | Claude Code | 0.540695 · 0.507283 · 0.488028 | 0.512002 |
+| Kimi K3.1 Pro | Kimi Code | 0.471387 · 0.484338 · 0.473373 | 0.476366 |
+
+普通克隆包含全部九段 MP4，视频合计约 776 MiB。只需要运行题包时，可以用下面的命令跳过历史视频与轨迹目录。后续安装步骤相同。
+
+```sh
+git clone --filter=blob:none --sparse https://github.com/weiyang209/MindustryHarbor.git
+cd MindustryHarbor
+git sparse-checkout set docker eval_tasks train_tasks tools replays src THIRD_PARTY
+```
 
 ## 选择运行方式
 

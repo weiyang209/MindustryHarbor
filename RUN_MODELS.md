@@ -19,7 +19,7 @@ python tools/replay.py all
 
 [索引](replays/index.json) 中的 `turns` 是完整模型响应数，`commands` 包括观察、操作和提交。一次响应可以发出多条玩家指令。只有 `step` 推进一批游戏时间，`submit` 将剩余时间交给引擎。九局均未完整通关。每组只有三局，均分只描述这批结果。
 
-`replays/*.commands` 是从原局独立判分回执中提取的游戏输入，只能复核这些动作导致的结果。完整的原生会话、模型输出和视频属于独立的评测材料。要验证标准解可行性，另运行 `python tools/oracle.py eval`。
+`replays/*.commands` 是从原局独立判分回执中提取的游戏输入，只能复核这些动作导致的结果。[逐局材料](rollouts/README.md)提供脱敏后的 Harbor 轨迹、游戏回执和评审视角视频。原生客户端私有会话仅本地保留。要验证标准解可行性，另运行 `python tools/oracle.py eval`。
 
 ## 检查客户端和游戏
 

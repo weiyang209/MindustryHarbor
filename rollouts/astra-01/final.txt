@@ -1,0 +1,1 @@
+END batches=75 attack_ticks=36000 guard_ticks=0 objectives=1 lost=false success=false reward=0.483355

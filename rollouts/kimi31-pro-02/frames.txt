@@ -1,0 +1,2752 @@
+OPEN
+step=0/75 remaining_s=600 objectives=0/2 losses=0 home=382,514 hp=16000 ItemModule{graphite:3000,silicon:794,beryllium:1580,tungsten:10,oxide:185}
+mobilization stocked=0000 productive_ticks=0 ground_t2=0 raids=0 neutralized=0/7,0/11 repelled=0
+builder incite@382,514 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+ship-fabricator@381,499 progress%=45 efficiency%=62 netPower/s=-394 materials=ItemModule{graphite:100,silicon:140} rally=none
+tank-fabricator@382,488 progress%=0 efficiency%=0 netPower/s=-394 materials=ItemModule{} rally=none
+ship-refabricator@384,499 progress%=36 efficiency%=62 netPower/s=-394 materials=ItemModule{silicon:120,tungsten:80} h2=30 product=avert rally=395,506
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=-394 materials=ItemModule{} h2=0 product=null rally=404,485
+mech-fabricator@385,510 progress%=93 efficiency%=62 netPower/s=-394 materials=ItemModule{silicon:140,beryllium:100} rally=404,485
+tank-fabricator@389,510 progress%=4 efficiency%=62 netPower/s=-394 materials=ItemModule{silicon:100,beryllium:80} rally=416,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=-394 materials=ItemModule{} rally=none
+mech-refabricator@394,488 progress%=0 efficiency%=0 netPower/s=-394 materials=ItemModule{} h2=0 product=null rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:500,beryllium:400}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:400,tungsten:300}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:560,beryllium:400}
+depot@394,493 ItemModule{silicon:400,tungsten:320}
+friendly id:type@x,y/hp 1:stell@410,493/850 2:stell@413,493/850 3:stell@416,493/850 4:stell@419,493/850 5:stell@422,493/850 6:merui@428,493/680 7:merui@410,490/680 8:merui@413,490/680 9:merui@416,490/680 10:merui@419,490/680 11:merui@422,490/680 12:locus@425,490/2100 13:locus@428,490/2100 14:cleroi@410,484/1100 15:cleroi@413,484/1100 16:stell@394,499/850
+visible
+last_seen
+REQUEST 1 help
+game look | view X Y | inspect X Y | step JSON_ARRAY | submit
+x=284..582 y=268..573. 8s per step. Up to 12 orders.
+move/attack: op, units=[ids], x,y (attack a visible enemy building).
+rally: fx,fy=factory; x,y=destination. build: block,x,y,rot=0:E 1:N 2:W 3:S. remove: x,y.
+fly: x,y to pilot your Incite. Construction starts in range of the builder, 24 queued plans.
+Erekir only allows deposits into cores. Supply factories with real logistics.
+stell 850 hp range 19.5, merui 680 hp range 16.75, elude 600 hp range 18.25,
+locus 2100 hp range 19.5, cleroi 1100 hp range 17, avert 1100 hp range 10.75 (tiles).
+duct size=1 [beryllium: 1]
+duct-router size=1 [beryllium: 10]
+underflow-duct size=1 [graphite: 8, beryllium: 8]
+overflow-duct size=1 [graphite: 8, beryllium: 8]
+duct-bridge size=1 [beryllium: 15]
+duct-unloader size=1 [graphite: 20, silicon: 20, tungsten: 10]
+reinforced-container size=2 [graphite: 40, tungsten: 30]
+reinforced-payload-conveyor size=3 [tungsten: 10]
+reinforced-conduit size=1 [beryllium: 2]
+reinforced-liquid-router size=1 [graphite: 8, beryllium: 4]
+reinforced-bridge-conduit size=1 [graphite: 8, beryllium: 20]
+beam-node size=1 [beryllium: 8]
+turbine-condenser size=3 [beryllium: 60]
+vent-condenser size=3 [graphite: 20, beryllium: 60]
+electrolyzer size=3 [graphite: 40, silicon: 50, beryllium: 130, tungsten: 80]
+plasma-bore size=2 [beryllium: 40]
+impact-drill size=4 [graphite: 60, silicon: 70, beryllium: 90]
+cliff-crusher size=2 [graphite: 25, beryllium: 20]
+silicon-arc-furnace size=3 [graphite: 80, beryllium: 70]
+mech-fabricator size=3 [silicon: 200, beryllium: 250, tungsten: 10]
+tank-fabricator size=3 [silicon: 200, beryllium: 150]
+ship-fabricator size=3 [silicon: 250, beryllium: 200]
+mech-refabricator size=3 [silicon: 150, beryllium: 250, tungsten: 175]
+tank-refabricator size=3 [silicon: 100, beryllium: 200, tungsten: 80]
+ship-refabricator size=3 [silicon: 150, beryllium: 250, tungsten: 120, oxide: 15]
+beryllium-wall size=1 [beryllium: 6]
+beryllium-wall-large size=2 [beryllium: 24]
+tungsten-wall size=1 [tungsten: 6]
+breach size=3 [graphite: 125, silicon: 150, beryllium: 150]
+sublimate size=3 [silicon: 200, beryllium: 400, tungsten: 150, oxide: 40]
+radar size=1 [graphite: 50, silicon: 60, beryllium: 10]
+REQUEST 2 look
+step=0/75 remaining_s=600 objectives=0/2 losses=0 home=382,514 hp=16000 ItemModule{graphite:3000,silicon:794,beryllium:1580,tungsten:10,oxide:185}
+mobilization stocked=0000 productive_ticks=0 ground_t2=0 raids=0 neutralized=0/7,0/11 repelled=0
+builder incite@382,514 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+ship-fabricator@381,499 progress%=45 efficiency%=62 netPower/s=-394 materials=ItemModule{graphite:100,silicon:140} rally=none
+tank-fabricator@382,488 progress%=0 efficiency%=0 netPower/s=-394 materials=ItemModule{} rally=none
+ship-refabricator@384,499 progress%=36 efficiency%=62 netPower/s=-394 materials=ItemModule{silicon:120,tungsten:80} h2=30 product=avert rally=395,506
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=-394 materials=ItemModule{} h2=0 product=null rally=404,485
+mech-fabricator@385,510 progress%=93 efficiency%=62 netPower/s=-394 materials=ItemModule{silicon:140,beryllium:100} rally=404,485
+tank-fabricator@389,510 progress%=4 efficiency%=62 netPower/s=-394 materials=ItemModule{silicon:100,beryllium:80} rally=416,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=-394 materials=ItemModule{} rally=none
+mech-refabricator@394,488 progress%=0 efficiency%=0 netPower/s=-394 materials=ItemModule{} h2=0 product=null rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:500,beryllium:400}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:400,tungsten:300}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:560,beryllium:400}
+depot@394,493 ItemModule{silicon:400,tungsten:320}
+friendly id:type@x,y/hp 1:stell@410,493/850 2:stell@413,493/850 3:stell@416,493/850 4:stell@419,493/850 5:stell@422,493/850 6:merui@428,493/680 7:merui@410,490/680 8:merui@413,490/680 9:merui@416,490/680 10:merui@419,490/680 11:merui@422,490/680 12:locus@425,490/2100 13:locus@428,490/2100 14:cleroi@410,484/1100 15:cleroi@413,484/1100 16:stell@394,499/850
+visible
+last_seen
+REQUEST 3 view 388 493
+41x41 upper-left 368,513 y decreases down. ? fog # wall ~ liquid . ground U ally E enemy B building * steam W tungsten o other ore
+............BBBBB..v...v..v..............
+............BBBBBB.v.B.v..v..B.B.B.B.B.B.
+...............^BBBBBBBv..v..............
+...............^BBB.BBBv..>>>>>v.........
+..B............^BBBBBBBv.......v.........
+...............B>>>^...v.......v.........
+...............^.......v.......v.........
+...............^<<<<<<BBB......v.........
+..B....B.........B....BBB..B.B.B..v<<<<<<
+......................BBB<<<<<<<<<<......
+...........BBBBBBBB............B.........
+...........BBBBBBBB............v.....B...
+............B.BB.B.............v.........
+............BBBBBB.............v.........
+.......B....BBBBBB....B...U....v.........
+###.........BBBBBB.............v.........
+#####.......BBBBBB.............v.........
+#####.#B...BBBBBBB...BB......B.v.........
+######......BBBBBB.............v.........
+######.......BBBBBB...BBBBBB...v.........
+#####........BBBBBB...BBBBBB...v.........
+####.........BBBBBB...BBBBBB...v.........
+###..........B.BB.B...B.BB.B...v.........
+###............................v.........
+###..........BBBBBB...BBBBBB...v.........
+#########..B.BBBBBB..BBBBBBB.B.>>>>>>>>v.
+##########...BBBBBB...BBBBBB........B..v.
+##########.#.....BBBBBBBBBBBBBBBB.BB...v.
+###########....#...................B...v.
+###############....................B...v.
+##############.....................B...v.
+###############....................B...v.
+################...................B...>>
+#################..................B.....
+###############......#.............BB....
+###############...#####..................
+###############...######..#..##....B.....
+################.##############....B.....
+###############################....B.....
+###############################....BBBBBB
+###############################.#..BBBBBB
++beam-node@370,505 hp=90
++beam-node@370,509 hp=90
++beam-node@375,496 hp=90
++beam-node@375,499 hp=90
++beam-node@375,505 hp=90
++beam-node@379,488 hp=90
++beam-node@379,496 hp=90
++reinforced-container@379,502 hp=480
++duct-unloader@380,501 hp=120
++duct-unloader@381,491 hp=120
++vent-condenser@381,496 hp=575
++ship-fabricator@381,499 hp=575
++reinforced-container@381,502 hp=480
++tank-fabricator@382,488 hp=575
++reinforced-vault@382,493 hp=1080
++duct-unloader@382,501 hp=120
++core-citadel@382,514 hp=16000
++duct-unloader@383,491 hp=120
++duct-unloader@383,501 hp=120
++reinforced-container@383,502 hp=480
++underflow-duct@383,508 hp=90
++duct-unloader@384,491 hp=120
++electrolyzer@384,496 hp=860
++ship-refabricator@384,499 hp=1040
++reinforced-conduit@385,486 hp=250
++tank-refabricator@385,488 hp=860
++reinforced-vault@385,493 hp=1080
++duct-unloader@385,501 hp=120
++reinforced-container@385,502 hp=480
++beam-node@385,505 hp=90
++mech-fabricator@385,510 hp=860
++beam-node@385,512 hp=90
++reinforced-conduit@386,486 hp=250
++duct-unloader@386,491 hp=120
++reinforced-conduit@387,486 hp=250
++duct-router@387,509 hp=90
++duct-router@387,511 hp=90
++reinforced-conduit@388,486 hp=250
++reinforced-conduit@389,486 hp=250
++beam-node@389,488 hp=90
++beam-node@389,496 hp=90
++tank-fabricator@389,510 hp=575
++beam-node@389,512 hp=90
++reinforced-conduit@390,486 hp=250
++duct-unloader@390,491 hp=120
++beam-node@390,496 hp=90
++beam-node@390,499 hp=90
++reinforced-conduit@391,486 hp=250
++mech-fabricator@391,488 hp=860
++reinforced-vault@391,493 hp=1080
++silicon-arc-furnace@391,505 hp=575
++reinforced-conduit@392,486 hp=250
++duct-unloader@392,491 hp=120
++reinforced-conduit@393,486 hp=250
++duct-unloader@393,491 hp=120
++reinforced-liquid-router@394,486 hp=250
++mech-refabricator@394,488 hp=860
++reinforced-vault@394,493 hp=1080
++reinforced-conduit@395,486 hp=250
++duct-unloader@395,491 hp=120
++beam-node@395,505 hp=90
++reinforced-conduit@396,486 hp=250
++reinforced-conduit@397,486 hp=250
++beam-node@397,488 hp=90
++beam-node@397,496 hp=90
++beam-node@397,505 hp=90
++beam-node@397,512 hp=90
++reinforced-conduit@398,486 hp=250
++reinforced-conduit@399,486 hp=250
++duct-bridge@399,503 hp=90
++duct-bridge@399,505 hp=90
++beam-node@399,512 hp=90
++reinforced-conduit@400,486 hp=250
++beam-node@401,512 hp=90
++reinforced-conduit@402,486 hp=250
++reinforced-conduit@403,473 hp=250
++reinforced-conduit@403,474 hp=250
++reinforced-conduit@403,475 hp=250
++reinforced-conduit@403,476 hp=250
++reinforced-conduit@403,477 hp=250
++reinforced-conduit@403,479 hp=250
++reinforced-conduit@403,480 hp=250
++reinforced-conduit@403,481 hp=250
++reinforced-conduit@403,482 hp=250
++reinforced-conduit@403,483 hp=250
++reinforced-conduit@403,484 hp=250
++reinforced-conduit@403,485 hp=250
++reinforced-conduit@403,486 hp=250
++beam-node@403,512 hp=90
++reinforced-conduit@404,473 hp=250
++beam-node@404,474 hp=90
++beam-node@404,479 hp=90
++beam-node@404,487 hp=90
++reinforced-conduit@405,473 hp=250
++beam-node@405,474 hp=90
++beam-node@405,502 hp=90
++beam-node@405,512 hp=90
++electrolyzer@407,473 hp=860
++beam-node@407,512 hp=90
+REQUEST 4 view 405 474
+41x41 upper-left 385,494 y decreases down. ? fog # wall ~ liquid . ground U ally E enemy B building * steam W tungsten o other ore
+BB...BBBBBB...v...........B..............
+BB...BBBBBB...v..........U..U..U..U..U...
+BB...BBBBBB...v..........................
+.B...B.BB.B...v..........................
+..............v..........U..U..U..U..U..U
+BB...BBBBBB...v..............BBB.........
+BB..BBBBBBB.B.>>>>>>>>v......BBB.........
+BB...BBBBBB........B..v...B..BBB.........
+BBBBBBBBBBBBBBBB.BB...v..................
+..................B...v..................
+..................B...v..U..U............
+..................B...v..................
+..................B...v..................
+..................B...>>>>>>>>>>>>>>>>>v.
+..................B....................v.
+....#.............BB...................v.
+.#####.................................v.
+.######..#..##....B....................v.
+##############....B....................v.
+##############....B....................v.
+##############....BBBBBB...............>>
+##############.#..BBBBBB.................
+###############......BBB.................
+###############......BBB.................
+################...B.BBB.................
+################.....BBB.................
+################.........................
+################.........................
+#################........................
+#################........................
+################.........................
+################...#.....................
+################....#.#..................
+################..######.................
+########################.................
+##########################..............#
+##########################...............
+#######################???#..............
+#####################??????..............
+##################??????????.....###.....
+###############??????????????...#####....
++reinforced-conduit@385,486 hp=250
++tank-refabricator@385,488 hp=860
++reinforced-vault@385,493 hp=1080
++reinforced-conduit@386,486 hp=250
++duct-unloader@386,491 hp=120
++reinforced-conduit@387,486 hp=250
++reinforced-conduit@388,486 hp=250
++reinforced-conduit@389,486 hp=250
++beam-node@389,488 hp=90
++reinforced-conduit@390,486 hp=250
++duct-unloader@390,491 hp=120
++reinforced-conduit@391,486 hp=250
++mech-fabricator@391,488 hp=860
++reinforced-vault@391,493 hp=1080
++reinforced-conduit@392,486 hp=250
++duct-unloader@392,491 hp=120
++reinforced-conduit@393,486 hp=250
++duct-unloader@393,491 hp=120
++reinforced-liquid-router@394,486 hp=250
++mech-refabricator@394,488 hp=860
++reinforced-vault@394,493 hp=1080
++reinforced-conduit@395,486 hp=250
++duct-unloader@395,491 hp=120
++reinforced-conduit@396,486 hp=250
++reinforced-conduit@397,486 hp=250
++beam-node@397,488 hp=90
++reinforced-conduit@398,486 hp=250
++reinforced-conduit@399,486 hp=250
++reinforced-conduit@400,486 hp=250
++reinforced-conduit@402,486 hp=250
++reinforced-conduit@403,473 hp=250
++reinforced-conduit@403,474 hp=250
++reinforced-conduit@403,475 hp=250
++reinforced-conduit@403,476 hp=250
++reinforced-conduit@403,477 hp=250
++reinforced-conduit@403,479 hp=250
++reinforced-conduit@403,480 hp=250
++reinforced-conduit@403,481 hp=250
++reinforced-conduit@403,482 hp=250
++reinforced-conduit@403,483 hp=250
++reinforced-conduit@403,484 hp=250
++reinforced-conduit@403,485 hp=250
++reinforced-conduit@403,486 hp=250
++beam-node@404,470 hp=90
++reinforced-conduit@404,473 hp=250
++beam-node@404,474 hp=90
++beam-node@404,479 hp=90
++beam-node@404,487 hp=90
++reinforced-conduit@405,473 hp=250
++beam-node@405,474 hp=90
++vent-condenser@407,470 hp=575
++electrolyzer@407,473 hp=860
++beam-node@411,487 hp=90
++beam-node@411,494 hp=90
++turbine-condenser@415,488 hp=518
+REQUEST 5 view 382 514
+41x41 upper-left 362,534 y decreases down. ? fog # wall ~ liquid . ground U ally E enemy B building * steam W tungsten o other ore
+##.............##########################
+###..............########################
+####..............#######################
+####...............######################
+###.................#####################
+###...................###################
+###....................##################
+#####..................##################
+#####......BBB..........#################
+#####......BBB............###############
+#####...B..BBB..............#############
+#####......BBB.................#..#######
+####.......BBB>>>>v...............BB..ooo
+####....B..BBB....v..............vBBBB...
+####.......BBB....B>>>>>>>>>>v...v<<BB...
+#####......BBB....v..........v...v.......
+####....B..BBB....v..........v...v.......
+####..............v..........v...v....BBB
+####..............BBBBB......B...v....BBB
+####..............BBBBB<<B<<<<<<B<<<<<<<<
+####..............BBUBB..v...B..v........
+##................BBBBB..v...v..v........
+##................BBBBBB.v.B.v..v..B.B.B.
+##...................^BBBBBBBv..v........
+###..................^BBB.BBBv..>>>>>v...
+###.....B............^BBBBBBBv.......v...
+###..................B>>>^...v.......v...
+###..................^.......v.......v...
+###..................^<<<<<<BBB......v...
+###B....B....B.........B....BBB..B.B.B..v
+####........................BBB<<<<<<<<<<
+######...........BBBBBBBB............B...
+#####............BBBBBBBB............v...
+#####.............B.BB.B.............v...
+######............BBBBBB.............v...
+#####........B....BBBBBB....B...U....v...
+#########.........BBBBBB.............v...
+###########.......BBBBBB.............v...
+###########.#B...BBBBBBB...BB......B.v...
+############......BBBBBB.............v...
+############.......BBBBBB...BBBBBB...v...
++beam-node@365,505 hp=90
++beam-node@370,505 hp=90
++beam-node@370,509 hp=90
++beam-node@370,518 hp=90
++beam-node@370,521 hp=90
++beam-node@370,524 hp=90
++payload-mass-driver@374,519 hp=645
++payload-unloader@374,522 hp=645
++payload-mass-driver@374,525 hp=645
++beam-node@375,496 hp=90
++beam-node@375,499 hp=90
++beam-node@375,505 hp=90
++beam-node@379,496 hp=90
++reinforced-container@379,502 hp=480
++duct-unloader@380,501 hp=120
++duct-router@380,520 hp=90
++vent-condenser@381,496 hp=575
++ship-fabricator@381,499 hp=575
++reinforced-container@381,502 hp=480
++reinforced-vault@382,493 hp=1080
++duct-unloader@382,501 hp=120
++core-citadel@382,514 hp=16000
++duct-unloader@383,501 hp=120
++reinforced-container@383,502 hp=480
++underflow-duct@383,508 hp=90
++electrolyzer@384,496 hp=860
++ship-refabricator@384,499 hp=1040
++reinforced-vault@385,493 hp=1080
++duct-unloader@385,501 hp=120
++reinforced-container@385,502 hp=480
++beam-node@385,505 hp=90
++mech-fabricator@385,510 hp=860
++beam-node@385,512 hp=90
++duct-router@387,509 hp=90
++duct-router@387,511 hp=90
++duct-router@387,515 hp=90
++beam-node@389,496 hp=90
++tank-fabricator@389,510 hp=575
++beam-node@389,512 hp=90
++beam-node@390,496 hp=90
++beam-node@390,499 hp=90
++reinforced-vault@391,493 hp=1080
++silicon-arc-furnace@391,505 hp=575
++duct-bridge@391,514 hp=90
++duct-bridge@391,516 hp=90
++reinforced-vault@394,493 hp=1080
++duct-router@394,515 hp=90
++beam-node@395,505 hp=90
++plasma-bore@396,521 hp=255
++beam-node@397,496 hp=90
++beam-node@397,505 hp=90
++beam-node@397,512 hp=90
++plasma-bore@398,520 hp=255
++duct-bridge@399,503 hp=90
++duct-bridge@399,505 hp=90
++beam-node@399,512 hp=90
++plasma-bore@400,516 hp=255
++beam-node@401,512 hp=90
++plasma-bore@402,516 hp=255
+REQUEST 6 inspect 381 491
+floor=crystalline-stone drop=null wallDrop=null steam=0.0 duct-unloader@381,491 hp=120 rot=3 items=ItemModule{} eff=1.0 filter=silicon
+REQUEST 7 inspect 384 491
+floor=crystalline-stone drop=null wallDrop=null steam=0.0 duct-unloader@384,491 hp=120 rot=3 items=ItemModule{} eff=1.0 filter=silicon
+REQUEST 8 inspect 407 473
+floor=crystalline-stone drop=null wallDrop=null steam=0.0 electrolyzer@407,473 hp=860 rot=3 items=ItemModule{} eff=0.6164384 power/s=-394 water=13.545611 ozone=5.9721627 hydrogen=0.07705642
+REQUEST 9 inspect 415 488
+floor=red-stone-vent drop=null wallDrop=null steam=1.0 turbine-condenser@415,488 hp=518 rot=0 items=null eff=1.0 power/s=-394 water=20.0
+REQUEST 10 inspect 404 487
+floor=crystalline-stone drop=null wallDrop=null steam=0.0 beam-node@404,487 hp=90 rot=0 items=null eff=1.0 power/s=-394
+REQUEST 11 inspect 397 488
+floor=crystalline-stone drop=null wallDrop=null steam=0.0 beam-node@397,488 hp=90 rot=0 items=null eff=1.0 power/s=-394
+REQUEST 12 inspect 403 477
+floor=crystalline-stone drop=null wallDrop=null steam=0.0 reinforced-conduit@403,477 hp=250 rot=1 items=null eff=1.0 hydrogen=0.030512225
+REQUEST 13 inspect 403 479
+floor=crystalline-stone drop=null wallDrop=null steam=0.0 reinforced-conduit@403,479 hp=250 rot=1 items=null eff=1.0
+REQUEST 14 step [{"op":"fly","x":400,"y":486},{"op":"build","block":"duct","x":381,"y":490,"rot":3},{"op":"build","block":"duct","x":383,"y":490,"rot":3},{"op":"build","block":"duct","x":384,"y":490,"rot":3},{"op":"build","block":"duct","x":386,"y":490,"rot":3},{"op":"build","block":"duct","x":390,"y":490,"rot":3},{"op":"build","block":"duct","x":392,"y":490,"rot":3},{"op":"build","block":"duct","x":393,"y":490,"rot":3},{"op":"build","block":"duct","x":395,"y":490,"rot":3},{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],"x":400,"y":480},{"op":"move","units":[16],"x":390,"y":465},{"op":"rally","fx":382,"fy":488,"x":404,"y":485}]
+orders builder_dispatched queued queued queued queued queued queued queued queued commanded_15_skipped_0 commanded_1_skipped_0 rally_set
+step=1/75 remaining_s=592 objectives=0/2 losses=0 home=382,514 hp=16000 ItemModule{graphite:3000,silicon:801,beryllium:1588,tungsten:10,oxide:185}
+mobilization stocked=1111 productive_ticks=0 ground_t2=0 raids=0 neutralized=0/7,0/11 repelled=0
+builder incite@400,486 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+ship-fabricator@381,499 progress%=57 efficiency%=62 netPower/s=-628 materials=ItemModule{graphite:100,silicon:140} rally=none
+tank-fabricator@382,488 progress%=7 efficiency%=62 netPower/s=-628 materials=ItemModule{silicon:100,beryllium:80} rally=404,485
+ship-refabricator@384,499 progress%=45 efficiency%=62 netPower/s=-628 materials=ItemModule{silicon:120,tungsten:80} h2=30 product=avert rally=395,506
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=-628 materials=ItemModule{silicon:80,tungsten:60} h2=0 product=null rally=404,485
+mech-fabricator@385,510 progress%=4 efficiency%=62 netPower/s=-628 materials=ItemModule{silicon:81,beryllium:60} rally=404,485
+tank-fabricator@389,510 progress%=18 efficiency%=62 netPower/s=-628 materials=ItemModule{silicon:100,beryllium:80} rally=416,485
+mech-fabricator@391,488 progress%=4 efficiency%=62 netPower/s=-628 materials=ItemModule{silicon:119,beryllium:100} rally=none
+mech-refabricator@394,488 progress%=0 efficiency%=0 netPower/s=-628 materials=ItemModule{silicon:100,tungsten:80} h2=0 product=null rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:399,beryllium:319}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:319,tungsten:239}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:440,beryllium:299}
+depot@394,493 ItemModule{silicon:299,tungsten:239}
+friendly id:type@x,y/hp 1:stell@398,482/850 2:stell@396,479/850 3:stell@400,476/850 4:stell@397,480/850 5:stell@399,481/850 6:merui@399,479/680 7:merui@397,477/680 8:merui@395,480/680 9:merui@399,477/680 10:merui@398,478/680 11:merui@401,474/680 12:locus@401,478/2100 13:locus@401,481/2100 14:cleroi@399,480/1100 15:cleroi@401,480/1100 16:stell@394,499/850 17:merui@396,495/680
+visible
+last_seen
+REQUEST 15 view 430 490
+41x41 upper-left 410,510 y decreases down. ? fog # wall ~ liquid . ground U ally E enemy B building * steam W tungsten o other ore
+....###############################??????
+......#############################??????
+......#############################??????
+.......############################??????
+........##########################???????
+<<<<<<<<..########################???????
+.....B.^..########################???????
+.......^<..#######################???????
+.BBB.B..^..#######################???????
+.BBB....^..#######################???????
+.BBB....^.BB#####################????????
+.....B..^<BB#####################????????
+........^<<BB####################????????
+.....B.....BB####################????????
+..............##################?????????
+.................################????????
+.B...............##################??????
+......................##############?????
+.........................#######.....????
+........................#....#........???
+.......................................??
+....BBB.................................?
+....BBB..................................
+.B..BBB..................................
+.........................................
+...................***...................
+...................***...................
+...................***...................
+.........................................
+>>>>>>>>>>>>>>v..........................
+..............v..........................
+..............v..........................
+..............v..........................
+..............v..........................
+..............v..........................
+..............v.......B..................
+..............>>>>>BBBB..................
+...................BBBB..................
+...................BBBB..................
+..................BBBBB..................
+.........................................
++beam-node@411,487 hp=90
++beam-node@411,494 hp=90
++turbine-condenser@412,501 hp=575
++turbine-condenser@415,488 hp=518
++beam-node@415,497 hp=90
++beam-node@415,499 hp=90
++beam-node@415,502 hp=90
++beam-node@415,504 hp=90
++cliff-crusher@420,499 hp=143
++cliff-crusher@421,497 hp=227
++beryllium-wall@428,471 hp=520
++beryllium-wall@429,471 hp=520
++beryllium-wall@430,471 hp=520
++breach@430,473 hp=737
++beryllium-wall@431,471 hp=520
++beryllium-wall@432,471 hp=407
++beryllium-wall@432,472 hp=467
++beryllium-wall@432,473 hp=520
++beryllium-wall@432,474 hp=520
++beryllium-wall@432,475 hp=250
+REQUEST 16 view 360 490
+41x41 upper-left 340,510 y decreases down. ? fog # wall ~ liquid . ground U ally E enemy B building * steam W tungsten o other ore
+o.........###############................
+.........################.....B..........
+........####.############................
+..........#....##########................
+................#########................
+........B.......B########B....B....B.....
+.................#########...............
+.................###########...........BB
+................###########............BB
+................###########.............B
+................############............B
+BB.........BB...o##########........B....B
+BB......B.vBB...o##############.........B
+BB........vBB...o################.......B
+........B.vBB...o################.#B...BB
+..........v.....##################......B
+.B........vBB..o##################.......
+........B.vBB..o#################........
+<<<<<<<<<<<BB.o#################.........
+.B......B..BB.o################..........
+.............##################..........
+.B.........####################..........
+.BBB.....############################..B.
+.BBB.....#############################...
+.BBB....##############################.#.
+........###############################..
+........#################################
+.......##################################
+......###################################
+####.####################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
++turbine-condenser@340,498 hp=575
++beam-node@341,489 hp=90
++beam-node@341,491 hp=90
++beam-node@341,494 hp=90
++turbine-condenser@342,487 hp=575
++beam-node@348,491 hp=90
++beam-node@348,493 hp=90
++beam-node@348,496 hp=90
++beam-node@348,498 hp=90
++beam-node@348,505 hp=90
++plasma-bore@351,491 hp=255
++plasma-bore@351,493 hp=255
++plasma-bore@351,496 hp=255
++plasma-bore@351,498 hp=255
++beam-node@356,505 hp=90
++beam-node@365,505 hp=90
++beam-node@370,505 hp=90
++beam-node@370,509 hp=90
++beam-node@375,496 hp=90
++beam-node@375,499 hp=90
++beam-node@375,505 hp=90
++beam-node@379,488 hp=90
++beam-node@379,496 hp=90
++reinforced-container@379,502 hp=480
++duct-unloader@380,501 hp=120
++vent-condenser@381,496 hp=575
++ship-fabricator@381,499 hp=575
+REQUEST 17 view 400 450
+41x41 upper-left 380,470 y decreases down. ? fog # wall ~ liquid . ground U ally E enemy B building * steam W tungsten o other ore
+#####################...B.BBB............
+#####################.....BBB............
+#####################....................
+#####################....................
+######################...................
+######################...................
+#####################....................
+#####################...#................
+#####################....#.#.............
+#####################..######............
+#############################............
+###############################..........
+###############################..........
+################################.........
+###############################..........
+##############################........###
+###############################.??...####
+#############################??????######
+##########???????#########??????????#####
+??????????????????????????????????????###
+????????????????????????????????????????#
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
++beam-node@404,470 hp=90
++vent-condenser@407,470 hp=575
+REQUEST 18 inspect 400 486
+floor=crystalline-stone drop=null wallDrop=null steam=0.0 reinforced-conduit@400,486 hp=250 rot=2 items=null eff=1.0
+REQUEST 19 inspect 407 470
+floor=crystalline-vent drop=null wallDrop=null steam=1.0 vent-condenser@407,470 hp=575 rot=0 items=ItemModule{} eff=0.6164384 power/s=-628 water=59.89726
+REQUEST 20 inspect 381 496
+floor=crystalline-vent drop=null wallDrop=null steam=1.0 vent-condenser@381,496 hp=575 rot=0 items=ItemModule{} eff=0.6164384 power/s=-628 water=59.89726
+REQUEST 21 step [{"op":"build","block":"reinforced-conduit","x":403,"y":478,"rot":1},{"op":"build","block":"reinforced-conduit","x":401,"y":486,"rot":2},{"op":"build","block":"beam-node","x":411,"y":485,"rot":0},{"op":"build","block":"beam-node","x":420,"y":485,"rot":0},{"op":"build","block":"radar","x":400,"y":460,"rot":0},{"op":"fly","x":414,"y":486},{"op":"rally","fx":391,"fy":488,"x":412,"y":485},{"op":"move","units":[16],"x":385,"y":465}]
+orders queued queued queued queued not_buildable builder_dispatched rally_set commanded_1_skipped_0
+step=2/75 remaining_s=584 objectives=0/2 losses=0 home=382,514 hp=16000 ItemModule{graphite:3000,silicon:801,beryllium:1574,tungsten:10,oxide:185}
+mobilization stocked=1111 productive_ticks=0 ground_t2=0 raids=0 neutralized=0/7,0/11 repelled=0
+builder incite@414,486 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+ship-fabricator@381,499 progress%=68 efficiency%=49 netPower/s=-698 materials=ItemModule{graphite:100,silicon:140} rally=none
+tank-fabricator@382,488 progress%=19 efficiency%=49 netPower/s=-698 materials=ItemModule{silicon:100,beryllium:80} rally=404,485
+ship-refabricator@384,499 progress%=54 efficiency%=49 netPower/s=-698 materials=ItemModule{silicon:120,tungsten:80} h2=30 product=avert rally=395,506
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=-698 materials=ItemModule{silicon:80,tungsten:60} h2=1 product=null rally=404,485
+mech-fabricator@385,510 progress%=15 efficiency%=49 netPower/s=-698 materials=ItemModule{silicon:97,beryllium:65} rally=404,485
+tank-fabricator@389,510 progress%=30 efficiency%=49 netPower/s=-698 materials=ItemModule{silicon:100,beryllium:80} rally=416,485
+mech-fabricator@391,488 progress%=15 efficiency%=49 netPower/s=-698 materials=ItemModule{silicon:140,beryllium:100} rally=412,485
+mech-refabricator@394,488 progress%=0 efficiency%=0 netPower/s=-698 materials=ItemModule{silicon:100,tungsten:80} h2=0 product=null rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:399,beryllium:319}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:319,tungsten:239}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:419,beryllium:299}
+depot@394,493 ItemModule{silicon:299,tungsten:239}
+friendly id:type@x,y/hp 1:stell@398,482/850 2:stell@396,479/850 3:stell@400,476/850 4:stell@397,480/850 5:stell@399,481/850 6:merui@399,479/680 7:merui@397,477/680 8:merui@395,480/680 9:merui@399,477/680 10:merui@398,478/680 11:merui@401,474/680 12:locus@401,478/2100 13:locus@401,481/2100 14:cleroi@399,480/1100 15:cleroi@401,480/1100 16:stell@394,499/850 17:merui@404,485/680
+visible
+last_seen
+REQUEST 22 view 330 520
+41x41 upper-left 310,540 y decreases down. ? fog # wall ~ liquid . ground U ally E enemy B building * steam W tungsten o other ore
+????????????????#########################
+???????????????##########################
+???????????????##########################
+??????????????###########################
+??????????????###########################
+??????????????###########################
+?????????????############################
+?????????????############################
+?????????????############################
+????????????#############################
+????????????#############################
+????????????#############################
+????????????#############################
+???????????##############################
+???????????##############################
+???????????##############################
+???????????##############################
+???????????##############################
+???????????##############################
+??????????###############################
+??????????###############################
+??????????###############################
+??????????###############################
+??????????###############################
+??????????###############################
+??????????###############################
+??????????###########################.###
+??????????##########################...##
+??????????######################oo.....##
+??????????#####################o.......##
+??????????####################o.........#
+??????????####################.........##
+??????????############o.BB##.B........###
+??????????###########o..BBv.............#
+???????????#########o...BBv..B...........
+???????????########o....BBv...........B..
+???????????########.......v..............
+???????????########BBBB...v..............
+???????????#######.BBBB...v..............
+???????????#######..>>>>>>>v.............
+????????????#####..........v.............
++plasma-bore@329,502 hp=255
++plasma-bore@331,502 hp=255
++plasma-bore@334,505 hp=255
++plasma-bore@334,507 hp=255
++beam-node@339,506 hp=90
++beam-node@339,508 hp=90
++beam-node@348,505 hp=90
+REQUEST 23 view 440 510
+41x41 upper-left 420,530 y decreases down. ? fog # wall ~ liquid . ground U ally E enemy B building * steam W tungsten o other ore
+#######################??????????????????
+#######################??????????????????
+#######################??????????????????
+########################?????????????????
+########################?????????????????
+########################?????????????????
+########################?????????????????
+########################?????????????????
+########################?????????????????
+#########################????????????????
+#########################????????????????
+#########################????????????????
+#########################????????????????
+#########################????????????????
+#########################????????????????
+#########################????????????????
+#########################????????????????
+#########################????????????????
+#########################????????????????
+#########################????????????????
+#########################????????????????
+#########################????????????????
+#########################????????????????
+#########################????????????????
+########################?????????????????
+########################?????????????????
+########################?????????????????
+.#######################?????????????????
+.#######################?????????????????
+.#######################?????????????????
+BB#####################??????????????????
+BB#####################??????????????????
+<BB####################??????????????????
+.BB####################??????????????????
+....##################???????????????????
+.......################??????????????????
+.......##################????????????????
+............##############???????????????
+...............#######.....??????????????
+..............#....#........?????????????
+.............................????????????
++cliff-crusher@420,499 hp=143
++cliff-crusher@421,497 hp=227
+REQUEST 24 view 380 545
+41x41 upper-left 360,565 y decreases down. ? fog # wall ~ liquid . ground U ally E enemy B building * steam W tungsten o other ore
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+#########################################
+######....###############################
+#####......##############################
+#####......#.############################
+####............#########################
+####.............########################
+#####..............######################
+######..............#####################
+######...............####################
+#####.................###################
+#####...................#################
+#####....................################
+#######..................################
+#######......BBB..........###############
+#######......BBB............#############
++payload-mass-driver@374,525 hp=645
+REQUEST 25 inspect 430 485
+floor=crystalline-vent drop=null wallDrop=null steam=1.0
+REQUEST 26 inspect 410 460
+floor=crystalline-stone drop=null wallDrop=null steam=0.0
+REQUEST 27 inspect 340 498
+floor=carbon-vent drop=null wallDrop=null steam=1.0 turbine-condenser@340,498 hp=575 rot=1 items=null eff=1.0 power/s=-698 water=20.0
+REQUEST 28 inspect 342 487
+floor=carbon-vent drop=null wallDrop=null steam=1.0 turbine-condenser@342,487 hp=575 rot=1 items=null eff=1.0 power/s=-698 water=20.0
+REQUEST 29 inspect 412 501
+floor=red-stone-vent drop=null wallDrop=null steam=1.0 turbine-condenser@412,501 hp=575 rot=0 items=null eff=1.0 power/s=-698 water=20.0
+REQUEST 30 inspect 389 496
+floor=crystalline-stone drop=null wallDrop=null steam=0.0 beam-node@389,496 hp=90 rot=0 items=null eff=1.0 power/s=-698
+REQUEST 31 inspect 411 487
+floor=red-stone drop=null wallDrop=null steam=0.0 beam-node@411,487 hp=90 rot=0 items=null eff=1.0 power/s=-698
+REQUEST 32 inspect 405 502
+floor=crystalline-stone drop=null wallDrop=null steam=0.0 beam-node@405,502 hp=90 rot=0 items=null eff=1.0 power/s=-698
+REQUEST 33 inspect 397 505
+floor=crystalline-stone drop=null wallDrop=null steam=0.0 beam-node@397,505 hp=90 rot=0 items=null eff=1.0 power/s=-698
+REQUEST 34 step [{"op":"build","block":"turbine-condenser","x":430,"y":485,"rot":0},{"op":"build","block":"radar","x":410,"y":460,"rot":0},{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],"x":395,"y":478},{"op":"rally","fx":385,"fy":488,"x":404,"y":485},{"op":"rally","fx":394,"fy":488,"x":412,"y":485}]
+orders not_buildable queued commanded_15_skipped_0 unavailable_factory unavailable_factory
+step=3/75 remaining_s=576 objectives=0/2 losses=0 home=382,514 hp=16000 ItemModule{graphite:2950,silicon:741,beryllium:1575,tungsten:10,oxide:185}
+mobilization stocked=1111 productive_ticks=0 ground_t2=0 raids=0 neutralized=0/7,0/11 repelled=0
+builder incite@414,486 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+ship-fabricator@381,499 progress%=78 efficiency%=62 netPower/s=-708 materials=ItemModule{graphite:100,silicon:140} rally=none
+tank-fabricator@382,488 progress%=31 efficiency%=62 netPower/s=-708 materials=ItemModule{silicon:100,beryllium:80} rally=404,485
+ship-refabricator@384,499 progress%=62 efficiency%=62 netPower/s=-708 materials=ItemModule{silicon:120,tungsten:80} h2=30 product=avert rally=395,506
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=-708 materials=ItemModule{silicon:80,tungsten:60} h2=1 product=null rally=404,485
+mech-fabricator@385,510 progress%=25 efficiency%=62 netPower/s=-708 materials=ItemModule{silicon:109,beryllium:76} rally=404,485
+tank-fabricator@389,510 progress%=42 efficiency%=62 netPower/s=-708 materials=ItemModule{silicon:100,beryllium:80} rally=416,485
+mech-fabricator@391,488 progress%=25 efficiency%=62 netPower/s=-708 materials=ItemModule{silicon:140,beryllium:100} rally=412,485
+mech-refabricator@394,488 progress%=0 efficiency%=0 netPower/s=-708 materials=ItemModule{silicon:100,tungsten:80} h2=1 product=null rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:399,beryllium:319}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:319,tungsten:239}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:419,beryllium:299}
+depot@394,493 ItemModule{silicon:299,tungsten:239}
+friendly id:type@x,y/hp 1:stell@392,479/850 2:stell@390,479/850 3:stell@397,480/850 4:stell@392,477/850 5:stell@395,477/850 6:merui@395,475/680 7:merui@394,478/680 8:merui@394,479/680 9:merui@396,476/680 10:merui@394,476/680 11:merui@395,478/680 12:locus@396,478/2100 13:locus@395,481/2100 14:cleroi@394,477/1100 15:cleroi@396,478/1100 16:stell@394,499/850 17:merui@404,485/680
+visible
+last_seen
+REQUEST 35 look
+step=3/75 remaining_s=576 objectives=0/2 losses=0 home=382,514 hp=16000 ItemModule{graphite:2950,silicon:741,beryllium:1575,tungsten:10,oxide:185}
+mobilization stocked=1111 productive_ticks=0 ground_t2=0 raids=0 neutralized=0/7,0/11 repelled=0
+builder incite@414,486 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+ship-fabricator@381,499 progress%=78 efficiency%=62 netPower/s=-708 materials=ItemModule{graphite:100,silicon:140} rally=none
+tank-fabricator@382,488 progress%=31 efficiency%=62 netPower/s=-708 materials=ItemModule{silicon:100,beryllium:80} rally=404,485
+ship-refabricator@384,499 progress%=62 efficiency%=62 netPower/s=-708 materials=ItemModule{silicon:120,tungsten:80} h2=30 product=avert rally=395,506
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=-708 materials=ItemModule{silicon:80,tungsten:60} h2=1 product=null rally=404,485
+mech-fabricator@385,510 progress%=25 efficiency%=62 netPower/s=-708 materials=ItemModule{silicon:109,beryllium:76} rally=404,485
+tank-fabricator@389,510 progress%=42 efficiency%=62 netPower/s=-708 materials=ItemModule{silicon:100,beryllium:80} rally=416,485
+mech-fabricator@391,488 progress%=25 efficiency%=62 netPower/s=-708 materials=ItemModule{silicon:140,beryllium:100} rally=412,485
+mech-refabricator@394,488 progress%=0 efficiency%=0 netPower/s=-708 materials=ItemModule{silicon:100,tungsten:80} h2=1 product=null rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:399,beryllium:319}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:319,tungsten:239}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:419,beryllium:299}
+depot@394,493 ItemModule{silicon:299,tungsten:239}
+friendly id:type@x,y/hp 1:stell@392,479/850 2:stell@390,479/850 3:stell@397,480/850 4:stell@392,477/850 5:stell@395,477/850 6:merui@395,475/680 7:merui@394,478/680 8:merui@394,479/680 9:merui@396,476/680 10:merui@394,476/680 11:merui@395,478/680 12:locus@396,478/2100 13:locus@395,481/2100 14:cleroi@394,477/1100 15:cleroi@396,478/1100 16:stell@394,499/850 17:merui@404,485/680
+visible
+last_seen
+REQUEST 36 view 400 430
+41x41 upper-left 380,450 y decreases down. ? fog # wall ~ liquid . ground U ally E enemy B building * steam W tungsten o other ore
+????????????????????????????????????????#
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+REQUEST 37 inspect 410 460
+floor=crystalline-stone drop=null wallDrop=null steam=0.0 radar@410,460 hp=60 rot=0 items=null eff=0.0 power/s=-36
+REQUEST 38 step [{"op":"build","block":"beam-node","x":410,"y":470,"rot":0},{"op":"fly","x":394,"y":496},{"op":"move","units":[17],"x":395,"y":478}]
+orders queued builder_dispatched commanded_1_skipped_0
+step=4/75 remaining_s=568 objectives=0/2 losses=0 home=382,514 hp=16000 ItemModule{graphite:2950,silicon:741,beryllium:1572,tungsten:10,oxide:185}
+mobilization stocked=1111 productive_ticks=0 ground_t2=0 raids=0 neutralized=0/7,0/11 repelled=0
+builder incite@394,496 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+ship-fabricator@381,499 progress%=88 efficiency%=48 netPower/s=-594 materials=ItemModule{graphite:100,silicon:140} rally=none
+tank-fabricator@382,488 progress%=43 efficiency%=48 netPower/s=-594 materials=ItemModule{silicon:100,beryllium:80} rally=404,485
+ship-refabricator@384,499 progress%=70 efficiency%=48 netPower/s=-594 materials=ItemModule{silicon:120,tungsten:80} h2=30 product=avert rally=395,506
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=-594 materials=ItemModule{silicon:80,tungsten:60} h2=2 product=null rally=404,485
+mech-fabricator@385,510 progress%=36 efficiency%=48 netPower/s=-594 materials=ItemModule{silicon:124,beryllium:82} rally=404,485
+tank-fabricator@389,510 progress%=54 efficiency%=48 netPower/s=-594 materials=ItemModule{silicon:100,beryllium:80} rally=416,485
+mech-fabricator@391,488 progress%=35 efficiency%=48 netPower/s=-594 materials=ItemModule{silicon:140,beryllium:100} rally=412,485
+mech-refabricator@394,488 progress%=0 efficiency%=0 netPower/s=-594 materials=ItemModule{silicon:100,tungsten:80} h2=1 product=null rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:399,beryllium:319}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:319,tungsten:239}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:419,beryllium:299}
+depot@394,493 ItemModule{silicon:299,tungsten:239}
+friendly id:type@x,y/hp 1:stell@391,479/850 2:stell@390,480/850 3:stell@396,480/850 4:stell@392,477/850 5:stell@395,477/850 6:merui@396,475/680 7:merui@394,477/680 8:merui@393,478/680 9:merui@396,476/680 10:merui@395,476/680 11:merui@394,478/680 12:locus@397,478/2100 13:locus@394,479/2100 14:cleroi@394,477/1100 15:cleroi@396,478/1100 16:stell@394,499/850 17:merui@398,480/680
+visible
+last_seen
+REQUEST 39 step [{"op":"remove","x":381,"y":499},{"op":"remove","x":384,"y":499},{"op":"remove","x":384,"y":496},{"op":"remove","x":381,"y":496},{"op":"remove","x":385,"y":510},{"op":"remove","x":389,"y":510}]
+orders queued queued queued queued queued queued
+step=5/75 remaining_s=560 objectives=0/2 losses=0 home=382,514 hp=16000 ItemModule{graphite:2950,silicon:895,beryllium:1732,tungsten:33,oxide:187}
+mobilization stocked=1111 productive_ticks=0 ground_t2=0 raids=0 neutralized=0/7,0/11 repelled=0
+builder incite@394,496 hp=500 range=27.5 cargo=copper: 0/90 queue=5 flying=false
+tank-fabricator@382,488 progress%=57 efficiency%=82 netPower/s=-257 materials=ItemModule{silicon:100,beryllium:80} rally=404,485
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=-257 materials=ItemModule{silicon:80,tungsten:60} h2=3 product=null rally=404,485
+mech-fabricator@385,510 progress%=48 efficiency%=82 netPower/s=-257 materials=ItemModule{silicon:137,beryllium:93} rally=404,485
+tank-fabricator@389,510 progress%=68 efficiency%=82 netPower/s=-257 materials=ItemModule{silicon:100,beryllium:80} rally=416,485
+mech-fabricator@391,488 progress%=48 efficiency%=82 netPower/s=-257 materials=ItemModule{silicon:140,beryllium:100} rally=412,485
+mech-refabricator@394,488 progress%=0 efficiency%=0 netPower/s=-257 materials=ItemModule{silicon:100,tungsten:80} h2=2 product=null rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:399,beryllium:319}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:319,tungsten:239}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:419,beryllium:299}
+depot@394,493 ItemModule{silicon:299,tungsten:239}
+friendly id:type@x,y/hp 1:stell@391,479/850 2:stell@390,480/850 3:stell@394,480/850 4:stell@392,477/850 5:stell@395,477/850 6:merui@396,475/680 7:merui@394,478/680 8:merui@393,479/680 9:merui@395,478/680 10:merui@394,476/680 11:merui@397,479/680 12:locus@399,478/2100 13:locus@392,481/2100 14:cleroi@394,477/1100 15:cleroi@396,478/1100 16:stell@394,499/850 17:merui@396,480/680
+visible merui@448,457/680
+last_seen
+REQUEST 40 view 450 450
+41x41 upper-left 430,470 y decreases down. ? fog # wall ~ liquid . ground U ally E enemy B building * steam W tungsten o other ore
+..........................???????????????
+..........................???????????????
+.........................????????????????
+.........................????????????????
+.........................????????????????
+.........................????????????????
+........................?????????????????
+........................?????????????????
+.......................??????????????????
+.......................??????????????????
+......................???????????????????
+#.....................???????????????????
+##...................????????????????????
+##................E.?????????????????????
+##.................??????????????????????
+##................???????????????????????
+##...............????????????????????????
+##..............?????????????????????????
+###............??????????????????????????
+.#...........????????????????????????????
+...........??????????????????????????????
+.........????????????????????????????????
+.....????????????????????????????????????
+....?????????????????????????????????????
+...??????????????????????????????????????
+..???????????????????????????????????????
+.????????????????????????????????????????
+.????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+REQUEST 41 view 370 440
+41x41 upper-left 350,460 y decreases down. ? fog # wall ~ liquid . ground U ally E enemy B building * steam W tungsten o other ore
+?########################################
+???######################################
+?????####################################
+???????##################################
+?????????################################
+????????????#############################
+???????????????##########################
+???????????????????######################
+?????????????????????????################
+????????????????????????????????????#####
+????????????????????????????????????#####
+????????????????????????????????????#####
+?????????????????????????????????????####
+?????????????????????????????????????####
+??????????????????????????????????????###
+???????????????????????????????????????##
+????????????????????????????????????????#
+????????????????????????????????????????#
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+REQUEST 42 inspect 407 473
+floor=crystalline-stone drop=null wallDrop=null steam=0.0 electrolyzer@407,473 hp=860 rot=3 items=ItemModule{} eff=0.8237989 power/s=-257 water=49.770237 ozone=50.0 hydrogen=1.6503408
+REQUEST 43 inspect 410 460
+floor=crystalline-stone drop=null wallDrop=null steam=0.0 radar@410,460 hp=60 rot=0 items=null eff=0.8237989 power/s=-257
+REQUEST 44 inspect 403 486
+floor=crystalline-stone drop=null wallDrop=null steam=0.0 reinforced-conduit@403,486 hp=250 rot=2 items=null eff=1.0 hydrogen=2.5773175
+REQUEST 45 step []
+orders
+step=6/75 remaining_s=552 objectives=0/2 losses=0 home=382,514 hp=16000 ItemModule{graphite:3000,silicon:973,beryllium:1870,tungsten:103,oxide:193}
+mobilization stocked=1111 productive_ticks=0 ground_t2=0 raids=0 neutralized=0/7,0/11 repelled=0
+builder incite@394,496 hp=500 range=27.5 cargo=copper: 0/90 queue=4 flying=false
+tank-fabricator@382,488 progress%=73 efficiency%=61 netPower/s=-327 materials=ItemModule{silicon:100,beryllium:80} rally=404,485
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=-327 materials=ItemModule{silicon:80,tungsten:60} h2=3 product=null rally=404,485
+mech-fabricator@385,510 progress%=62 efficiency%=61 netPower/s=-327 materials=ItemModule{silicon:140,beryllium:100} rally=404,485
+tank-fabricator@389,510 progress%=84 efficiency%=61 netPower/s=-327 materials=ItemModule{silicon:100,beryllium:80} rally=416,485
+mech-fabricator@391,488 progress%=62 efficiency%=61 netPower/s=-327 materials=ItemModule{silicon:140,beryllium:100} rally=412,485
+mech-refabricator@394,488 progress%=0 efficiency%=0 netPower/s=-327 materials=ItemModule{silicon:100,tungsten:80} h2=3 product=null rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:399,beryllium:319}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:319,tungsten:239}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:419,beryllium:299}
+depot@394,493 ItemModule{silicon:299,tungsten:239}
+friendly id:type@x,y/hp 1:stell@391,479/850 2:stell@390,480/850 3:stell@394,480/850 4:stell@392,477/850 5:stell@395,477/850 6:merui@396,475/680 7:merui@394,478/680 8:merui@393,479/680 9:merui@395,478/680 10:merui@394,476/680 11:merui@397,479/680 12:locus@399,478/2100 13:locus@392,481/2100 14:cleroi@394,477/1100 15:cleroi@396,478/1100 16:stell@394,499/850 17:merui@396,480/680
+visible merui@429,486/202 merui@430,485/441
+last_seen
+REQUEST 46 inspect 381 496
+floor=crystalline-vent drop=null wallDrop=null steam=1.0 vent-condenser@381,496 hp=575 rot=0 items=ItemModule{} eff=0.0 power/s=-327 water=59.99907
+REQUEST 47 inspect 384 496
+floor=crystalline-stone drop=null wallDrop=null steam=0.0 build3@384,496 hp=10 rot=2 items=null eff=1.0
+REQUEST 48 inspect 385 510
+floor=crystalline-stone drop=null wallDrop=null steam=0.0 mech-fabricator@385,510 hp=860 rot=3 items=ItemModule{silicon:140,beryllium:100} eff=0.61328804 power/s=-327
+REQUEST 49 inspect 389 510
+floor=crystalline-stone drop=null wallDrop=null steam=0.0 tank-fabricator@389,510 hp=575 rot=3 items=ItemModule{silicon:100,beryllium:80} eff=0.61328804 power/s=-327
+REQUEST 50 step [{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17],"x":418,"y":483},{"op":"rally","fx":382,"fy":488,"x":395,"y":478},{"op":"rally","fx":391,"fy":488,"x":395,"y":478}]
+orders commanded_17_skipped_0 rally_set rally_set
+step=7/75 remaining_s=544 objectives=0/2 losses=0 home=382,514 hp=16000 ItemModule{graphite:3000,silicon:1106,beryllium:2055,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=0 ground_t2=0 raids=0 neutralized=0/7,0/11 repelled=0
+builder incite@394,496 hp=500 range=27.5 cargo=copper: 0/90 queue=1 flying=false
+tank-fabricator@382,488 progress%=90 efficiency%=73 netPower/s=-113 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=-113 materials=ItemModule{silicon:80,tungsten:60} h2=4 product=null rally=404,485
+mech-fabricator@391,488 progress%=77 efficiency%=73 netPower/s=-113 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=0 efficiency%=0 netPower/s=-113 materials=ItemModule{silicon:100,tungsten:80} h2=3 product=null rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:399,beryllium:319}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:319,tungsten:239}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:419,beryllium:299}
+depot@394,493 ItemModule{silicon:299,tungsten:239}
+friendly id:type@x,y/hp 1:stell@419,482/850 2:stell@420,484/850 3:stell@420,488/850 4:stell@418,484/850 5:stell@416,484/850 6:merui@421,481/680 7:merui@422,485/680 8:merui@421,484/680 9:merui@422,481/680 10:merui@421,483/680 11:merui@422,482/680 12:locus@417,482/2100 13:locus@419,486/2100 14:cleroi@417,483/1100 15:cleroi@420,483/1100 16:stell@417,485/850 17:merui@421,485/680
+visible
+last_seen
+REQUEST 51 step [{"op":"build","block":"turbine-condenser","x":381,"y":496,"rot":0},{"op":"move","units":[16],"x":400,"y":435}]
+orders queued commanded_1_skipped_0
+step=8/75 remaining_s=536 objectives=0/2 losses=0 home=382,514 hp=16000 ItemModule{graphite:3000,silicon:1206,beryllium:2076,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=217 ground_t2=0 raids=0 neutralized=0/7,0/11 repelled=0
+builder incite@394,496 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=11 efficiency%=100 netPower/s=-3 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=11 efficiency%=100 netPower/s=-3 materials=ItemModule{silicon:80,tungsten:60} h2=5 product=locus rally=404,485
+mech-fabricator@391,488 progress%=96 efficiency%=100 netPower/s=-3 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=0 efficiency%=0 netPower/s=-3 materials=ItemModule{silicon:100,tungsten:80} h2=4 product=null rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:349,beryllium:279}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:319,tungsten:239}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:419,beryllium:299}
+depot@394,493 ItemModule{silicon:299,tungsten:239}
+friendly id:type@x,y/hp 1:stell@417,482/850 2:stell@422,484/850 3:stell@420,489/850 4:stell@422,482/850 5:stell@416,484/850 6:merui@423,478/680 7:merui@423,485/680 8:merui@423,484/680 9:merui@422,481/680 10:merui@418,483/680 11:merui@423,482/680 12:locus@416,480/2100 13:locus@419,486/2100 14:cleroi@417,483/1100 15:cleroi@420,483/1100 16:stell@431,461/850 17:merui@421,486/680
+visible
+last_seen
+REQUEST 52 step [{"op":"move","units":[16],"x":450,"y":440},{"op":"move","units":[1],"x":340,"y":440},{"op":"move","units":[2,3,4,5,6,7,8,9,10,11,12,13,14,15,17],"x":395,"y":465}]
+orders commanded_1_skipped_0 commanded_1_skipped_0 commanded_15_skipped_0
+step=9/75 remaining_s=528 objectives=0/2 losses=1 home=382,514 hp=16000 ItemModule{graphite:3000,silicon:1218,beryllium:2109,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1027 ground_t2=0 raids=0 neutralized=0/7,0/11 repelled=0
+builder incite@394,496 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=30 efficiency%=100 netPower/s=7 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=34 efficiency%=100 netPower/s=7 materials=ItemModule{silicon:80,tungsten:60} h2=5 product=locus rally=404,485
+mech-fabricator@391,488 progress%=12 efficiency%=100 netPower/s=7 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=10 efficiency%=100 netPower/s=7 materials=ItemModule{silicon:100,tungsten:80} h2=4 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:349,beryllium:279}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:319,tungsten:239}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:349,beryllium:249}
+depot@394,493 ItemModule{silicon:299,tungsten:239}
+friendly id:type@x,y/hp 1:stell@417,482/850 2:stell@422,484/850 3:stell@420,489/850 4:stell@422,482/850 5:stell@416,484/850 6:merui@423,478/680 7:merui@423,485/680 8:merui@423,484/680 9:merui@422,481/680 10:merui@418,483/680 11:merui@423,482/680 12:locus@416,480/2100 13:locus@419,486/2100 14:cleroi@417,483/1100 15:cleroi@420,483/1100 17:merui@421,486/680
+visible
+last_seen
+REQUEST 53 view 420 445
+41x41 upper-left 400,465 y decreases down. ? fog # wall ~ liquid . ground U ally E enemy B building * steam W tungsten o other ore
+##.........................#.............
+#..........................#.............
+#...#......................#.............
+#....#.#...................##............
+#..######..................##............
+#########.B................##............
+###########..............######..........
+###########................#####.........
+############...............#####.........
+###########................#####.........
+##########........###.....######.........
+###########......#####....######.........
+#######################.########.........
+#################################........
+#############################..#.........
+###########################..............
+########################...#.............
+#####################....................
+####################.....................
+####################.....................
+####################.....................
+#############....oo#.....................
+###########o.............................
+###########o.............................
+############............................?
+#############o..........................?
+##############.........................??
+############..........................???
+#######o#o##.........................????
+##..................................?????
+#..................................??????
+##................................???????
+.................................????????
+................................?????????
+...............................??????????
+.............................????????????
+............................?????????????
+..........................???????????????
+.......................??????????????????
+.....................????????????????????
+?????...........?????????????????????????
++radar@410,460 hp=60
+REQUEST 54 inspect 415 470
+floor=crystalline-stone drop=null wallDrop=null steam=0.0
+REQUEST 55 inspect 415 465
+floor=crystalline-stone drop=null wallDrop=null steam=0.0
+REQUEST 56 step [{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,17],"x":415,"y":470}]
+orders commanded_16_skipped_0
+step=10/75 remaining_s=520 objectives=0/2 losses=1 home=382,514 hp=16000 ItemModule{graphite:3000,silicon:1228,beryllium:2131,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=0 raids=0 neutralized=0/7,0/11 repelled=0
+builder incite@394,496 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=49 efficiency%=100 netPower/s=-33 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=57 efficiency%=100 netPower/s=-33 materials=ItemModule{silicon:80,tungsten:60} h2=5 product=locus rally=404,485
+mech-fabricator@391,488 progress%=29 efficiency%=100 netPower/s=-33 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=25 efficiency%=100 netPower/s=-33 materials=ItemModule{silicon:100,tungsten:80} h2=4 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:349,beryllium:279}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:319,tungsten:239}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:349,beryllium:249}
+depot@394,493 ItemModule{silicon:299,tungsten:239}
+friendly id:type@x,y/hp 1:stell@413,467/850 2:stell@415,469/850 3:stell@417,470/850 4:stell@415,466/850 5:stell@414,470/850 6:merui@411,467/680 7:merui@417,469/680 8:merui@414,469/680 9:merui@414,465/680 10:merui@413,466/680 11:merui@415,468/680 12:locus@411,469/2100 13:locus@415,472/2100 14:cleroi@414,469/1100 15:cleroi@415,471/1100 17:merui@413,471/680
+visible
+last_seen
+REQUEST 57 step [{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,17],"x":415,"y":455}]
+orders commanded_16_skipped_0
+step=11/75 remaining_s=512 objectives=0/2 losses=1 home=382,514 hp=16000 ItemModule{graphite:3000,silicon:1238,beryllium:2164,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=0 raids=0 neutralized=0/7,0/11 repelled=0
+builder incite@394,496 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=68 efficiency%=69 netPower/s=-413 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=78 efficiency%=69 netPower/s=-413 materials=ItemModule{silicon:80,tungsten:60} h2=5 product=locus rally=404,485
+mech-fabricator@391,488 progress%=45 efficiency%=69 netPower/s=-413 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=39 efficiency%=69 netPower/s=-413 materials=ItemModule{silicon:100,tungsten:80} h2=4 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:349,beryllium:279}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:319,tungsten:239}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:349,beryllium:249}
+depot@394,493 ItemModule{silicon:299,tungsten:239}
+friendly id:type@x,y/hp 1:stell@412,454/850 2:stell@417,455/850 3:stell@417,457/850 4:stell@416,454/850 5:stell@414,454/850 6:merui@415,453/680 7:merui@418,455/680 8:merui@413,453/680 9:merui@415,452/680 10:merui@416,452/680 11:merui@417,454/680 12:locus@413,456/2100 13:locus@415,456/2100 14:cleroi@415,453/1100 15:cleroi@415,456/1100 17:merui@414,457/680
+visible merui@429,459/556
+last_seen
+REQUEST 58 inspect 415 488
+floor=red-stone-vent drop=null wallDrop=null steam=1.0 turbine-condenser@415,488 hp=518 rot=0 items=null eff=1.0 power/s=-413 water=20.0
+REQUEST 59 inspect 412 501
+floor=red-stone-vent drop=null wallDrop=null steam=1.0 turbine-condenser@412,501 hp=575 rot=0 items=null eff=1.0 power/s=-413 water=20.0
+REQUEST 60 inspect 381 496
+floor=crystalline-vent drop=null wallDrop=null steam=1.0 turbine-condenser@381,496 hp=575 rot=0 items=null eff=1.0 power/s=-413 water=20.0
+REQUEST 61 inspect 340 498
+floor=carbon-vent drop=null wallDrop=null steam=1.0 turbine-condenser@340,498 hp=575 rot=1 items=null eff=1.0 power/s=-413 water=20.0
+REQUEST 62 inspect 342 487
+floor=carbon-vent drop=null wallDrop=null steam=1.0 turbine-condenser@342,487 hp=575 rot=1 items=null eff=1.0 power/s=-413 water=20.0
+REQUEST 63 step [{"op":"fly","x":407,"y":486}]
+orders builder_dispatched
+step=12/75 remaining_s=504 objectives=0/2 losses=1 home=382,514 hp=16000 ItemModule{graphite:3000,silicon:1250,beryllium:2175,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=0 raids=1 neutralized=5/7,0/11 repelled=0
+builder incite@407,486 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=87 efficiency%=79 netPower/s=-135 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=-135 materials=ItemModule{silicon:41,tungsten:31} h2=5 product=null rally=404,485
+mech-fabricator@391,488 progress%=61 efficiency%=79 netPower/s=-135 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=54 efficiency%=79 netPower/s=-135 materials=ItemModule{silicon:100,tungsten:80} h2=4 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:349,beryllium:279}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:318,tungsten:238}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:349,beryllium:249}
+depot@394,493 ItemModule{silicon:299,tungsten:239}
+friendly id:type@x,y/hp 1:stell@413,455/850 2:stell@417,455/550 3:stell@416,456/835 4:stell@414,454/850 5:stell@414,456/850 6:merui@414,452/680 7:merui@415,455/552 8:merui@412,453/680 9:merui@413,452/680 10:merui@415,452/680 11:merui@416,454/680 12:locus@412,457/2100 13:locus@416,459/1884 14:cleroi@415,453/1100 15:cleroi@415,456/1100 17:merui@415,457/671
+visible locus@428,467/1956 locus@425,470/1914
+last_seen
+REQUEST 64 look
+step=12/75 remaining_s=504 objectives=0/2 losses=1 home=382,514 hp=16000 ItemModule{graphite:3000,silicon:1250,beryllium:2175,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=0 raids=1 neutralized=5/7,0/11 repelled=0
+builder incite@407,486 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=87 efficiency%=79 netPower/s=-135 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=-135 materials=ItemModule{silicon:41,tungsten:31} h2=5 product=null rally=404,485
+mech-fabricator@391,488 progress%=61 efficiency%=79 netPower/s=-135 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=54 efficiency%=79 netPower/s=-135 materials=ItemModule{silicon:100,tungsten:80} h2=4 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:349,beryllium:279}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:318,tungsten:238}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:349,beryllium:249}
+depot@394,493 ItemModule{silicon:299,tungsten:239}
+friendly id:type@x,y/hp 1:stell@413,455/850 2:stell@417,455/550 3:stell@416,456/835 4:stell@414,454/850 5:stell@414,456/850 6:merui@414,452/680 7:merui@415,455/552 8:merui@412,453/680 9:merui@413,452/680 10:merui@415,452/680 11:merui@416,454/680 12:locus@412,457/2100 13:locus@416,459/1884 14:cleroi@415,453/1100 15:cleroi@415,456/1100 17:merui@415,457/671
+visible locus@428,467/1956 locus@425,470/1914
+last_seen
+REQUEST 65 step [{"op":"remove","x":407,"y":470}]
+orders queued
+step=13/75 remaining_s=496 objectives=0/2 losses=1 home=382,514 hp=16000 ItemModule{graphite:3000,silicon:1262,beryllium:2221,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=1 raids=1 neutralized=5/7,0/11 repelled=0
+builder incite@407,486 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=8 efficiency%=100 netPower/s=11 materials=ItemModule{silicon:97,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=8 efficiency%=100 netPower/s=11 materials=ItemModule{silicon:80,tungsten:60} h2=5 product=locus rally=404,485
+mech-fabricator@391,488 progress%=81 efficiency%=100 netPower/s=11 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=71 efficiency%=100 netPower/s=11 materials=ItemModule{silicon:100,tungsten:80} h2=4 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:302,beryllium:239}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:279,tungsten:209}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:349,beryllium:249}
+depot@394,493 ItemModule{silicon:299,tungsten:239}
+friendly id:type@x,y/hp 1:stell@413,455/850 2:stell@417,455/550 3:stell@416,456/835 4:stell@414,454/850 5:stell@414,456/850 6:merui@414,452/680 7:merui@415,455/552 8:merui@412,453/680 9:merui@413,452/680 10:merui@415,452/680 11:merui@416,454/680 12:locus@412,457/2100 13:locus@416,459/1296 14:cleroi@415,453/1100 15:cleroi@415,456/1100 17:merui@415,457/671 18:locus@403,485/1428
+visible locus@398,497/480 locus@396,499/1493
+last_seen
+REQUEST 66 step [{"op":"build","block":"turbine-condenser","x":407,"y":470,"rot":0},{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,17,18],"x":400,"y":497}]
+orders queued commanded_17_skipped_0
+step=14/75 remaining_s=488 objectives=0/2 losses=1 home=382,514 hp=15376 ItemModule{graphite:3000,silicon:1274,beryllium:2184,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=1 raids=1 neutralized=6/7,0/11 repelled=0
+builder incite@407,486 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=30 efficiency%=100 netPower/s=-52 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=35 efficiency%=100 netPower/s=-52 materials=ItemModule{silicon:80,tungsten:60} h2=5 product=locus rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=-52 materials=ItemModule{silicon:74,beryllium:54} rally=395,478
+mech-refabricator@394,488 progress%=89 efficiency%=100 netPower/s=-52 materials=ItemModule{silicon:100,tungsten:80} h2=4 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:299,beryllium:239}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:279,tungsten:209}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:345,beryllium:245}
+depot@394,493 ItemModule{silicon:299,tungsten:239}
+friendly id:type@x,y/hp 1:stell@401,481/850 2:stell@405,490/550 3:stell@403,492/835 4:stell@405,488/850 5:stell@404,490/850 6:merui@403,487/680 7:merui@400,493/552 8:merui@400,494/680 9:merui@401,491/680 10:merui@402,491/680 11:merui@401,492/680 12:locus@401,485/2100 13:locus@402,494/1296 14:cleroi@403,487/1100 15:cleroi@403,489/1100 17:merui@401,495/671 18:locus@400,497/1288
+visible locus@385,508/1325
+last_seen
+REQUEST 67 step [{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,17,18],"x":390,"y":510}]
+orders commanded_17_skipped_0
+step=15/75 remaining_s=480 objectives=0/2 losses=1 home=382,514 hp=15038 ItemModule{graphite:3000,silicon:1286,beryllium:2217,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=2 raids=1 neutralized=7/7,0/11 repelled=1
+builder incite@407,486 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=53 efficiency%=100 netPower/s=-33 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=61 efficiency%=100 netPower/s=-33 materials=ItemModule{silicon:80,tungsten:60} h2=4 product=locus rally=404,485
+mech-fabricator@391,488 progress%=7 efficiency%=100 netPower/s=-33 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=5 efficiency%=100 netPower/s=-33 materials=ItemModule{silicon:95,tungsten:80} h2=3 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:299,beryllium:239}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:279,tungsten:209}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:279,beryllium:199}
+depot@394,493 ItemModule{silicon:254,tungsten:199}
+friendly id:type@x,y/hp 1:stell@391,509/850 2:stell@390,511/550 3:stell@389,511/835 4:stell@392,510/850 5:stell@390,510/850 6:merui@389,513/680 7:merui@389,514/552 8:merui@386,510/680 9:merui@387,512/680 10:merui@387,510/680 11:merui@388,513/680 12:locus@394,509/2100 13:locus@388,508/1296 14:cleroi@390,510/1100 15:cleroi@389,511/1100 17:merui@390,514/671 18:locus@392,513/1288 19:cleroi@407,486/1100
+visible
+last_seen
+REQUEST 68 step [{"op":"move","units":[12],"x":450,"y":440},{"op":"move","units":[13],"x":415,"y":430},{"op":"move","units":[19],"x":390,"y":510}]
+orders commanded_1_skipped_0 commanded_1_skipped_0 commanded_1_skipped_0
+step=16/75 remaining_s=472 objectives=0/2 losses=1 home=382,514 hp=15038 ItemModule{graphite:3000,silicon:1302,beryllium:2250,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=2 raids=1 neutralized=7/7,0/11 repelled=1
+builder incite@407,486 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=76 efficiency%=100 netPower/s=97 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=88 efficiency%=100 netPower/s=97 materials=ItemModule{silicon:80,tungsten:60} h2=3 product=locus rally=404,485
+mech-fabricator@391,488 progress%=27 efficiency%=100 netPower/s=97 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=23 efficiency%=100 netPower/s=97 materials=ItemModule{silicon:100,tungsten:80} h2=3 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:299,beryllium:239}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:279,tungsten:209}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:279,beryllium:199}
+depot@394,493 ItemModule{silicon:249,tungsten:199}
+friendly id:type@x,y/hp 1:stell@390,509/850 2:stell@390,512/550 3:stell@388,511/835 4:stell@391,511/850 5:stell@389,510/850 6:merui@389,513/680 7:merui@388,514/552 8:merui@386,510/680 9:merui@386,512/680 10:merui@387,510/680 11:merui@388,513/680 12:locus@419,498/2100 13:locus@415,492/1296 14:cleroi@388,510/1100 15:cleroi@389,512/1100 17:merui@390,514/671 18:locus@392,513/1288 19:cleroi@390,510/1100
+visible
+last_seen
+REQUEST 69 step []
+orders
+step=17/75 remaining_s=464 objectives=0/2 losses=1 home=382,514 hp=15038 ItemModule{graphite:3000,silicon:1314,beryllium:2283,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=3 raids=1 neutralized=7/7,0/11 repelled=1
+builder incite@407,486 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=99 efficiency%=100 netPower/s=187 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=187 materials=ItemModule{silicon:80,tungsten:60} h2=3 product=null rally=404,485
+mech-fabricator@391,488 progress%=47 efficiency%=100 netPower/s=187 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=41 efficiency%=100 netPower/s=187 materials=ItemModule{silicon:100,tungsten:80} h2=2 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:299,beryllium:239}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:239,tungsten:179}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:279,beryllium:199}
+depot@394,493 ItemModule{silicon:249,tungsten:199}
+friendly id:type@x,y/hp 1:stell@390,509/850 2:stell@390,512/550 3:stell@388,511/835 4:stell@391,511/850 5:stell@389,510/850 6:merui@389,513/680 7:merui@388,514/552 8:merui@386,510/680 9:merui@386,512/680 10:merui@387,510/680 11:merui@388,513/680 12:locus@437,468/2100 13:locus@430,464/1296 14:cleroi@388,510/1100 15:cleroi@389,512/1100 17:merui@390,514/671 18:locus@392,513/1288 19:cleroi@390,510/1100 20:locus@403,485/2100
+visible
+last_seen
+REQUEST 70 step [{"op":"move","units":[20],"x":390,"y":510}]
+orders commanded_1_skipped_0
+step=18/75 remaining_s=456 objectives=0/2 losses=1 home=382,514 hp=15038 ItemModule{graphite:3000,silicon:1326,beryllium:2316,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=3 raids=1 neutralized=7/7,0/11 repelled=1
+builder incite@407,486 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=21 efficiency%=100 netPower/s=-153 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=24 efficiency%=100 netPower/s=-153 materials=ItemModule{silicon:80,tungsten:60} h2=3 product=locus rally=404,485
+mech-fabricator@391,488 progress%=67 efficiency%=100 netPower/s=-153 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=59 efficiency%=100 netPower/s=-153 materials=ItemModule{silicon:100,tungsten:80} h2=2 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:249,beryllium:199}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:239,tungsten:179}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:279,beryllium:199}
+depot@394,493 ItemModule{silicon:249,tungsten:199}
+friendly id:type@x,y/hp 1:stell@389,511/850 2:stell@390,512/550 3:stell@388,512/835 4:stell@391,511/850 5:stell@388,509/850 6:merui@389,513/680 7:merui@388,515/552 8:merui@385,510/680 9:merui@386,512/680 10:merui@386,510/680 11:merui@387,513/680 12:locus@450,441/1320 13:locus@417,432/1296 14:cleroi@388,510/1100 15:cleroi@389,512/1100 17:merui@390,514/671 18:locus@392,513/1288 19:cleroi@390,510/1100 20:locus@391,509/2100
+visible breach@459,424 hp=1620 range=24 breach@459,428 hp=1620 range=24
+last_seen
+REQUEST 71 step [{"op":"move","units":[12],"x":450,"y":415},{"op":"fly","x":415,"y":455}]
+orders commanded_1_skipped_0 builder_dispatched
+step=19/75 remaining_s=448 objectives=0/2 losses=2 home=382,514 hp=15038 ItemModule{graphite:3000,silicon:1340,beryllium:2349,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=3 raids=1 neutralized=7/7,0/11 repelled=1
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=44 efficiency%=100 netPower/s=37 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=50 efficiency%=100 netPower/s=37 materials=ItemModule{silicon:80,tungsten:60} h2=2 product=locus rally=404,485
+mech-fabricator@391,488 progress%=87 efficiency%=100 netPower/s=37 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=76 efficiency%=100 netPower/s=37 materials=ItemModule{silicon:100,tungsten:80} h2=2 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:249,beryllium:199}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:239,tungsten:179}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:279,beryllium:199}
+depot@394,493 ItemModule{silicon:249,tungsten:199}
+friendly id:type@x,y/hp 1:stell@389,511/850 2:stell@390,512/550 3:stell@388,512/835 4:stell@391,511/850 5:stell@388,509/850 6:merui@389,513/680 7:merui@388,515/552 8:merui@385,510/680 9:merui@386,512/680 10:merui@386,510/680 11:merui@387,513/680 13:locus@416,431/1296 14:cleroi@388,510/1100 15:cleroi@389,512/1100 17:merui@390,514/671 18:locus@392,513/1288 19:cleroi@390,510/1100 20:locus@391,509/2100
+visible
+last_seen step18:breach@459,424 hp=1620 range=24 step18:breach@459,428 hp=1620 range=24
+REQUEST 72 step [{"op":"build","block":"beam-node","x":415,"y":460,"rot":0},{"op":"build","block":"beam-node","x":415,"y":450,"rot":0},{"op":"build","block":"beam-node","x":415,"y":440,"rot":0},{"op":"build","block":"radar","x":415,"y":430,"rot":0},{"op":"move","units":[13],"x":360,"y":430}]
+orders queued not_buildable queued not_buildable commanded_1_skipped_0
+step=20/75 remaining_s=440 objectives=0/2 losses=2 home=382,514 hp=15038 ItemModule{graphite:3000,silicon:1354,beryllium:2366,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=3 raids=1 neutralized=7/7,0/11 repelled=1
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=67 efficiency%=100 netPower/s=187 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=77 efficiency%=100 netPower/s=187 materials=ItemModule{silicon:80,tungsten:60} h2=2 product=locus rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=187 materials=ItemModule{silicon:110,beryllium:90} rally=395,478
+mech-refabricator@394,488 progress%=94 efficiency%=100 netPower/s=187 materials=ItemModule{silicon:100,tungsten:80} h2=1 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:249,beryllium:199}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:239,tungsten:179}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:239,beryllium:159}
+depot@394,493 ItemModule{silicon:249,tungsten:199}
+friendly id:type@x,y/hp 1:stell@389,511/850 2:stell@390,512/550 3:stell@388,512/835 4:stell@391,511/850 5:stell@388,509/850 6:merui@389,513/680 7:merui@388,515/552 8:merui@385,510/680 9:merui@386,512/680 10:merui@386,510/680 11:merui@387,513/680 13:locus@416,431/1296 14:cleroi@388,510/1100 15:cleroi@389,512/1100 17:merui@390,514/671 18:locus@392,513/1288 19:cleroi@390,510/1100 20:locus@391,509/2100
+visible merui@432,468/561 merui@430,469/501
+last_seen step18:breach@459,424 hp=1620 range=24 step18:breach@459,428 hp=1620 range=24
+REQUEST 73 step [{"op":"build","block":"beam-node","x":420,"y":440,"rot":0},{"op":"build","block":"radar","x":420,"y":430,"rot":0},{"op":"move","units":[13],"x":400,"y":430}]
+orders queued queued commanded_1_skipped_0
+step=21/75 remaining_s=432 objectives=0/2 losses=2 home=382,514 hp=15038 ItemModule{graphite:3000,silicon:1306,beryllium:2364,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=5 raids=1 neutralized=7/7,0/11 repelled=1
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=90 efficiency%=100 netPower/s=117 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=117 materials=ItemModule{silicon:57,tungsten:47} h2=1 product=null rally=404,485
+mech-fabricator@391,488 progress%=13 efficiency%=100 netPower/s=117 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=11 efficiency%=100 netPower/s=117 materials=ItemModule{silicon:100,tungsten:80} h2=1 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:249,beryllium:199}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:222,tungsten:162}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:209,beryllium:149}
+depot@394,493 ItemModule{silicon:199,tungsten:159}
+friendly id:type@x,y/hp 1:stell@389,511/850 2:stell@390,512/550 3:stell@388,512/835 4:stell@391,511/850 5:stell@388,509/850 6:merui@389,513/680 7:merui@388,515/552 8:merui@385,510/680 9:merui@386,512/680 10:merui@386,510/680 11:merui@387,513/680 13:locus@401,430/1296 14:cleroi@388,510/1100 15:cleroi@389,512/1100 17:merui@390,514/671 18:locus@392,513/1288 19:cleroi@390,510/1100 20:locus@391,509/2100 21:cleroi@412,485/1100 22:locus@388,487/2100
+visible
+last_seen step18:breach@459,424 hp=1620 range=24 step18:breach@459,428 hp=1620 range=24
+REQUEST 74 view 420 400
+41x41 upper-left 400,420 y decreases down. ? fog # wall ~ liquid . ground U ally E enemy B building * steam W tungsten o other ore
+......................???????????????????
+.....................????????????????????
+....................?????????????????????
+....................?????????????????????
+...................??????????????????????
+..................???????????????????????
+.................????????????????????????
+................?????????????????????????
+...............??????????????????????????
+.............????????????????????????????
+............?????????????????????????????
+.........????????????????????????????????
+......???????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+REQUEST 75 view 380 430
+41x41 upper-left 360,450 y decreases down. ? fog # wall ~ liquid . ground U ally E enemy B building * steam W tungsten o other ore
+????????????????#########################
+?????????????????########################
+?????????????????########################
+??????????????????#######################
+??????????????????#######################
+??????????????????#######################
+???????????????????######################
+???????????????????######################
+????????????????????#####################
+?????????????????????####################
+?????????????????????####################
+?????????????????????####################
+?????????????????????####################
+????????????????????#####################
+????????????????????#####################
+????????????????????#####################
+???????????????????######################
+???????????????????##################....
+???????????????????################......
+???????????????????###############.......
+???????????????????###############.......
+???????????????????################......
+???????????????????################......
+???????????????????################......
+???????????????????################......
+????????????????????###############......
+????????????????????###############......
+????????????????????###############......
+?????????????????????############........
+?????????????????????##########..........
+?????????????????????##########..........
+??????????????????????###.######.........
+???????????????????????##.######.........
+???????????????????????.#..#####.........
+????????????????????????....###..........
+?????????????????????????................
+??????????????????????????...............
+???????????????????????????..............
+????????????????????????????.............
+??????????????????????????????...........
+???????????????????????????????..........
+REQUEST 76 inspect 420 430
+floor=crystalline-stone drop=null wallDrop=null steam=0.0 radar@420,430 hp=60 rot=0 items=null eff=0.0 power/s=-36
+REQUEST 77 inspect 420 440
+floor=crystalline-stone drop=null wallDrop=null steam=0.0 beam-node@420,440 hp=90 rot=0 items=null eff=1.0 power/s=-36
+REQUEST 78 step [{"op":"build","block":"beam-node","x":430,"y":440,"rot":0},{"op":"build","block":"beam-node","x":430,"y":450,"rot":0},{"op":"build","block":"beam-node","x":430,"y":460,"rot":0},{"op":"build","block":"beam-node","x":420,"y":460,"rot":0},{"op":"build","block":"beam-node","x":420,"y":470,"rot":0},{"op":"move","units":[13],"x":395,"y":420},{"op":"move","units":[21,22],"x":390,"y":510}]
+orders queued queued queued queued queued commanded_1_skipped_0 commanded_2_skipped_0
+step=22/75 remaining_s=424 objectives=0/2 losses=2 home=382,514 hp=15038 ItemModule{graphite:3000,silicon:1318,beryllium:2348,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=5 raids=1 neutralized=7/7,0/11 repelled=1
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=12 efficiency%=100 netPower/s=-129 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=13 efficiency%=100 netPower/s=-129 materials=ItemModule{silicon:80,tungsten:60} h2=1 product=locus rally=404,485
+mech-fabricator@391,488 progress%=33 efficiency%=100 netPower/s=-129 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=28 efficiency%=100 netPower/s=-129 materials=ItemModule{silicon:100,tungsten:80} h2=0 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:199,beryllium:159}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:199,tungsten:149}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:209,beryllium:149}
+depot@394,493 ItemModule{silicon:199,tungsten:159}
+friendly id:type@x,y/hp 1:stell@389,511/850 2:stell@390,513/550 3:stell@387,512/835 4:stell@392,512/850 5:stell@387,510/850 6:merui@389,513/680 7:merui@388,515/552 8:merui@385,511/680 9:merui@386,512/680 10:merui@386,510/680 11:merui@387,513/680 13:locus@395,421/1296 14:cleroi@388,510/1100 15:cleroi@389,513/1100 17:merui@390,514/671 18:locus@392,514/1288 19:cleroi@390,511/1100 20:locus@392,509/2100 21:cleroi@390,509/1100 22:locus@390,509/2100
+visible
+last_seen step18:breach@459,424 hp=1620 range=24 step18:breach@459,428 hp=1620 range=24
+REQUEST 79 step [{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,17,18,19,20,21,22],"x":395,"y":495},{"op":"move","units":[13],"x":385,"y":415}]
+orders commanded_19_skipped_0 commanded_1_skipped_0
+step=23/75 remaining_s=416 objectives=0/2 losses=2 home=382,514 hp=15038 ItemModule{graphite:3000,silicon:1334,beryllium:2381,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=5 raids=1 neutralized=7/7,0/11 repelled=1
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=34 efficiency%=100 netPower/s=181 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=39 efficiency%=100 netPower/s=181 materials=ItemModule{silicon:80,tungsten:60} h2=0 product=locus rally=404,485
+mech-fabricator@391,488 progress%=53 efficiency%=100 netPower/s=181 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=46 efficiency%=100 netPower/s=181 materials=ItemModule{silicon:100,tungsten:80} h2=0 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:199,beryllium:159}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:199,tungsten:149}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:209,beryllium:149}
+depot@394,493 ItemModule{silicon:199,tungsten:159}
+friendly id:type@x,y/hp 1:stell@395,496/850 2:stell@394,498/550 3:stell@392,495/835 4:stell@397,493/850 5:stell@394,495/850 6:merui@395,494/680 7:merui@393,495/552 8:merui@396,492/680 9:merui@394,492/680 10:merui@396,491/680 11:merui@396,494/680 13:locus@386,415/1296 14:cleroi@394,494/1100 15:cleroi@395,495/1100 17:merui@396,495/671 18:locus@396,497/1288 19:cleroi@397,495/1100 20:locus@398,495/2100 21:cleroi@396,493/1100 22:locus@392,497/2100
+visible
+last_seen step18:breach@459,424 hp=1620 range=24 step18:breach@459,428 hp=1620 range=24
+REQUEST 80 step [{"op":"remove","x":407,"y":470},{"op":"move","units":[13],"x":360,"y":415}]
+orders queued commanded_1_skipped_0
+step=24/75 remaining_s=408 objectives=0/2 losses=2 home=382,514 hp=15038 ItemModule{graphite:3000,silicon:1346,beryllium:2444,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=5 raids=1 neutralized=7/7,0/11 repelled=1
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=57 efficiency%=100 netPower/s=322 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=41 efficiency%=0 netPower/s=322 materials=ItemModule{silicon:80,tungsten:60} h2=0 product=locus rally=404,485
+mech-fabricator@391,488 progress%=73 efficiency%=100 netPower/s=322 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=47 efficiency%=0 netPower/s=322 materials=ItemModule{silicon:100,tungsten:80} h2=0 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:199,beryllium:159}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:199,tungsten:149}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:209,beryllium:149}
+depot@394,493 ItemModule{silicon:199,tungsten:159}
+friendly id:type@x,y/hp 1:stell@395,496/850 2:stell@395,498/550 3:stell@392,495/835 4:stell@397,492/850 5:stell@394,495/850 6:merui@394,494/680 7:merui@393,494/552 8:merui@395,491/680 9:merui@394,492/680 10:merui@396,491/680 11:merui@395,493/680 13:locus@386,415/1296 14:cleroi@394,494/1100 15:cleroi@395,495/1100 17:merui@395,494/671 18:locus@397,497/1288 19:cleroi@397,495/1100 20:locus@397,495/2100 21:cleroi@396,493/1100 22:locus@393,497/2100
+visible
+last_seen step18:breach@459,424 hp=1620 range=24 step18:breach@459,428 hp=1620 range=24
+REQUEST 81 step [{"op":"build","block":"vent-condenser","x":407,"y":470,"rot":0},{"op":"move","units":[13],"x":392,"y":410}]
+orders queued commanded_1_skipped_0
+step=25/75 remaining_s=400 objectives=0/2 losses=2 home=382,514 hp=15038 ItemModule{graphite:3000,silicon:1358,beryllium:2417,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=5 raids=1 neutralized=7/7,0/11 repelled=1
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=80 efficiency%=100 netPower/s=-374 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=65 efficiency%=100 netPower/s=-374 materials=ItemModule{silicon:80,tungsten:60} h2=0 product=locus rally=404,485
+mech-fabricator@391,488 progress%=93 efficiency%=100 netPower/s=-374 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=62 efficiency%=100 netPower/s=-374 materials=ItemModule{silicon:100,tungsten:80} h2=0 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:199,beryllium:159}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:199,tungsten:149}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:209,beryllium:149}
+depot@394,493 ItemModule{silicon:199,tungsten:159}
+friendly id:type@x,y/hp 1:stell@395,496/850 2:stell@395,498/550 3:stell@392,495/835 4:stell@397,492/850 5:stell@394,495/850 6:merui@394,494/680 7:merui@393,494/552 8:merui@395,491/680 9:merui@394,492/680 10:merui@396,491/680 11:merui@395,493/680 13:locus@391,410/1296 14:cleroi@394,494/1100 15:cleroi@395,495/1100 17:merui@395,494/671 18:locus@397,497/1288 19:cleroi@397,495/1100 20:locus@397,495/2100 21:cleroi@396,493/1100 22:locus@393,497/2100
+visible
+last_seen step18:breach@459,424 hp=1620 range=24 step18:breach@459,428 hp=1620 range=24
+REQUEST 82 step [{"op":"move","units":[13],"x":395,"y":400}]
+orders commanded_1_skipped_0
+step=26/75 remaining_s=392 objectives=0/2 losses=2 home=382,514 hp=15038 ItemModule{graphite:3000,silicon:1370,beryllium:2450,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=5 raids=1 neutralized=7/7,0/11 repelled=1
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=0 efficiency%=0 netPower/s=-99 materials=ItemModule{silicon:66,beryllium:56} rally=395,478
+tank-refabricator@385,488 progress%=91 efficiency%=100 netPower/s=-99 materials=ItemModule{silicon:80,tungsten:60} h2=0 product=locus rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=-99 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=80 efficiency%=95 netPower/s=-99 materials=ItemModule{silicon:100,tungsten:80} h2=0 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:183,beryllium:143}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:199,tungsten:149}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:139,beryllium:99}
+depot@394,493 ItemModule{silicon:199,tungsten:159}
+friendly id:type@x,y/hp 1:stell@395,496/850 2:stell@395,498/550 3:stell@392,495/835 4:stell@397,492/850 5:stell@394,495/850 6:merui@394,494/680 7:merui@393,494/552 8:merui@395,491/680 9:merui@394,492/680 10:merui@396,491/680 11:merui@395,493/680 13:locus@395,401/1296 14:cleroi@394,494/1100 15:cleroi@395,495/1100 17:merui@395,494/671 18:locus@397,497/1288 19:cleroi@397,495/1100 20:locus@397,495/2100 21:cleroi@396,493/1100 22:locus@393,497/2100
+visible
+last_seen step18:breach@459,424 hp=1620 range=24 step18:breach@459,428 hp=1620 range=24
+REQUEST 83 view 395 390
+41x41 upper-left 375,410 y decreases down. ? fog # wall ~ liquid . ground U ally E enemy B building * steam W tungsten o other ore
+##########...............................
+##########...............................
+############.............................
+###############..........................
+###############..........................
+###############..........................
+##############...........................
+#############............................
+##########.#.............................
+#########...........U....................
+#######..................................
+####.....................................
+###.#....................................
+.#.......................................
+.........................................
+.........................................
+.........................................
+.........................................
+.........................................
+.........................................
+?.......................................?
+??.....................................??
+??.....................................??
+???...................................???
+????.................................????
+?????...............................?????
+??????.............................??????
+???????...........................???????
+?????????.......................?????????
+??????????.....................??????????
+?????????????...............?????????????
+????????????????.........????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+REQUEST 84 step [{"op":"move","units":[13],"x":350,"y":400}]
+orders commanded_1_skipped_0
+step=27/75 remaining_s=384 objectives=0/2 losses=2 home=382,514 hp=15038 ItemModule{graphite:3000,silicon:1386,beryllium:2481,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=6 raids=2 neutralized=7/7,0/11 repelled=1
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=15 efficiency%=100 netPower/s=-23 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=16 efficiency%=100 netPower/s=-23 materials=ItemModule{silicon:80,tungsten:60} h2=0 product=locus rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=-23 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=97 efficiency%=100 netPower/s=-23 materials=ItemModule{silicon:100,tungsten:80} h2=0 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:149,beryllium:119}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:159,tungsten:119}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:139,beryllium:99}
+depot@394,493 ItemModule{silicon:199,tungsten:159}
+friendly id:type@x,y/hp 1:stell@395,496/850 2:stell@395,498/550 3:stell@392,495/835 4:stell@397,492/850 5:stell@394,495/850 6:merui@394,494/680 7:merui@393,494/552 8:merui@395,491/680 9:merui@394,492/680 10:merui@396,491/680 11:merui@395,493/680 13:locus@395,401/1296 14:cleroi@394,494/1100 15:cleroi@395,495/1100 17:merui@395,494/671 18:locus@397,497/1288 19:cleroi@397,495/1100 20:locus@397,495/2100 21:cleroi@396,493/1100 22:locus@393,497/2100 23:locus@403,485/2100
+visible locus@432,459/2098 locus@431,461/2098 locus@429,463/2099 locus@428,466/2099 merui@425,468/680 merui@429,461/678 merui@428,464/680 merui@426,467/680 merui@424,469/441 merui@423,470/381 merui@432,457/680
+last_seen step18:breach@459,424 hp=1620 range=24 step18:breach@459,428 hp=1620 range=24
+REQUEST 85 step [{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,17,18,19,20,21,22,23],"x":420,"y":485},{"op":"move","units":[13],"x":395,"y":380}]
+orders commanded_20_skipped_0 commanded_1_skipped_0
+step=28/75 remaining_s=376 objectives=0/2 losses=2 home=382,514 hp=15038 ItemModule{graphite:3000,silicon:1398,beryllium:2505,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=7 raids=2 neutralized=7/7,4/11 repelled=1
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=37 efficiency%=100 netPower/s=-167 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=43 efficiency%=100 netPower/s=-167 materials=ItemModule{silicon:80,tungsten:60} h2=0 product=locus rally=404,485
+mech-fabricator@391,488 progress%=16 efficiency%=100 netPower/s=-167 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=14 efficiency%=100 netPower/s=-167 materials=ItemModule{silicon:100,tungsten:80} h2=0 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:149,beryllium:119}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:159,tungsten:119}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:139,beryllium:99}
+depot@394,493 ItemModule{silicon:149,tungsten:119}
+friendly id:type@x,y/hp 1:stell@420,486/850 2:stell@420,488/550 3:stell@418,488/835 4:stell@422,486/850 5:stell@419,487/850 6:merui@422,483/680 7:merui@420,483/552 8:merui@423,486/680 9:merui@423,483/680 10:merui@424,485/680 11:merui@422,484/680 13:locus@395,381/1296 14:cleroi@419,485/1007 15:cleroi@421,487/1100 17:merui@421,485/671 18:locus@416,490/1288 19:cleroi@422,486/1100 20:locus@419,485/2100 21:cleroi@421,484/1069 22:locus@415,492/2072 23:locus@420,481/1584 24:cleroi@412,485/200
+visible locus@405,489/849 locus@403,491/1730 locus@401,493/1711 locus@399,496/1363 merui@399,492/594 merui@397,494/418 merui@396,497/237
+last_seen step18:breach@459,424 hp=1620 range=24 step18:breach@459,428 hp=1620 range=24
+REQUEST 86 step [{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,17,18,19,20,21,22,23,24],"x":400,"y":495},{"op":"move","units":[13],"x":360,"y":380}]
+orders commanded_21_skipped_0 commanded_1_skipped_0
+step=29/75 remaining_s=368 objectives=0/2 losses=3 home=382,514 hp=13436 ItemModule{graphite:3000,silicon:1410,beryllium:2538,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=7 raids=2 neutralized=7/7,6/11 repelled=1
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=57 efficiency%=70 netPower/s=-147 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=66 efficiency%=70 netPower/s=-147 materials=ItemModule{silicon:80,tungsten:60} h2=0 product=locus rally=404,485
+mech-fabricator@391,488 progress%=33 efficiency%=70 netPower/s=-147 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=29 efficiency%=70 netPower/s=-147 materials=ItemModule{silicon:100,tungsten:80} h2=0 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:149,beryllium:119}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:159,tungsten:119}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:139,beryllium:99}
+depot@394,493 ItemModule{silicon:149,tungsten:119}
+friendly id:type@x,y/hp 1:stell@400,496/850 2:stell@399,496/550 3:stell@398,498/835 4:stell@402,497/850 5:stell@399,495/850 6:merui@397,497/680 7:merui@398,494/552 8:merui@400,497/680 9:merui@399,492/680 10:merui@398,496/680 11:merui@399,493/680 13:locus@361,380/905 14:cleroi@398,495/1007 15:cleroi@399,497/1100 17:merui@396,498/671 18:locus@396,495/1288 19:cleroi@401,495/1100 20:locus@401,494/2100 21:cleroi@399,494/1069 22:locus@399,500/1708 23:locus@403,495/1584
+visible breach@357,359 hp=1620 range=24 merui@385,511/237 locus@386,508/1571 locus@384,510/1342 merui@383,506/541 merui@383,507/383
+last_seen step18:breach@459,424 hp=1620 range=24 step18:breach@459,428 hp=1620 range=24
+REQUEST 87 step [{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,17,18,19,20,21,22,23],"x":385,"y":510},{"op":"move","units":[13],"x":330,"y":380}]
+orders commanded_20_skipped_0 commanded_1_skipped_0
+step=30/75 remaining_s=360 objectives=0/2 losses=4 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:2560,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=7 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=77 efficiency%=100 netPower/s=43 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=89 efficiency%=100 netPower/s=43 materials=ItemModule{silicon:80,tungsten:60} h2=0 product=locus rally=404,485
+mech-fabricator@391,488 progress%=51 efficiency%=100 netPower/s=43 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=44 efficiency%=100 netPower/s=43 materials=ItemModule{silicon:100,tungsten:80} h2=0 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:149,beryllium:119}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:159,tungsten:119}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:139,beryllium:99}
+depot@394,493 ItemModule{silicon:149,tungsten:119}
+friendly id:type@x,y/hp 1:stell@385,507/850 2:stell@384,509/550 3:stell@382,511/835 4:stell@388,506/850 5:stell@387,511/850 6:merui@384,513/680 7:merui@383,510/552 8:merui@385,512/680 9:merui@386,511/680 10:merui@385,514/680 11:merui@383,508/680 14:cleroi@383,510/1007 15:cleroi@384,512/1100 17:merui@387,513/671 18:locus@384,511/1288 19:cleroi@386,510/1100 20:locus@386,506/2100 21:cleroi@384,509/1069 22:locus@386,509/1708 23:locus@388,508/1584
+visible
+last_seen step29:breach@357,359 hp=1620 range=24 step18:breach@459,424 hp=1620 range=24 step18:breach@459,428 hp=1620 range=24
+REQUEST 88 step [{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,17,18,19,20,21,22,23],"x":450,"y":450}]
+orders commanded_20_skipped_0
+step=31/75 remaining_s=352 objectives=0/2 losses=4 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:2593,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=8 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=98 efficiency%=100 netPower/s=103 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=103 materials=ItemModule{silicon:80,tungsten:60} h2=0 product=null rally=404,485
+mech-fabricator@391,488 progress%=69 efficiency%=100 netPower/s=103 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=60 efficiency%=100 netPower/s=103 materials=ItemModule{silicon:100,tungsten:80} h2=0 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:149,beryllium:119}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:119,tungsten:89}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:139,beryllium:99}
+depot@394,493 ItemModule{silicon:149,tungsten:119}
+friendly id:type@x,y/hp 1:stell@402,499/850 2:stell@394,501/550 3:stell@402,498/835 4:stell@413,496/850 5:stell@418,499/850 6:merui@413,487/680 7:merui@409,483/552 8:merui@414,488/680 9:merui@413,486/680 10:merui@416,485/680 11:merui@414,480/680 14:cleroi@409,486/1007 15:cleroi@411,487/1100 17:merui@417,483/671 18:locus@396,501/1288 19:cleroi@412,486/1100 20:locus@415,496/2100 21:cleroi@410,485/1069 22:locus@409,497/1708 23:locus@404,499/1584 25:locus@400,485/2100
+visible
+last_seen step29:breach@357,359 hp=1620 range=24 step18:breach@459,424 hp=1620 range=24 step18:breach@459,428 hp=1620 range=24
+REQUEST 89 step [{"op":"move","units":[25],"x":450,"y":450}]
+orders commanded_1_skipped_0
+step=32/75 remaining_s=344 objectives=0/2 losses=4 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:2626,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=8 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=17 efficiency%=92 netPower/s=-77 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=19 efficiency%=92 netPower/s=-77 materials=ItemModule{silicon:80,tungsten:60} h2=0 product=locus rally=404,485
+mech-fabricator@391,488 progress%=87 efficiency%=92 netPower/s=-77 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=77 efficiency%=92 netPower/s=-77 materials=ItemModule{silicon:100,tungsten:80} h2=0 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:99,beryllium:79}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:119,tungsten:89}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:139,beryllium:99}
+depot@394,493 ItemModule{silicon:149,tungsten:119}
+friendly id:type@x,y/hp 1:stell@431,481/850 2:stell@426,488/550 3:stell@430,480/835 4:stell@439,468/850 5:stell@442,463/850 6:merui@443,457/680 7:merui@443,456/552 8:merui@444,457/680 9:merui@444,455/680 10:merui@446,454/680 11:merui@447,452/680 14:cleroi@435,462/1007 15:cleroi@437,463/1100 17:merui@448,453/671 18:locus@427,486/1288 19:cleroi@439,461/1100 20:locus@435,474/2100 21:cleroi@437,461/1069 22:locus@432,478/1708 23:locus@435,477/1584 25:locus@428,466/2100
+visible
+last_seen step29:breach@357,359 hp=1620 range=24 step18:breach@459,424 hp=1620 range=24 step18:breach@459,428 hp=1620 range=24
+REQUEST 90 step [{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,17,18,19,20,21,22,23,25],"x":445,"y":440}]
+orders commanded_21_skipped_0
+step=33/75 remaining_s=336 objectives=0/2 losses=5 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:2648,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=8 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=38 efficiency%=100 netPower/s=13 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=44 efficiency%=100 netPower/s=13 materials=ItemModule{silicon:80,tungsten:60} h2=0 product=locus rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=13 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+mech-refabricator@394,488 progress%=93 efficiency%=100 netPower/s=13 materials=ItemModule{silicon:100,tungsten:80} h2=0 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:99,beryllium:79}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:119,tungsten:89}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:109,beryllium:69}
+depot@394,493 ItemModule{silicon:149,tungsten:119}
+friendly id:type@x,y/hp 1:stell@445,443/850 2:stell@442,450/550 3:stell@444,444/835 4:stell@449,439/821 5:stell@447,436/705 6:merui@444,437/620 7:merui@442,438/513 8:merui@449,440/677 9:merui@448,437/495 10:merui@445,435/467 11:merui@443,436/350 14:cleroi@445,440/1007 15:cleroi@447,440/1041 18:locus@442,448/1288 19:cleroi@447,438/949 20:locus@446,438/2100 21:cleroi@444,438/1010 22:locus@443,442/1708 23:locus@445,441/1584 25:locus@443,439/2100
+visible breach@459,420 hp=1620 range=24 breach@459,424 hp=1620 range=24 breach@459,428 hp=965 range=24
+last_seen step29:breach@357,359 hp=1620 range=24
+REQUEST 91 step [{"op":"attack","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,18,19,20,21,22,23,25],"x":459,"y":428}]
+orders commanded_20_skipped_0
+step=34/75 remaining_s=328 objectives=0/2 losses=5 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:2681,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=9 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=61 efficiency%=100 netPower/s=-77 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=70 efficiency%=100 netPower/s=-77 materials=ItemModule{silicon:80,tungsten:60} h2=0 product=locus rally=404,485
+mech-fabricator@391,488 progress%=11 efficiency%=100 netPower/s=-77 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=9 efficiency%=100 netPower/s=-77 materials=ItemModule{silicon:100,tungsten:80} h2=0 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:99,beryllium:79}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:119,tungsten:89}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:69,beryllium:49}
+depot@394,493 ItemModule{silicon:99,tungsten:79}
+friendly id:type@x,y/hp 1:stell@448,442/850 2:stell@445,445/550 3:stell@446,441/835 4:stell@449,438/821 5:stell@448,435/618 6:merui@446,436/558 7:merui@445,435/513 8:merui@450,440/677 9:merui@449,437/311 10:merui@447,434/308 11:merui@446,433/350 14:cleroi@447,438/1007 15:cleroi@449,439/1041 18:locus@446,443/1288 19:cleroi@449,437/741 20:locus@447,438/2100 21:cleroi@446,436/980 22:locus@444,439/1708 23:locus@448,440/1584 25:locus@444,436/2100 26:cleroi@412,485/1100
+visible breach@459,420 hp=1259 range=24
+last_seen step29:breach@357,359 hp=1620 range=24
+REQUEST 92 step [{"op":"attack","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,18,19,20,21,22,23,25],"x":459,"y":420},{"op":"move","units":[26],"x":445,"y":440}]
+orders commanded_20_skipped_0 commanded_1_skipped_0
+step=35/75 remaining_s=320 objectives=0/2 losses=5 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:2714,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=9 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=83 efficiency%=92 netPower/s=-77 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=96 efficiency%=92 netPower/s=-77 materials=ItemModule{silicon:80,tungsten:60} h2=0 product=locus rally=404,485
+mech-fabricator@391,488 progress%=30 efficiency%=92 netPower/s=-77 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=26 efficiency%=92 netPower/s=-77 materials=ItemModule{silicon:100,tungsten:80} h2=0 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:99,beryllium:79}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:119,tungsten:89}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:69,beryllium:49}
+depot@394,493 ItemModule{silicon:99,tungsten:79}
+friendly id:type@x,y/hp 1:stell@452,438/850 2:stell@449,439/550 3:stell@450,434/835 4:stell@451,433/821 5:stell@451,431/618 6:merui@449,430/558 7:merui@448,430/513 8:merui@453,433/677 9:merui@453,432/311 10:merui@450,430/308 11:merui@449,429/350 14:cleroi@450,433/1007 15:cleroi@452,434/1041 18:locus@450,437/1288 19:cleroi@452,432/741 20:locus@449,432/2100 21:cleroi@449,431/980 22:locus@448,435/1708 23:locus@452,435/1584 25:locus@447,432/2100 26:cleroi@433,456/1100
+visible
+last_seen step29:breach@357,359 hp=1620 range=24
+REQUEST 93 step [{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,18,19,20,21,22,23,25,26],"x":480,"y":400}]
+orders commanded_21_skipped_0
+step=36/75 remaining_s=312 objectives=0/2 losses=5 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:2747,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=10 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=5 efficiency%=100 netPower/s=-77 materials=ItemModule{silicon:80,beryllium:70} rally=395,478
+tank-refabricator@385,488 progress%=5 efficiency%=100 netPower/s=-77 materials=ItemModule{silicon:80,tungsten:60} h2=1 product=locus rally=404,485
+mech-fabricator@391,488 progress%=50 efficiency%=100 netPower/s=-77 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=44 efficiency%=100 netPower/s=-77 materials=ItemModule{silicon:100,tungsten:80} h2=1 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:69,beryllium:49}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:79,tungsten:59}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:69,beryllium:49}
+depot@394,493 ItemModule{silicon:99,tungsten:79}
+friendly id:type@x,y/hp 1:stell@474,415/850 2:stell@469,413/550 3:stell@477,408/835 4:stell@479,405/821 5:stell@477,404/594 6:merui@479,401/558 7:merui@478,402/513 8:merui@480,401/677 9:merui@481,400/311 10:merui@481,399/308 11:merui@480,400/350 14:cleroi@474,407/998 15:cleroi@476,406/1041 18:locus@471,415/1288 19:cleroi@476,404/741 20:locus@474,406/2100 21:cleroi@474,405/980 22:locus@473,410/1708 23:locus@476,410/1584 25:locus@471,411/2100 26:cleroi@456,428/1100 27:locus@403,485/2100
+visible mech-fabricator@502,400 hp=645
+last_seen step29:breach@357,359 hp=1620 range=24
+REQUEST 94 step [{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,18,19,20,21,22,23,25,26],"x":510,"y":380},{"op":"move","units":[27],"x":480,"y":400}]
+orders commanded_21_skipped_0 commanded_1_skipped_0
+step=37/75 remaining_s=304 objectives=0/2 losses=5 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:2780,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=10 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=27 efficiency%=100 netPower/s=43 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=31 efficiency%=100 netPower/s=43 materials=ItemModule{silicon:80,tungsten:60} h2=1 product=locus rally=404,485
+mech-fabricator@391,488 progress%=70 efficiency%=100 netPower/s=43 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=62 efficiency%=100 netPower/s=43 materials=ItemModule{silicon:100,tungsten:80} h2=1 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:49,beryllium:39}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:79,tungsten:59}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:69,beryllium:49}
+depot@394,493 ItemModule{silicon:99,tungsten:79}
+friendly id:type@x,y/hp 1:stell@507,395/850 2:stell@502,397/550 3:stell@508,388/819 4:stell@508,387/804 5:stell@507,392/577 6:merui@510,379/558 7:merui@510,380/513 8:merui@511,381/677 9:merui@512,380/311 10:merui@512,378/308 11:merui@511,379/350 14:cleroi@502,386/998 15:cleroi@505,385/1041 18:locus@505,397/1288 19:cleroi@506,383/741 20:locus@504,392/2075 21:cleroi@503,384/980 22:locus@505,394/1708 23:locus@508,394/1571 25:locus@503,395/2100 26:cleroi@483,404/1100 27:locus@436,463/2100
+visible core-bastion@519,389 hp=3188 evoke@519,389/300
+last_seen step29:breach@357,359 hp=1620 range=24
+REQUEST 95 step [{"op":"attack","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,18,19,20,21,22,23,25,26],"x":519,"y":389},{"op":"move","units":[27],"x":510,"y":380}]
+orders commanded_21_skipped_0 commanded_1_skipped_0
+step=38/75 remaining_s=296 objectives=1/2 losses=5 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:2813,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=10 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=50 efficiency%=100 netPower/s=-55 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=57 efficiency%=100 netPower/s=-55 materials=ItemModule{silicon:80,tungsten:60} h2=1 product=locus rally=404,485
+mech-fabricator@391,488 progress%=89 efficiency%=100 netPower/s=-55 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=79 efficiency%=100 netPower/s=-55 materials=ItemModule{silicon:100,tungsten:80} h2=1 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:49,beryllium:39}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:79,tungsten:59}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:69,beryllium:49}
+depot@394,493 ItemModule{silicon:99,tungsten:79}
+friendly id:type@x,y/hp 1:stell@507,396/756 2:stell@503,397/550 3:stell@508,388/725 4:stell@508,386/710 5:stell@507,392/577 6:merui@510,379/558 7:merui@510,380/416 8:merui@511,381/581 9:merui@512,380/214 10:merui@512,378/211 11:merui@511,379/254 14:cleroi@505,386/998 15:cleroi@507,385/946 18:locus@505,397/1288 19:cleroi@506,383/645 20:locus@504,391/1983 21:cleroi@505,384/980 22:locus@505,394/1523 23:locus@508,394/1386 25:locus@503,395/2100 26:cleroi@493,400/1100 27:locus@458,427/2100
+visible
+last_seen step29:breach@357,359 hp=1620 range=24
+REQUEST 96 step [{"op":"move","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,18,19,20,21,22,23,25,26,27],"x":380,"y":380}]
+orders commanded_22_skipped_0
+step=39/75 remaining_s=288 objectives=1/2 losses=5 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:2846,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=10 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=72 efficiency%=100 netPower/s=24 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=83 efficiency%=100 netPower/s=24 materials=ItemModule{silicon:80,tungsten:60} h2=1 product=locus rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=24 materials=ItemModule{silicon:122,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=96 efficiency%=100 netPower/s=24 materials=ItemModule{silicon:100,tungsten:80} h2=1 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:49,beryllium:39}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:79,tungsten:59}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{silicon:17}
+depot@394,493 ItemModule{silicon:99,tungsten:79}
+friendly id:type@x,y/hp 1:stell@476,416/756 2:stell@470,416/550 3:stell@484,411/725 4:stell@487,410/710 5:stell@480,411/577 6:merui@467,373/558 7:merui@468,374/416 8:merui@469,375/581 9:merui@471,375/214 10:merui@475,376/211 11:merui@473,375/254 14:cleroi@471,375/998 15:cleroi@476,375/946 18:locus@474,415/1288 19:cleroi@473,374/645 20:locus@474,412/1983 21:cleroi@469,374/980 22:locus@477,413/1523 23:locus@479,413/1386 25:locus@472,414/2100 26:cleroi@475,377/1100 27:locus@426,426/2100
+visible
+last_seen step29:breach@357,359 hp=1620 range=24
+REQUEST 97 step []
+orders
+step=40/75 remaining_s=280 objectives=1/2 losses=5 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:2879,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=12 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=94 efficiency%=100 netPower/s=114 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=114 materials=ItemModule{silicon:80,tungsten:60} h2=1 product=null rally=404,485
+mech-fabricator@391,488 progress%=15 efficiency%=100 netPower/s=114 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=12 efficiency%=100 netPower/s=114 materials=ItemModule{silicon:100,tungsten:80} h2=1 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{silicon:49,beryllium:39}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:39,tungsten:29}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{silicon:49,tungsten:39}
+friendly id:type@x,y/hp 1:stell@438,427/756 2:stell@430,425/550 3:stell@449,427/725 4:stell@452,425/710 5:stell@450,424/577 6:merui@425,378/313 7:merui@426,378/317 8:merui@428,378/581 9:merui@429,378/214 10:merui@433,378/211 11:merui@431,378/251 14:cleroi@436,377/998 15:cleroi@443,377/946 18:locus@436,427/1288 19:cleroi@439,377/645 20:locus@447,426/1983 21:cleroi@434,378/980 22:locus@441,426/1523 23:locus@445,428/1386 25:locus@438,425/2100 26:cleroi@446,376/1100 27:locus@397,397/2100 28:cleroi@412,485/1100 29:locus@395,485/2100
+visible breach@435,396 hp=1620 range=24
+last_seen step29:breach@357,359 hp=1620 range=24
+REQUEST 98 step [{"op":"attack","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,18,19,20,21,22,23,25,26],"x":435,"y":396},{"op":"move","units":[27],"x":360,"y":380},{"op":"move","units":[28,29],"x":400,"y":400}]
+orders commanded_21_skipped_0 commanded_1_skipped_0 commanded_2_skipped_0
+step=41/75 remaining_s=272 objectives=1/2 losses=5 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:2912,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=12 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=16 efficiency%=100 netPower/s=-66 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=18 efficiency%=100 netPower/s=-66 materials=ItemModule{silicon:80,tungsten:60} h2=1 product=locus rally=404,485
+mech-fabricator@391,488 progress%=35 efficiency%=100 netPower/s=-66 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=30 efficiency%=100 netPower/s=-66 materials=ItemModule{silicon:100,tungsten:80} h2=1 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:39,tungsten:29}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{silicon:49,tungsten:39}
+friendly id:type@x,y/hp 1:stell@449,427/756 2:stell@443,425/550 3:stell@459,422/725 4:stell@464,422/710 5:stell@462,421/577 6:merui@427,384/313 7:merui@428,383/317 8:merui@429,383/581 9:merui@430,382/214 10:merui@433,381/180 11:merui@432,382/251 14:cleroi@436,381/989 15:cleroi@441,382/909 18:locus@446,426/1288 19:cleroi@438,381/617 20:locus@456,422/1983 21:cleroi@434,381/978 22:locus@450,425/1523 23:locus@453,423/1386 25:locus@448,425/2100 26:cleroi@442,383/1082 27:locus@361,380/1933 28:cleroi@423,451/1100 29:locus@429,466/2100
+visible breach@357,359 hp=1620 range=24
+last_seen
+REQUEST 99 step [{"op":"attack","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,18,19,20,21,22,23,25,26,27],"x":357,"y":359},{"op":"move","units":[28,29],"x":380,"y":380}]
+orders commanded_22_skipped_0 commanded_2_skipped_0
+step=42/75 remaining_s=264 objectives=1/2 losses=5 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:2945,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=12 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=39 efficiency%=100 netPower/s=-66 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=45 efficiency%=100 netPower/s=-66 materials=ItemModule{silicon:80,tungsten:60} h2=1 product=locus rally=404,485
+mech-fabricator@391,488 progress%=55 efficiency%=100 netPower/s=-66 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=48 efficiency%=100 netPower/s=-66 materials=ItemModule{silicon:100,tungsten:80} h2=1 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:39,tungsten:29}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{silicon:49,tungsten:39}
+friendly id:type@x,y/hp 1:stell@410,423/756 2:stell@405,417/550 3:stell@425,426/725 4:stell@428,427/710 5:stell@430,426/577 6:merui@386,370/313 7:merui@387,369/317 8:merui@388,369/581 9:merui@389,369/214 10:merui@392,369/180 11:merui@391,369/251 14:cleroi@401,372/989 15:cleroi@406,373/909 18:locus@409,421/1288 19:cleroi@403,372/617 20:locus@423,426/1983 21:cleroi@399,371/978 22:locus@415,424/1523 23:locus@419,425/1386 25:locus@412,422/2100 26:cleroi@408,374/1082 27:locus@361,377/260 28:cleroi@405,420/1100 29:locus@419,432/2100
+visible breach@357,359 hp=1620 range=24
+last_seen
+REQUEST 100 step [{"op":"attack","units":[1,2,3,4,5,6,7,8,9,10,11,14,15,18,19,20,21,22,23,25,26,27,28,29],"x":357,"y":359}]
+orders commanded_24_skipped_0
+step=43/75 remaining_s=256 objectives=1/2 losses=13 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:2978,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=12 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=61 efficiency%=93 netPower/s=-66 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=71 efficiency%=93 netPower/s=-66 materials=ItemModule{silicon:80,tungsten:60} h2=1 product=locus rally=404,485
+mech-fabricator@391,488 progress%=74 efficiency%=93 netPower/s=-66 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=65 efficiency%=93 netPower/s=-66 materials=ItemModule{silicon:100,tungsten:80} h2=1 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:39,tungsten:29}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{silicon:49,tungsten:39}
+friendly id:type@x,y/hp 1:stell@379,397/756 2:stell@373,391/550 3:stell@391,403/725 4:stell@392,404/710 5:stell@393,406/577 14:cleroi@371,362/347 15:cleroi@373,363/864 18:locus@377,396/1288 19:cleroi@371,364/350 20:locus@389,403/1983 22:locus@384,399/1523 23:locus@387,401/1386 25:locus@382,398/2100 26:cleroi@374,364/1082 28:cleroi@383,392/1100 29:locus@391,405/2100
+visible breach@357,347 hp=1620 range=24 breach@357,350 hp=1620 range=24 sublimate@357,353 hp=1890 range=16 breach@357,359 hp=1392 range=24
+last_seen
+REQUEST 101 step [{"op":"attack","units":[1,2,3,4,5,14,15,18,19,20,22,23,25,26,28,29],"x":357,"y":353}]
+orders commanded_16_skipped_0
+step=44/75 remaining_s=248 objectives=1/2 losses=18 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:3000,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=12 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=83 efficiency%=100 netPower/s=-66 materials=ItemModule{silicon:100,beryllium:80} rally=395,478
+tank-refabricator@385,488 progress%=96 efficiency%=100 netPower/s=-66 materials=ItemModule{silicon:80,tungsten:60} h2=1 product=locus rally=404,485
+mech-fabricator@391,488 progress%=93 efficiency%=100 netPower/s=-66 materials=ItemModule{silicon:140,beryllium:100} rally=395,478
+mech-refabricator@394,488 progress%=82 efficiency%=100 netPower/s=-66 materials=ItemModule{silicon:100,tungsten:80} h2=1 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{silicon:39,tungsten:29}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{silicon:49,tungsten:39}
+friendly id:type@x,y/hp 1:stell@397,364/756 2:stell@398,362/550 3:stell@401,362/725 4:stell@402,365/710 5:stell@402,363/577 18:locus@397,370/1288 20:locus@401,367/1983 22:locus@399,369/1523 23:locus@400,364/1386 25:locus@398,366/2100 29:locus@401,370/2100
+visible
+last_seen step43:breach@357,347 hp=1620 range=24 step43:breach@357,350 hp=1620 range=24 step43:sublimate@357,353 hp=1890 range=16 step43:breach@357,359 hp=1392 range=24
+REQUEST 102 step [{"op":"move","units":[18,20,22,23,25,29],"x":375,"y":370},{"op":"move","units":[1,2,3,4,5],"x":400,"y":400}]
+orders commanded_6_skipped_0 commanded_5_skipped_0
+step=45/75 remaining_s=240 objectives=1/2 losses=18 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:3000,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=13 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=5 efficiency%=100 netPower/s=24 materials=ItemModule{silicon:50,beryllium:40} rally=395,478
+tank-refabricator@385,488 progress%=5 efficiency%=100 netPower/s=24 materials=ItemModule{silicon:80,tungsten:60} h2=2 product=locus rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=24 materials=ItemModule{silicon:70,beryllium:50} rally=395,478
+mech-refabricator@394,488 progress%=100 efficiency%=100 netPower/s=24 materials=ItemModule{silicon:100,tungsten:80} h2=1 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{silicon:49,tungsten:39}
+friendly id:type@x,y/hp 1:stell@398,395/756 2:stell@400,394/550 3:stell@400,399/725 4:stell@400,402/710 5:stell@401,400/577 18:locus@370,371/1009 20:locus@374,368/1816 22:locus@373,372/1189 23:locus@376,370/1386 25:locus@371,368/1431 29:locus@375,372/1933 30:locus@403,485/2100
+visible sublimate@357,353 hp=1890 range=16 breach@357,359 hp=1320 range=24
+last_seen step43:breach@357,347 hp=1620 range=24 step43:breach@357,350 hp=1620 range=24
+REQUEST 103 step [{"op":"attack","units":[18,20,22,23,25,29],"x":357,"y":359},{"op":"move","units":[30],"x":400,"y":400}]
+orders commanded_6_skipped_0 commanded_1_skipped_0
+step=46/75 remaining_s=232 objectives=1/2 losses=19 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:3000,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=14 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=28 efficiency%=100 netPower/s=-66 materials=ItemModule{silicon:50,beryllium:40} rally=395,478
+tank-refabricator@385,488 progress%=32 efficiency%=100 netPower/s=-66 materials=ItemModule{silicon:80,tungsten:60} h2=2 product=locus rally=404,485
+mech-fabricator@391,488 progress%=19 efficiency%=100 netPower/s=-66 materials=ItemModule{silicon:70,beryllium:50} rally=395,478
+mech-refabricator@394,488 progress%=16 efficiency%=100 netPower/s=-66 materials=ItemModule{silicon:100,tungsten:80} h2=1 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{}
+friendly id:type@x,y/hp 1:stell@400,399/756 2:stell@401,400/550 3:stell@399,401/725 4:stell@400,403/710 5:stell@401,401/577 18:locus@368,372/1009 20:locus@372,365/1091 22:locus@369,369/743 23:locus@373,368/1108 29:locus@371,370/1710 30:locus@432,460/2100 31:cleroi@412,485/1100
+visible breach@357,350 hp=1620 range=24 sublimate@357,353 hp=1890 range=16
+last_seen step43:breach@357,347 hp=1620 range=24
+REQUEST 104 step [{"op":"attack","units":[18,20,22,23,29],"x":357,"y":353},{"op":"move","units":[30,31],"x":400,"y":400}]
+orders commanded_5_skipped_0 commanded_2_skipped_0
+step=47/75 remaining_s=224 objectives=1/2 losses=21 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:3000,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=14 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=51 efficiency%=100 netPower/s=22 materials=ItemModule{silicon:50,beryllium:40} rally=395,478
+tank-refabricator@385,488 progress%=58 efficiency%=100 netPower/s=22 materials=ItemModule{silicon:80,tungsten:60} h2=2 product=locus rally=404,485
+mech-fabricator@391,488 progress%=39 efficiency%=100 netPower/s=22 materials=ItemModule{silicon:70,beryllium:50} rally=395,478
+mech-refabricator@394,488 progress%=34 efficiency%=100 netPower/s=22 materials=ItemModule{silicon:100,tungsten:80} h2=1 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{}
+friendly id:type@x,y/hp 1:stell@400,399/756 2:stell@401,400/550 3:stell@399,401/725 4:stell@400,403/710 5:stell@401,401/577 18:locus@365,369/1009 23:locus@369,366/829 29:locus@368,368/1125 30:locus@418,431/2100 31:cleroi@423,451/1100
+visible breach@357,350 hp=1620 range=24 sublimate@357,353 hp=1888 range=16
+last_seen step43:breach@357,347 hp=1620 range=24
+REQUEST 105 step [{"op":"move","units":[1,2,3,4,5,18,23,29,30,31],"x":400,"y":330}]
+orders commanded_10_skipped_0
+step=48/75 remaining_s=216 objectives=1/2 losses=22 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:3000,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=14 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=74 efficiency%=100 netPower/s=54 materials=ItemModule{silicon:50,beryllium:40} rally=395,478
+tank-refabricator@385,488 progress%=85 efficiency%=100 netPower/s=54 materials=ItemModule{silicon:80,tungsten:60} h2=2 product=locus rally=404,485
+mech-fabricator@391,488 progress%=59 efficiency%=100 netPower/s=54 materials=ItemModule{silicon:70,beryllium:50} rally=395,478
+mech-refabricator@394,488 progress%=52 efficiency%=100 netPower/s=54 materials=ItemModule{silicon:100,tungsten:80} h2=1 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{}
+friendly id:type@x,y/hp 1:stell@402,358/756 2:stell@403,359/550 3:stell@402,360/725 4:stell@402,363/710 5:stell@403,361/577 18:locus@395,353/954 29:locus@396,350/456 30:locus@406,392/2100 31:cleroi@416,416/1100
+visible breach@390,330 hp=1620 range=24 breach@390,335 hp=1332 range=24
+last_seen step43:breach@357,347 hp=1620 range=24 step47:breach@357,350 hp=1620 range=24 step47:sublimate@357,353 hp=1888 range=16
+REQUEST 106 step [{"op":"attack","units":[1,2,3,4,5,18,29,30,31],"x":390,"y":335}]
+orders commanded_9_skipped_0
+step=49/75 remaining_s=208 objectives=1/2 losses=28 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:3000,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=15 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=96 efficiency%=100 netPower/s=114 materials=ItemModule{silicon:50,beryllium:40} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=114 materials=ItemModule{silicon:40,tungsten:30} h2=2 product=null rally=404,485
+mech-fabricator@391,488 progress%=79 efficiency%=100 netPower/s=114 materials=ItemModule{silicon:70,beryllium:50} rally=395,478
+mech-refabricator@394,488 progress%=70 efficiency%=100 netPower/s=114 materials=ItemModule{silicon:100,tungsten:80} h2=1 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{}
+friendly id:type@x,y/hp 18:locus@395,353/452 30:locus@403,350/2100 31:cleroi@400,386/1100 32:locus@398,485/2100
+visible breach@390,335 hp=864 range=24
+last_seen step43:breach@357,347 hp=1620 range=24 step47:breach@357,350 hp=1620 range=24 step47:sublimate@357,353 hp=1888 range=16 step48:breach@390,330 hp=1620 range=24
+REQUEST 107 step [{"op":"attack","units":[18,30,31],"x":390,"y":335},{"op":"move","units":[32],"x":400,"y":360}]
+orders commanded_3_skipped_0 commanded_1_skipped_0
+step=50/75 remaining_s=200 objectives=1/2 losses=28 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:3000,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=15 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=0 efficiency%=0 netPower/s=24 materials=ItemModule{} rally=395,478
+tank-refabricator@385,488 progress%=21 efficiency%=100 netPower/s=24 materials=ItemModule{silicon:40,tungsten:30} h2=2 product=locus rally=404,485
+mech-fabricator@391,488 progress%=99 efficiency%=100 netPower/s=24 materials=ItemModule{silicon:70,beryllium:50} rally=395,478
+mech-refabricator@394,488 progress%=87 efficiency%=100 netPower/s=24 materials=ItemModule{silicon:100,tungsten:80} h2=2 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{}
+friendly id:type@x,y/hp 18:locus@395,353/173 30:locus@403,348/874 31:cleroi@397,350/1100 32:locus@430,464/2100
+visible breach@390,330 hp=1620 range=24 breach@390,335 hp=134 range=24
+last_seen step43:breach@357,347 hp=1620 range=24 step47:breach@357,350 hp=1620 range=24 step47:sublimate@357,353 hp=1888 range=16
+REQUEST 108 step [{"op":"attack","units":[18,30,31],"x":390,"y":335},{"op":"move","units":[32],"x":400,"y":360}]
+orders commanded_3_skipped_0 commanded_1_skipped_0
+step=51/75 remaining_s=192 objectives=1/2 losses=28 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:3000,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=16 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=0 efficiency%=0 netPower/s=114 materials=ItemModule{} rally=395,478
+tank-refabricator@385,488 progress%=47 efficiency%=100 netPower/s=114 materials=ItemModule{silicon:40,tungsten:30} h2=2 product=locus rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=114 materials=ItemModule{} rally=395,478
+mech-refabricator@394,488 progress%=4 efficiency%=100 netPower/s=114 materials=ItemModule{silicon:50,tungsten:40} h2=2 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{}
+friendly id:type@x,y/hp 18:locus@395,353/173 30:locus@403,348/791 31:cleroi@397,349/776 32:locus@424,433/2100 33:cleroi@404,486/1100
+visible breach@390,330 hp=1620 range=24
+last_seen step43:breach@357,347 hp=1620 range=24 step47:breach@357,350 hp=1620 range=24 step47:sublimate@357,353 hp=1888 range=16
+REQUEST 109 step [{"op":"attack","units":[18,30,31],"x":390,"y":330},{"op":"move","units":[32,33],"x":400,"y":360}]
+orders commanded_3_skipped_0 commanded_2_skipped_0
+step=52/75 remaining_s=184 objectives=1/2 losses=29 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:3000,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=16 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=0 efficiency%=0 netPower/s=114 materials=ItemModule{} rally=395,478
+tank-refabricator@385,488 progress%=74 efficiency%=100 netPower/s=114 materials=ItemModule{silicon:40,tungsten:30} h2=2 product=locus rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=114 materials=ItemModule{} rally=395,478
+mech-refabricator@394,488 progress%=22 efficiency%=100 netPower/s=114 materials=ItemModule{silicon:50,tungsten:40} h2=1 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{}
+friendly id:type@x,y/hp 18:locus@399,346/119 30:locus@403,343/623 32:locus@412,398/2100 33:cleroi@422,456/1100
+visible breach@390,330 hp=1272 range=24
+last_seen step43:breach@357,347 hp=1620 range=24 step47:breach@357,350 hp=1620 range=24 step47:sublimate@357,353 hp=1888 range=16
+REQUEST 110 step [{"op":"move","units":[18],"x":420,"y":400},{"op":"move","units":[30,32],"x":410,"y":360},{"op":"move","units":[33],"x":400,"y":360}]
+orders commanded_1_skipped_0 commanded_2_skipped_0 commanded_1_skipped_0
+step=53/75 remaining_s=176 objectives=1/2 losses=29 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:3000,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=16 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=0 efficiency%=0 netPower/s=144 materials=ItemModule{} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=144 materials=ItemModule{} h2=2 product=null rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=144 materials=ItemModule{} rally=395,478
+mech-refabricator@394,488 progress%=39 efficiency%=100 netPower/s=144 materials=ItemModule{silicon:50,tungsten:40} h2=2 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{}
+friendly id:type@x,y/hp 18:locus@412,377/119 30:locus@409,358/623 32:locus@410,361/2100 33:cleroi@416,421/1100
+visible
+last_seen step43:breach@357,347 hp=1620 range=24 step47:breach@357,350 hp=1620 range=24 step47:sublimate@357,353 hp=1888 range=16 step52:breach@390,330 hp=1272 range=24
+REQUEST 111 step [{"op":"move","units":[18,30,32],"x":400,"y":350},{"op":"move","units":[33],"x":400,"y":360}]
+orders commanded_3_skipped_0 commanded_1_skipped_0
+step=54/75 remaining_s=168 objectives=1/2 losses=31 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:3000,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=17 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=0 efficiency%=0 netPower/s=294 materials=ItemModule{} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=294 materials=ItemModule{} h2=3 product=null rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=294 materials=ItemModule{} rally=395,478
+mech-refabricator@394,488 progress%=57 efficiency%=100 netPower/s=294 materials=ItemModule{silicon:50,tungsten:40} h2=2 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{}
+friendly id:type@x,y/hp 32:locus@398,351/1877 33:cleroi@407,386/1100 34:locus@403,485/2100
+visible
+last_seen step43:breach@357,347 hp=1620 range=24 step47:breach@357,350 hp=1620 range=24 step47:sublimate@357,353 hp=1888 range=16 step52:breach@390,330 hp=1272 range=24
+REQUEST 112 step [{"op":"move","units":[32,33],"x":395,"y":345},{"op":"move","units":[34],"x":400,"y":350}]
+orders commanded_2_skipped_0 commanded_1_skipped_0
+step=55/75 remaining_s=160 objectives=1/2 losses=31 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:3000,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=17 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=0 efficiency%=0 netPower/s=294 materials=ItemModule{} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=294 materials=ItemModule{} h2=3 product=null rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=294 materials=ItemModule{} rally=395,478
+mech-refabricator@394,488 progress%=75 efficiency%=100 netPower/s=294 materials=ItemModule{silicon:50,tungsten:40} h2=2 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{}
+friendly id:type@x,y/hp 32:locus@398,351/902 33:cleroi@396,352/1100 34:locus@432,460/2100
+visible
+last_seen step43:breach@357,347 hp=1620 range=24 step47:breach@357,350 hp=1620 range=24 step47:sublimate@357,353 hp=1888 range=16 step52:breach@390,330 hp=1272 range=24
+REQUEST 113 step [{"op":"move","units":[32,33],"x":390,"y":345},{"op":"move","units":[34],"x":400,"y":350}]
+orders commanded_2_skipped_0 commanded_1_skipped_0
+step=56/75 remaining_s=152 objectives=1/2 losses=31 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:3000,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=17 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=0 efficiency%=0 netPower/s=294 materials=ItemModule{} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=294 materials=ItemModule{} h2=4 product=null rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=294 materials=ItemModule{} rally=395,478
+mech-refabricator@394,488 progress%=93 efficiency%=100 netPower/s=294 materials=ItemModule{silicon:50,tungsten:40} h2=3 product=cleroi rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{}
+friendly id:type@x,y/hp 32:locus@398,351/410 33:cleroi@396,351/497 34:locus@422,430/2100
+visible breach@390,330 hp=1272 range=24
+last_seen step43:breach@357,347 hp=1620 range=24 step47:breach@357,350 hp=1620 range=24 step47:sublimate@357,353 hp=1888 range=16
+REQUEST 114 step [{"op":"attack","units":[32,33,34],"x":390,"y":330}]
+orders commanded_3_skipped_0
+step=57/75 remaining_s=144 objectives=1/2 losses=33 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:3000,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=18 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@415,455 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=0 efficiency%=0 netPower/s=522 materials=ItemModule{} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=522 materials=ItemModule{} h2=5 product=null rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=522 materials=ItemModule{} rally=395,478
+mech-refabricator@394,488 progress%=0 efficiency%=0 netPower/s=522 materials=ItemModule{} h2=4 product=null rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{}
+friendly id:type@x,y/hp 34:locus@409,391/2100 35:cleroi@412,485/1100
+visible
+last_seen step43:breach@357,347 hp=1620 range=24 step47:breach@357,350 hp=1620 range=24 step47:sublimate@357,353 hp=1888 range=16 step56:breach@390,330 hp=1272 range=24
+REQUEST 115 step [{"op":"move","units":[34,35],"x":420,"y":300},{"op":"fly","x":394,"y":496}]
+orders commanded_2_skipped_0 builder_dispatched
+step=58/75 remaining_s=136 objectives=1/2 losses=33 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1414,beryllium:3000,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=18 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@394,496 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+tank-fabricator@382,488 progress%=0 efficiency%=0 netPower/s=564 materials=ItemModule{} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=564 materials=ItemModule{} h2=6 product=null rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=564 materials=ItemModule{} rally=395,478
+mech-refabricator@394,488 progress%=0 efficiency%=0 netPower/s=564 materials=ItemModule{} h2=5 product=null rally=412,485
+depot@379,502 ItemModule{graphite:50,silicon:70}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{}
+friendly id:type@x,y/hp 34:locus@409,391/2100 35:cleroi@412,485/1100
+visible
+last_seen step43:breach@357,347 hp=1620 range=24 step47:breach@357,350 hp=1620 range=24 step47:sublimate@357,353 hp=1888 range=16 step56:breach@390,330 hp=1272 range=24
+REQUEST 116 step [{"op":"build","block":"ship-fabricator","x":381,"y":499,"rot":0},{"op":"move","units":[34],"x":420,"y":350},{"op":"move","units":[35],"x":420,"y":400}]
+orders queued commanded_1_skipped_0 commanded_1_skipped_0
+step=59/75 remaining_s=128 objectives=1/2 losses=33 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1164,beryllium:2833,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=18 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@394,496 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+ship-fabricator@381,499 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{graphite:22,silicon:22} rally=none
+tank-fabricator@382,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} h2=7 product=null rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} rally=395,478
+mech-refabricator@394,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} h2=5 product=null rally=412,485
+depot@379,502 ItemModule{graphite:28,silicon:48}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{}
+friendly id:type@x,y/hp 34:locus@409,391/2100 35:cleroi@423,451/1100
+visible
+last_seen step43:breach@357,347 hp=1620 range=24 step47:breach@357,350 hp=1620 range=24 step47:sublimate@357,353 hp=1888 range=16 step56:breach@390,330 hp=1272 range=24
+REQUEST 117 view 410 380
+41x41 upper-left 390,400 y decreases down. ? fog # wall ~ liquid . ground U ally E enemy B building * steam W tungsten o other ore
+..................................###.##?
+.................................#######?
+.................................########
+.................................########
+................................#########
+...............................##########
+..............................#########.#
+..............................#########..
+.............................##########..
+...................U........##########...
+.............................#########...
+..............................########...
+.................................####....
+.................................####....
+.................................#####...
+..................................####...
+....................................##...
+.....................................#..?
+.....................................##.?
+.....................................###?
+.....................................##??
+?...................................##???
+?..................................###???
+??................................###????
+???...........................#...##?????
+????.........................###.##??????
+?????.......................######???????
+??????......................#####????????
+????????...................####??????????
+?????????..................###???????????
+????????????...............??????????????
+???????????????.........?????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+REQUEST 118 inspect 420 350
+unobserved
+REQUEST 119 inspect 409 391
+floor=crystalline-stone drop=null wallDrop=null steam=0.0
+REQUEST 120 inspect 381 499
+floor=crystalline-stone drop=null wallDrop=null steam=0.0 ship-fabricator@381,499 hp=575 rot=0 items=ItemModule{graphite:22,silicon:22} eff=0.0 power/s=444
+REQUEST 121 step [{"op":"move","units":[34],"x":400,"y":380},{"op":"move","units":[35],"x":420,"y":380},{"op":"rally","fx":381,"fy":499,"x":420,"y":400}]
+orders commanded_1_skipped_0 commanded_1_skipped_0 rally_set
+step=60/75 remaining_s=120 objectives=1/2 losses=33 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1164,beryllium:2866,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=18 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@394,496 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+ship-fabricator@381,499 progress%=7 efficiency%=100 netPower/s=354 materials=ItemModule{graphite:50,silicon:70} rally=420,400
+tank-fabricator@382,488 progress%=0 efficiency%=0 netPower/s=354 materials=ItemModule{} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=354 materials=ItemModule{} h2=8 product=null rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=354 materials=ItemModule{} rally=395,478
+mech-refabricator@394,488 progress%=0 efficiency%=0 netPower/s=354 materials=ItemModule{} h2=6 product=null rally=412,485
+depot@379,502 ItemModule{}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{}
+friendly id:type@x,y/hp 34:locus@401,381/2100 35:cleroi@419,416/1100
+visible
+last_seen step43:breach@357,347 hp=1620 range=24 step47:breach@357,350 hp=1620 range=24 step47:sublimate@357,353 hp=1888 range=16 step56:breach@390,330 hp=1272 range=24
+REQUEST 122 step [{"op":"move","units":[34],"x":410,"y":350},{"op":"move","units":[35],"x":420,"y":380}]
+orders commanded_1_skipped_0 commanded_1_skipped_0
+step=61/75 remaining_s=112 objectives=1/2 losses=33 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1164,beryllium:2899,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=18 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@394,496 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+ship-fabricator@381,499 progress%=27 efficiency%=100 netPower/s=354 materials=ItemModule{graphite:50,silicon:70} rally=420,400
+tank-fabricator@382,488 progress%=0 efficiency%=0 netPower/s=354 materials=ItemModule{} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=354 materials=ItemModule{} h2=9 product=null rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=354 materials=ItemModule{} rally=395,478
+mech-refabricator@394,488 progress%=0 efficiency%=0 netPower/s=354 materials=ItemModule{} h2=7 product=null rally=412,485
+depot@379,502 ItemModule{}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{}
+friendly id:type@x,y/hp 34:locus@410,351/2100 35:cleroi@420,380/1100
+visible
+last_seen step43:breach@357,347 hp=1620 range=24 step47:breach@357,350 hp=1620 range=24 step47:sublimate@357,353 hp=1888 range=16 step56:breach@390,330 hp=1272 range=24
+REQUEST 123 step [{"op":"move","units":[34],"x":410,"y":320},{"op":"move","units":[35],"x":420,"y":350}]
+orders commanded_1_skipped_0 commanded_1_skipped_0
+step=62/75 remaining_s=104 objectives=1/2 losses=34 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1164,beryllium:2932,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=18 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@394,496 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+ship-fabricator@381,499 progress%=47 efficiency%=100 netPower/s=354 materials=ItemModule{graphite:50,silicon:70} rally=420,400
+tank-fabricator@382,488 progress%=0 efficiency%=0 netPower/s=354 materials=ItemModule{} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=354 materials=ItemModule{} h2=11 product=null rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=354 materials=ItemModule{} rally=395,478
+mech-refabricator@394,488 progress%=0 efficiency%=0 netPower/s=354 materials=ItemModule{} h2=8 product=null rally=412,485
+depot@379,502 ItemModule{}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{}
+friendly id:type@x,y/hp 35:cleroi@420,380/1100
+visible
+last_seen step43:breach@357,347 hp=1620 range=24 step47:breach@357,350 hp=1620 range=24 step47:sublimate@357,353 hp=1888 range=16 step56:breach@390,330 hp=1272 range=24
+REQUEST 124 step [{"op":"move","units":[35],"x":440,"y":330}]
+orders commanded_1_skipped_0
+step=63/75 remaining_s=96 objectives=1/2 losses=34 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1164,beryllium:2965,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=18 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@394,496 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+ship-fabricator@381,499 progress%=67 efficiency%=100 netPower/s=354 materials=ItemModule{graphite:50,silicon:70} rally=420,400
+tank-fabricator@382,488 progress%=0 efficiency%=0 netPower/s=354 materials=ItemModule{} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=354 materials=ItemModule{} h2=12 product=null rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=354 materials=ItemModule{} rally=395,478
+mech-refabricator@394,488 progress%=0 efficiency%=0 netPower/s=354 materials=ItemModule{} h2=9 product=null rally=412,485
+depot@379,502 ItemModule{}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{}
+friendly id:type@x,y/hp 35:cleroi@420,380/1100
+visible
+last_seen step43:breach@357,347 hp=1620 range=24 step47:breach@357,350 hp=1620 range=24 step47:sublimate@357,353 hp=1888 range=16 step56:breach@390,330 hp=1272 range=24
+REQUEST 125 step [{"op":"move","units":[35],"x":440,"y":380}]
+orders commanded_1_skipped_0
+step=64/75 remaining_s=88 objectives=1/2 losses=34 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1164,beryllium:2998,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=18 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@394,496 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+ship-fabricator@381,499 progress%=87 efficiency%=100 netPower/s=354 materials=ItemModule{graphite:50,silicon:70} rally=420,400
+tank-fabricator@382,488 progress%=0 efficiency%=0 netPower/s=354 materials=ItemModule{} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=354 materials=ItemModule{} h2=13 product=null rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=354 materials=ItemModule{} rally=395,478
+mech-refabricator@394,488 progress%=0 efficiency%=0 netPower/s=354 materials=ItemModule{} h2=10 product=null rally=412,485
+depot@379,502 ItemModule{}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{}
+friendly id:type@x,y/hp 35:cleroi@440,380/1082
+visible
+last_seen step43:breach@357,347 hp=1620 range=24 step47:breach@357,350 hp=1620 range=24 step47:sublimate@357,353 hp=1888 range=16 step56:breach@390,330 hp=1272 range=24
+REQUEST 126 step [{"op":"move","units":[35],"x":440,"y":350}]
+orders commanded_1_skipped_0
+step=65/75 remaining_s=80 objectives=1/2 losses=34 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1164,beryllium:3000,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=18 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@394,496 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+ship-fabricator@381,499 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} rally=420,400
+tank-fabricator@382,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} h2=14 product=null rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} rally=395,478
+mech-refabricator@394,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} h2=11 product=null rally=412,485
+depot@379,502 ItemModule{}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{}
+friendly id:type@x,y/hp 35:cleroi@440,350/551 36:elude@405,483/600
+visible breach@435,350 hp=750 range=24
+last_seen step43:breach@357,347 hp=1620 range=24 step47:breach@357,350 hp=1620 range=24 step47:sublimate@357,353 hp=1888 range=16 step56:breach@390,330 hp=1272 range=24
+REQUEST 127 step [{"op":"move","units":[36],"x":320,"y":350},{"op":"attack","units":[35],"x":435,"y":350}]
+orders commanded_1_skipped_0 commanded_1_skipped_0
+step=66/75 remaining_s=72 objectives=1/2 losses=34 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1164,beryllium:3000,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=18 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@394,496 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+ship-fabricator@381,499 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} rally=420,400
+tank-fabricator@382,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} h2=15 product=null rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} rally=395,478
+mech-refabricator@394,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} h2=12 product=null rally=412,485
+depot@379,502 ItemModule{}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{}
+friendly id:type@x,y/hp 35:cleroi@440,350/81 36:elude@408,482/600
+visible
+last_seen step43:breach@357,347 hp=1620 range=24 step47:breach@357,350 hp=1620 range=24 step47:sublimate@357,353 hp=1888 range=16 step56:breach@390,330 hp=1272 range=24
+REQUEST 128 step [{"op":"move","units":[36],"x":320,"y":350},{"op":"move","units":[35],"x":440,"y":300}]
+orders commanded_1_skipped_0 commanded_1_skipped_0
+step=67/75 remaining_s=64 objectives=1/2 losses=34 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1164,beryllium:3000,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=18 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@394,496 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+ship-fabricator@381,499 progress%=0 efficiency%=0 netPower/s=522 materials=ItemModule{} rally=420,400
+tank-fabricator@382,488 progress%=0 efficiency%=0 netPower/s=522 materials=ItemModule{} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=522 materials=ItemModule{} h2=16 product=null rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=522 materials=ItemModule{} rally=395,478
+mech-refabricator@394,488 progress%=0 efficiency%=0 netPower/s=522 materials=ItemModule{} h2=13 product=null rally=412,485
+depot@379,502 ItemModule{}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{}
+friendly id:type@x,y/hp 35:cleroi@440,350/81 36:elude@408,482/600
+visible
+last_seen step43:breach@357,347 hp=1620 range=24 step47:breach@357,350 hp=1620 range=24 step47:sublimate@357,353 hp=1888 range=16 step56:breach@390,330 hp=1272 range=24
+REQUEST 129 step [{"op":"move","units":[36],"x":380,"y":430},{"op":"move","units":[35],"x":440,"y":330}]
+orders commanded_1_skipped_0 commanded_1_skipped_0
+step=68/75 remaining_s=56 objectives=1/2 losses=34 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1164,beryllium:3000,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=18 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@394,496 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+ship-fabricator@381,499 progress%=0 efficiency%=0 netPower/s=564 materials=ItemModule{} rally=420,400
+tank-fabricator@382,488 progress%=0 efficiency%=0 netPower/s=564 materials=ItemModule{} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=564 materials=ItemModule{} h2=18 product=null rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=564 materials=ItemModule{} rally=395,478
+mech-refabricator@394,488 progress%=0 efficiency%=0 netPower/s=564 materials=ItemModule{} h2=14 product=null rally=412,485
+depot@379,502 ItemModule{}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{}
+friendly id:type@x,y/hp 35:cleroi@440,350/81 36:elude@408,482/600
+visible
+last_seen step43:breach@357,347 hp=1620 range=24 step47:breach@357,350 hp=1620 range=24 step47:sublimate@357,353 hp=1888 range=16 step56:breach@390,330 hp=1272 range=24
+REQUEST 130 step [{"op":"move","units":[36],"x":420,"y":420}]
+orders commanded_1_skipped_0
+step=69/75 remaining_s=48 objectives=1/2 losses=34 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1164,beryllium:3000,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=18 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@394,496 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+ship-fabricator@381,499 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} rally=420,400
+tank-fabricator@382,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} h2=19 product=null rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} rally=395,478
+mech-refabricator@394,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} h2=14 product=null rally=412,485
+depot@379,502 ItemModule{}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{}
+friendly id:type@x,y/hp 35:cleroi@440,350/81 36:elude@420,420/600
+visible
+last_seen step43:breach@357,347 hp=1620 range=24 step47:breach@357,350 hp=1620 range=24 step47:sublimate@357,353 hp=1888 range=16 step56:breach@390,330 hp=1272 range=24
+REQUEST 131 step [{"op":"move","units":[36],"x":400,"y":400},{"op":"move","units":[35],"x":420,"y":420}]
+orders commanded_1_skipped_0 commanded_1_skipped_0
+step=70/75 remaining_s=40 objectives=1/2 losses=34 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1164,beryllium:3000,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=18 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@394,496 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+ship-fabricator@381,499 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} rally=420,400
+tank-fabricator@382,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} h2=20 product=null rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} rally=395,478
+mech-refabricator@394,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} h2=15 product=null rally=412,485
+depot@379,502 ItemModule{}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{}
+friendly id:type@x,y/hp 35:cleroi@426,382/81 36:elude@400,400/600
+visible
+last_seen step43:breach@357,347 hp=1620 range=24 step47:breach@357,350 hp=1620 range=24 step47:sublimate@357,353 hp=1888 range=16 step56:breach@390,330 hp=1272 range=24
+REQUEST 132 step [{"op":"move","units":[36],"x":360,"y":380}]
+orders commanded_1_skipped_0
+step=71/75 remaining_s=32 objectives=1/2 losses=34 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1164,beryllium:3000,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=18 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@394,496 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+ship-fabricator@381,499 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} rally=420,400
+tank-fabricator@382,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} h2=21 product=null rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} rally=395,478
+mech-refabricator@394,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} h2=16 product=null rally=412,485
+depot@379,502 ItemModule{}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{}
+friendly id:type@x,y/hp 35:cleroi@420,415/81 36:elude@360,380/600
+visible
+last_seen step43:breach@357,347 hp=1620 range=24 step47:breach@357,350 hp=1620 range=24 step47:sublimate@357,353 hp=1888 range=16 step56:breach@390,330 hp=1272 range=24
+REQUEST 133 step [{"op":"move","units":[36],"x":320,"y":350}]
+orders commanded_1_skipped_0
+step=72/75 remaining_s=24 objectives=1/2 losses=34 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1164,beryllium:3000,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=18 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@394,496 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+ship-fabricator@381,499 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} rally=420,400
+tank-fabricator@382,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} h2=22 product=null rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} rally=395,478
+mech-refabricator@394,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} h2=17 product=null rally=412,485
+depot@379,502 ItemModule{}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{}
+friendly id:type@x,y/hp 35:cleroi@420,420/81 36:elude@360,380/600
+visible
+last_seen step43:breach@357,347 hp=1620 range=24 step47:breach@357,350 hp=1620 range=24 step47:sublimate@357,353 hp=1888 range=16 step56:breach@390,330 hp=1272 range=24
+REQUEST 134 view 350 360
+41x41 upper-left 330,380 y decreases down. ? fog # wall ~ liquid . ground U ally E enemy B building * steam W tungsten o other ore
+????????#############.........U..........
+????????#############....................
+????????##############...................
+????????##############...................
+????????###############..................
+?????????###############.................
+?????????###############.................
+?????????###############.................
+??????????#############..................
+??????????###############................
+??????????################...............
+???????????###############...............
+????????????##############...............
+????????????##############...............
+?????????????#############...............
+??????????????#############..............
+???????????????#############.............
+????????????????############.............
+?????????????????###########.............
+???????????????????########..............
+????????????????????######...............
+???????????????????????##.............???
+??????????????????????????.........??????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+?????????????????????????????????????????
+REQUEST 135 step [{"op":"move","units":[36],"x":355,"y":355}]
+orders commanded_1_skipped_0
+step=73/75 remaining_s=16 objectives=1/2 losses=35 home=382,514 hp=12610 ItemModule{graphite:3000,silicon:1164,beryllium:3000,tungsten:115,oxide:193}
+mobilization stocked=1111 productive_ticks=1800 ground_t2=18 raids=2 neutralized=7/7,11/11 repelled=2
+builder incite@394,496 hp=500 range=27.5 cargo=copper: 0/90 queue=0 flying=false
+ship-fabricator@381,499 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} rally=420,400
+tank-fabricator@382,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} rally=395,478
+tank-refabricator@385,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} h2=24 product=null rally=404,485
+mech-fabricator@391,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} rally=395,478
+mech-refabricator@394,488 progress%=0 efficiency%=0 netPower/s=444 materials=ItemModule{} h2=18 product=null rally=412,485
+depot@379,502 ItemModule{}
+depot@381,502 ItemModule{}
+depot@382,493 ItemModule{}
+depot@383,502 ItemModule{silicon:85,tungsten:40}
+depot@385,493 ItemModule{}
+depot@385,502 ItemModule{silicon:35}
+depot@391,493 ItemModule{}
+depot@394,493 ItemModule{}
+friendly id:type@x,y/hp 35:cleroi@420,420/81
+visible
+last_seen step43:breach@357,347 hp=1620 range=24 step47:breach@357,350 hp=1620 range=24 step47:sublimate@357,353 hp=1888 range=16 step56:breach@390,330 hp=1272 range=24
+REQUEST 136 submit
+END batches=75 attack_ticks=36000 guard_ticks=0 objectives=1 lost=false success=false reward=0.484338
