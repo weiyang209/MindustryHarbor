@@ -1,0 +1,84 @@
+{
+  "phase": "proposal",
+  "expected_count": 1,
+  "evidence": [
+    {
+      "id": "A01-39",
+      "grade": "observed",
+      "source": "rollouts/astra-01/actions.tsv",
+      "window": "第 38 批结束至第 39 批结束，参照同局 states.txt 和 frames.txt",
+      "observation": "进军批次内损失 19 个单位。",
+      "limit": "时机、队形和路线都可能导致短时损失。单次延迟的效果不能外推到通关。"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "D01",
+      "title": "晶石要塞 · 南北驰援",
+      "skill": "C05 风险预判",
+      "evidence": [
+        "A01-39"
+      ],
+      "prerequisites": [],
+      "start": "接管北堡战场，后方两座原厂存活，主攻方向会交换。",
+      "visible": "突击预警、入口、工厂血量、分队位置、主攻命中名单和剩余时间。",
+      "decision": "何时从入口撤至厂前，怎样保留足够机动力量进行第二次拦截？",
+      "win": "摧毁北堡，满足火力协同、两轮护厂和增援命中条件，守住原核并保全四名参战护卫。",
+      "budget": {
+        "steps": 34,
+        "seconds_per_step": 8,
+        "commands": 170,
+        "guard_seconds": 48
+      },
+      "partial": [
+        {
+          "weight": 0.18,
+          "condition": "破堡净损伤"
+        },
+        {
+          "weight": 0.18,
+          "condition": "北堡协同"
+        },
+        {
+          "weight": 0.14,
+          "condition": "两座原厂存活"
+        },
+        {
+          "weight": 0.08,
+          "condition": "两轮歼敌"
+        },
+        {
+          "weight": 0.06,
+          "condition": "首轮机动增援"
+        },
+        {
+          "weight": 0.06,
+          "condition": "二轮机动增援"
+        },
+        {
+          "weight": 0.06,
+          "condition": "撤离"
+        },
+        {
+          "weight": 0.04,
+          "condition": "原核生命"
+        }
+      ],
+      "fail_rule": "原核失守得零分。其余未通关按分项计，最多 0.80。",
+      "strategies": [
+        "两翼交换防区",
+        "单向抽调机动队"
+      ],
+      "near_miss": "固定分队能保护部分资产，无法完成跨轮机动增援。",
+      "noop": "不下令应为零分。",
+      "abuse": "重复点名、拆掉原厂再重建都不应得到原厂存活或实际接战奖励。",
+      "axes": [
+        "来袭方向",
+        "预警提前量",
+        "双方行程"
+      ],
+      "holdout": "同图同前缀变体留在训练侧，另取新地图验证迁移。",
+      "telemetry": "记录首轮截止时两厂血量、主攻命中单位身份、两波歼敌及最终守核。"
+    }
+  ]
+}

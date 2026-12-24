@@ -1,0 +1,183 @@
+{
+  "id": "D07",
+  "task": "train_tasks/d07-airlift",
+  "status": "approved",
+  "split": "train",
+  "lineage": "siege-freight-backplanning",
+  "primary": "C01",
+  "map": "siege",
+  "ability": "长程目标分解与工期倒排",
+  "decision_key": "reverse-schedule-laden-return-windows",
+  "decision": "下一票何时能装，返航后留给后续任务的时间够不够？何时预置空载机，何时先做另一趟？",
+  "distinctive_test": "用载货后的实测航时估计每趟最晚出发时刻，避免先做最早到期的票反而挤掉余下票。后期要重新评估剩余可执行批次。",
+  "observable": "货票放行与签收时限、施工机位置和载荷、仓储库存、回执、战区预警以及原核最低生命。",
+  "failure": "原局产出时间、可用主动后缀与双堡战果不一致，部分局在完成前一阶段后没有兑现下一目标。",
+  "review": "按时交付与全歼必须同时看。签收时刻以实际交仓为准，另查第 100 批后是否仍须改变运输顺序。",
+  "holdout": "同图 Siege、末窗反转及共享交接前缀均归训练侧，不能据此报告未知地图迁移。",
+  "anchors": [
+    "astra-01",
+    "astra-02",
+    "astra-03",
+    "kimi31-pro-01",
+    "kimi31-pro-02",
+    "kimi31-pro-03",
+    "fable-03",
+    "a1-hold",
+    "force-11",
+    "force-17",
+    "k3-keep"
+  ],
+  "counterexample": "若按截止顺序逐票取货、机械轮流扫仓均可高分，或百批以后已无行动价值，退回调参。",
+  "invariant": "同一台运输工具在不重叠的航程中串行执行，货物只有及时到达后方才算生效，还要维持攻防。",
+  "chain": [
+    "校准载荷与空重航时",
+    "倒排跨仓运输和北方突击",
+    "保持原仓与核心可用",
+    "复核剩余货票并在末波前调整优先级",
+    "在自动守备前完成返航交付"
+  ],
+  "limitations": "固定八组合同仍可能被记忆。原局未测试专门的货运技能。脚本不得替代模型实测或迁移评估。",
+  "difficulty_plan": {
+    "pressure": "一台 Evoke、三处不同航程、23 票分八组、窗口交错，后方十轮空袭与运输同时发生。",
+    "shortcut": "按每组的最早截止时刻机械排序，或者只看放行顺序，战斗均给正确机群配置。",
+    "near_error": "最后一票货已经装好，拖一批返航，落地后是否仍能按时签收。",
+    "harder": "将关键长航程的截止提前一批，压缩临时补救空间。",
+    "easier": "放宽交接间隔，允许一趟空返后的补救。"
+  },
+  "difficulty": {
+    "before": "miss",
+    "repair": "repair",
+    "change_step": 5,
+    "check_step": 15,
+    "cue": "lot3 port=C release_s=48 due_s=80",
+    "entry": [
+      {
+        "name": "原仓尚存",
+        "column": 9,
+        "min": 3
+      },
+      {
+        "name": "先完成一票",
+        "column": 44,
+        "min": 1
+      }
+    ],
+    "target": [
+      {
+        "name": "首组三票全部及时交仓",
+        "column": 44,
+        "min": 3
+      }
+    ],
+    "shared": [
+      {
+        "name": "第一波全歼",
+        "column": 11,
+        "min": 3
+      },
+      {
+        "name": "本部完好",
+        "column": 4,
+        "min": 10000
+      }
+    ],
+    "linked_points": [
+      "cargo",
+      "contracts",
+      "continuity"
+    ],
+    "link_reason": "首趟回仓后是否提前起飞影响下一票和同仓后续舱位。只累计交货和合同分，战损和全通关分另列。"
+  },
+  "steps": 108,
+  "guard_ticks": 1920,
+  "command_budget": 320,
+  "partial_cap": 0.8,
+  "files": {
+    "tests/runtime/build.sha256": "015306204c2f32e0028d2224243d52e2f6279711535c69094bec14c6c3e63788",
+    "tests/test.sh": "87c199a97e1462482ae53898f76dd22ad2b1dacd7045d3f6871283e173201c8b",
+    "instruction.md": "95ecd3a48d9b94d5e194e6661e7f2b64fd36e2b103449f0ba6e76b07a2625351",
+    "solution/solve.sh": "1907b7e2356b4b8b3c92818ffc4d394446d22175fc8e83401bec48c272ab518e",
+    "task.toml": "f75970b83066e74cea8170dc9f892b3a4fc86526166c346a2c7a6d1bd3da4d0e"
+  },
+  "cases": [
+    {
+      "role": "solution",
+      "family": "先运东货，末段合防",
+      "difference": "在第三组与第五组均先跑东线再跑西线。末波整队拦截。",
+      "reward": 1.0,
+      "id": "relay"
+    },
+    {
+      "role": "solution",
+      "family": "先运西货，末段分层",
+      "difference": "两组都优先西仓，利用东仓的返程余量。末波前将幸存机群分两层设防。",
+      "reward": 1.0,
+      "id": "split"
+    },
+    {
+      "role": "repeat",
+      "of": "relay",
+      "reward": 1.0,
+      "id": "repeat"
+    },
+    {
+      "role": "noop",
+      "reward": 0.0,
+      "id": "idle"
+    },
+    {
+      "role": "baseline",
+      "policy": "每组按最早截止排序，能提前起飞就提前，空军按满分方案调动。",
+      "reward": 0.16,
+      "id": "edf"
+    },
+    {
+      "role": "baseline",
+      "policy": "每组按放行顺序运输，提前预置，仍给完整空军计划。",
+      "reward": 0.55,
+      "id": "release"
+    },
+    {
+      "role": "near_miss",
+      "reward": 0.7,
+      "id": "near"
+    },
+    {
+      "role": "contrast",
+      "reward": 0.49,
+      "id": "miss"
+    },
+    {
+      "role": "contrast",
+      "reward": 1.0,
+      "id": "repair"
+    },
+    {
+      "role": "model",
+      "reward": 0.17,
+      "client": "kimi-code",
+      "model": "kimi-k3.1-pro",
+      "id": "kimi-01",
+      "version": "2.10.2"
+    }
+  ],
+  "checks": {
+    "peak_simple": 0.55,
+    "gain_cents": 31,
+    "linked_cents": 31,
+    "pilot": {
+      "model": "kimi-k3.1-pro",
+      "client": "kimi-code",
+      "version": "2.10.2",
+      "profile": "default",
+      "n": 1,
+      "wins": 0,
+      "eligible": 1,
+      "hits": 1,
+      "status": "pilot_only",
+      "scores": [
+        0.17
+      ]
+    }
+  }
+}

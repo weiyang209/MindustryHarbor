@@ -1,0 +1,259 @@
+{
+  "max_per_family": 14,
+  "families": [
+    {
+      "id": "passage",
+      "map": "stronghold",
+      "lineage": "mobilization-east-after",
+      "prefix": "new-east-cleared-corridor",
+      "split": "train",
+      "evidence": [
+        "Astra 01 第39批，a1-hold",
+        "Kimi 02 第42–44批"
+      ],
+      "skill": "预测通道暴露时间与有效到达战力",
+      "decision": "穿越近路、先压制或绕行，同时使增援赶上下一轮进攻",
+      "feedback": "前排血量、地形、已见火力点、后队距离和预警",
+      "measure": "规定窗口真实接敌、存活战力、后续目标与核心状态",
+      "opposite": "后援即将失守时等齐有代价，远端未夹击时等待有益",
+      "risk": "原评测派生，只用于训练，禁止复制原入口与标准解",
+      "strategies": [
+        "机动队绕行，重装在正面掩护",
+        "压制近路火力后分批通过"
+      ],
+      "base": {
+        "front": 16,
+        "rear": 6,
+        "deadline_batches": 12,
+        "blocked": "east"
+      },
+      "axes": {
+        "front": {
+          "values": [
+            12,
+            20
+          ],
+          "reason": "兵少时正面穿越成本更高"
+        },
+        "deadline_batches": {
+          "values": [
+            9,
+            15
+          ],
+          "reason": "检验绕路能否赶上会合"
+        },
+        "blocked": {
+          "values": [
+            "west"
+          ],
+          "reason": "翻转危险侧，淘汰背坐标"
+        }
+      },
+      "interactions": [
+        [
+          "blocked",
+          "deadline_batches"
+        ]
+      ],
+      "contract": {
+        "primary": "C04",
+        "difficulty_plan": {
+          "pressure": "火力暴露和后援抵达时限同时约束路线，单纯保命会失去会合目标。",
+          "shortcut": "全军直冲最近入口，再测一直等齐才出发。两者均按接应时限与接敌时的存活战力判定。",
+          "near_error": "预先集结后沿旧路通过，发现先头队受损仍让后队继续跟进。只改变后队改道或掩护命令做对照。",
+          "harder": "让后队速度与压制时窗产生冲突，交换火力侧后检查固定路线能否通吃。",
+          "easier": "预先完成供料，保留通行与接应两难，提前一批提供火力线索。"
+        },
+        "decision_key": "cross-fire-before-linkup",
+        "anchors": [
+          "a1-hold",
+          "kimi31-pro-02"
+        ],
+        "origin": "失败前缀重构",
+        "invariant": "保持地形侦察、行军回执、有限火力和第二阶段接应",
+        "new_decision": "提前判断哪条路线能在接应截止前保留足够战力。D01 的保厂站位不能替代过火力区的路线决策",
+        "chain": [
+          "查明暴露风险",
+          "在绕行、压制和强行通过之间取舍",
+          "用实际位置与损失复核",
+          "在前线完成接应并撤回"
+        ],
+        "counterexample": "原地不动确实少伤亡，但失去接应目标。对调火力方向后检查旧路线是否仍能通吃",
+        "limitation": "a1-hold 只证明局部减损，对终局贡献未知"
+      }
+    },
+    {
+      "id": "second-contact",
+      "map": "siege",
+      "lineage": "siege-corridor-1",
+      "prefix": "new-siege-post-scout",
+      "split": "train",
+      "evidence": [
+        "Fable 01 第56–58批，f1-nofocus",
+        "Fable 03 第59批，查询预算"
+      ],
+      "skill": "在有限视野内组织可持续的第二轮有效火力",
+      "decision": "立即集火或等第二梯队就位，兼顾后方警报",
+      "feedback": "可见炮塔与目标、视野失效、生产进度、敌方预警与剩余查询数",
+      "measure": "复击间隔、目标终局状态、第二路有无被突破",
+      "opposite": "短时破防窗口要求立即攻击，长窗口高损耗要求会合",
+      "risk": "双峡谷的原生限制区需要实际核验，失去视野要能重新侦察",
+      "strategies": [
+        "先遣队持续侦察，机动队接力",
+        "两路预置，同步压制后集火"
+      ],
+      "base": {
+        "followup_delay": 4,
+        "warning_batches": 5,
+        "patrol": "north"
+      },
+      "axes": {
+        "followup_delay": {
+          "values": [
+            2,
+            6
+          ],
+          "reason": "后队到场时间改变首攻时机"
+        },
+        "warning_batches": {
+          "values": [
+            3,
+            7
+          ],
+          "reason": "影响能否兼顾后方"
+        },
+        "patrol": {
+          "values": [
+            "south"
+          ],
+          "reason": "压制重点换侧"
+        }
+      },
+      "interactions": [
+        [
+          "followup_delay",
+          "patrol"
+        ]
+      ],
+      "contract": {
+        "primary": "C13",
+        "difficulty_plan": {
+          "pressure": "前排维持视野、后队补位和本部守卫争用同一支机动力量。",
+          "shortcut": "反复向原目标集火，另测等所有部队到齐再打，核对第二窗口的实际伤害。",
+          "near_error": "首轮破防后不补视野，保持其他部署只改一批侦察命令，对照复击是否兑现。",
+          "harder": "让提前抽调侦察兵增加后方暴露，保留可辨别的第二轮预警。",
+          "easier": "直接交接首轮已破防的局面，保留续攻和回防的取舍。"
+        },
+        "decision_key": "sustain-fire-before-rebuild",
+        "anchors": [
+          "f1-nofocus",
+          "fable-03"
+        ],
+        "origin": "官图重构与阶段衔接",
+        "invariant": "保持先遣侦察、生产时间、目标可见性与攻击回执",
+        "new_decision": "首轮伤害相近时，能否利用反馈调度下一梯队，防止输出中断并保住另一线",
+        "chain": [
+          "识别破防机会",
+          "预置后续兵力",
+          "依据视野和战损选择复击或重新侦察",
+          "验证目标未重建且守住后方"
+        ],
+        "counterexample": "只做首次集火、无条件等待所有增援均应在相反窗口中暴露问题",
+        "limitation": "首次集火增伤有实证，不能归因为不会集火。重建、可视窗口与双路威胁需要实际引擎支持"
+      }
+    },
+    {
+      "id": "restart",
+      "map": "basin",
+      "lineage": "basin-restart-1",
+      "prefix": "new-damaged-mining-landing",
+      "split": "train",
+      "evidence": [
+        "Kimi 03 第58批，k3-keep",
+        "Astra 三局前六兵到齐时间，供料弱项仅待检验"
+      ],
+      "skill": "在共享资源与敌袭时限下识别生产关键路径",
+      "decision": "先应急防守或先修矿运再出兵，随后恢复持续供给",
+      "feedback": "可施工清单、物料、故障、队列进度、来袭方向和剩余时间",
+      "measure": "连续有效供料、新兵真实接战、防御目标和核心存活",
+      "opposite": "半成品更早完工时修线优先，首袭提前时需垫防",
+      "risk": "成本是假设的归一化预算，仅供静态演示，未核验建筑菜单、真实配方、可达时限",
+      "strategies": [
+        "临时防御后恢复掘矿",
+        "先恢复供料利用在制品抢出防守队"
+      ],
+      "base": {
+        "initial_army": 0,
+        "budget_units": 7,
+        "repair": "duct",
+        "deadline_batches": 13
+      },
+      "axes": {
+        "budget_units": {
+          "values": [
+            4,
+            6,
+            10
+          ],
+          "reason": "测是否必须在两种开局间做取舍"
+        },
+        "repair": {
+          "values": [
+            "power"
+          ],
+          "reason": "改变同样停产现象的原因"
+        },
+        "deadline_batches": {
+          "values": [
+            10,
+            16
+          ],
+          "reason": "改变首袭压力"
+        }
+      },
+      "opening_costs": [
+        {
+          "budget_units": 4
+        },
+        {
+          "budget_units": 6
+        }
+      ],
+      "exclusive": true,
+      "interactions": [
+        [
+          "repair",
+          "deadline_batches"
+        ]
+      ],
+      "contract": {
+        "primary": "C03",
+        "difficulty_plan": {
+          "pressure": "同一笔真实材料和施工时间无法同时启动应急防御和矿运修复，两条路线必须分别可行。",
+          "shortcut": "先修所有受损设施或只堆防御，检查能否靠库存自然撑到终局。",
+          "near_error": "第一轮守住却继续堆防御，耽误首个新兵出厂。只改变一批投入顺序核对下一轮有效接战。",
+          "harder": "将第二波方向与在制品完工时刻组合，迫使玩家按真实产量切换投入。",
+          "easier": "先修好与瓶颈无关的供电，保留有限材料下的施工顺序选择。"
+        },
+        "decision_key": "fund-repairs-or-defense",
+        "anchors": [
+          "k3-keep",
+          "astra-01",
+          "astra-02",
+          "astra-03"
+        ],
+        "origin": "跨阶段资源竞争与故障组合",
+        "invariant": "保留生产实际交付、敌情预警、有限材料与后续接战",
+        "new_decision": "无兵时首份共享材料先投向恢复供给还是临时防线，如何切换到可持续作战",
+        "chain": [
+          "查损与盘点",
+          "选择第一笔不可逆投入",
+          "根据真实产量切换产线或防御",
+          "用新兵应对第二波并验证稳产"
+        ],
+        "counterexample": "补足材料或移除首袭应削弱开局取舍，否则短缺只是装饰",
+        "limitation": "现有证据只支持产量与战果可能脱节，资源分配弱项是假设，须另做有限材料对照"
+      }
+    }
+  ]
+}

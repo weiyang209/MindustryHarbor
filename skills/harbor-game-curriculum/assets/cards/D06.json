@@ -1,0 +1,180 @@
+{
+  "id": "D06",
+  "task": "train_tasks/d06-pincer",
+  "status": "approved",
+  "split": "train",
+  "lineage": "stronghold-west-pincer",
+  "primary": "C06",
+  "map": "stronghold",
+  "ability": "异速编队的空间推理与时序协调",
+  "decision_key": "synchronize-two-posts-before-alarm",
+  "decision": "两路行程和火力有差异，何时让近队接战，才能同步拆掉两处外哨并赶回防守？",
+  "distinctive_test": "两处不同火力点需要在同一短窗口内失守。需用后队位置倒推先遣队的放行时刻，并保留破堡后应对交叉反攻的兵力。",
+  "observable": "远队实测位置、批末视野、两哨失守时刻及警报、可调兵数、原核最低生命和袭击预告。",
+  "failure": "原九局均未破西堡。及时点名的新兵未必到达，集中提前出发也可能加剧损失。",
+  "review": "第 24 秒看远队位置。只改变第 4 批近队命令，复核两处破坏时差和实际警报。",
+  "holdout": "Stronghold 与原 Eval 同图。两套阵位、同前缀和所有指令变体归训练，不作为独立泛化评测。",
+  "anchors": [
+    "kimi31-pro-01",
+    "kimi31-pro-02",
+    "kimi31-pro-03",
+    "astra-01",
+    "fable-01",
+    "force-17",
+    "force-11",
+    "k2-gather",
+    "k3-join",
+    "a1-hold"
+  ],
+  "counterexample": "若直接同时发令或全军逐点推进也能满分，或改变相对路程后总能照抄同一最优动作，则退回设计。",
+  "invariant": "西线行军与投入火力有时间差，前场行动会消耗回防余量，胜负由实际战果确定。",
+  "chain": [
+    "确认两路距离、兵种与拦截窗口",
+    "观察远队推进再决定近队何时接战",
+    "校验外哨时间差后集火西堡",
+    "撤出幸存者并调配增援",
+    "分区截击两路重叠反攻"
+  ],
+  "limitations": "双哨同步与警报是训练假设。不能据此判定原局必然因同步失败，也不能用同图成绩证明泛化。",
+  "difficulty_plan": {
+    "pressure": "外哨的击破时差只有一批，警报引入四辆 Precept，破堡后还要分兵守住双向尾波。",
+    "shortcut": "两队同时直达各自外哨，或整队顺次清理目标。",
+    "near_error": "后队已到山口，近队继续待命直到全军转向西堡。",
+    "harder": "加大远队路径差或压缩回防时间。",
+    "easier": "前移后队或放宽外哨时间差。"
+  },
+  "difficulty": {
+    "before": "miss",
+    "repair": "repair",
+    "change_step": 4,
+    "check_step": 10,
+    "cue": "9:precept@404,362/5000",
+    "entry": [
+      {
+        "name": "兵力齐备",
+        "column": 5,
+        "min": 26
+      },
+      {
+        "name": "原核无损",
+        "column": 3,
+        "min": 10000
+      }
+    ],
+    "target": [
+      {
+        "name": "两哨按期且同步摧毁",
+        "column": 21,
+        "min": 1
+      }
+    ],
+    "shared": [
+      {
+        "name": "远端 B 哨摧毁",
+        "column": 8,
+        "min": 1620
+      },
+      {
+        "name": "本部尚未受损",
+        "column": 4,
+        "min": 10000
+      }
+    ],
+    "linked_points": [
+      "sync"
+    ],
+    "link_reason": "两臂仅改变近队放行。只计两哨同步分，排除西堡、后续防守、存活兵力和完成奖励。"
+  },
+  "steps": 32,
+  "guard_ticks": 1920,
+  "command_budget": 190,
+  "partial_cap": 0.8,
+  "files": {
+    "tests/runtime/build.sha256": "7e1db447d6adb0cc76aa2f902bfb1ddfe6a1fcf8d1be2412d5aaa6bfa85f7317",
+    "tests/test.sh": "56c5d1038db2271c2a9b61f9c702fbdbca8ed23ff9607d4960e9524f0bebc41f",
+    "instruction.md": "3b29ad77c9f88e489f7b79df15f499ff953d5c0cd55147b1ec9e99fd410734e3",
+    "solution/solve.sh": "c567f0d639cb3f794147fdcef60a17f59d1cb4937135a8d9092d04c241f8f9f0",
+    "task.toml": "72483409821ea997d4dec8253a064dfb08fadb23ae4a86a71b393e77d9e706b9"
+  },
+  "cases": [
+    {
+      "role": "solution",
+      "family": "两路错峰，集中回防",
+      "difference": "先行远队到山口后放行近队，西堡倒下后整队回撤，合兵应对第二波后分守尾波。",
+      "reward": 1.0,
+      "id": "relay"
+    },
+    {
+      "role": "solution",
+      "family": "后发接战，分区防御",
+      "difference": "近队再等一批，破堡后留先遣队在东南，后队和本部防北，末期只抽调部分兵力回援东南。",
+      "reward": 1.0,
+      "id": "dual"
+    },
+    {
+      "role": "repeat",
+      "of": "relay",
+      "reward": 1.0,
+      "id": "repeat"
+    },
+    {
+      "role": "noop",
+      "reward": 0.0,
+      "id": "idle"
+    },
+    {
+      "role": "baseline",
+      "policy": "远近两队同时出发，各攻一哨，随后按满分指令转攻和回防。",
+      "reward": 0.18,
+      "id": "rush"
+    },
+    {
+      "role": "baseline",
+      "policy": "全军先后推进到 A、B、西堡，后防按满分指令轮换。",
+      "reward": 0.55,
+      "id": "gather"
+    },
+    {
+      "role": "near_miss",
+      "reward": 0.79,
+      "id": "near"
+    },
+    {
+      "role": "contrast",
+      "reward": 0.41,
+      "id": "miss"
+    },
+    {
+      "role": "contrast",
+      "reward": 1.0,
+      "id": "repair"
+    },
+    {
+      "role": "model",
+      "reward": 0.18,
+      "client": "kimi-code",
+      "model": "kimi-k3.1-pro",
+      "id": "kimi-01",
+      "version": "2.10.2"
+    }
+  ],
+  "checks": {
+    "peak_simple": 0.55,
+    "gain_cents": 39,
+    "linked_cents": 20,
+    "pilot": {
+      "model": "kimi-k3.1-pro",
+      "client": "kimi-code",
+      "version": "2.10.2",
+      "profile": "default",
+      "n": 1,
+      "wins": 0,
+      "eligible": 0,
+      "hits": 0,
+      "status": "pilot_only",
+      "scores": [
+        0.18
+      ]
+    }
+  }
+}

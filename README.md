@@ -2,7 +2,7 @@
 
 在一张有战争迷雾的地图上，怎样让后方新造出的部队及时赶到第二座敌堡？这套长程 Agent 评测把侦察、生产、调兵与防守放在同一条游戏时间线上。一次调度失误可能在几分钟后才显出代价。
 
-[评测题面](eval_tasks/stronghold-mobilization/instruction.md) · [九局轨迹与视频](rollouts/README.md) · [十道训练题](#训练题) · [公开 Docker 镜像](https://huggingface.co/containers/wei-1-yang/mindustry-harbor) · [镜像使用说明](docker/README.md) · [源码与许可](THIRD_PARTY/README.md)
+[评测题面](eval_tasks/stronghold-mobilization/instruction.md) · [九局轨迹与视频](rollouts/README.md) · [十道训练题](#训练题) · [RL 数据管线](skills/harbor-game-curriculum/) · [公开 Docker 镜像](https://huggingface.co/containers/wei-1-yang/mindustry-harbor) · [镜像使用说明](docker/README.md) · [源码与许可](THIRD_PARTY/README.md)
 
 | 游戏引擎 | 评测框架 | 环境 | 观测 | 判分 |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@
 ```sh
 git clone --filter=blob:none --sparse https://github.com/weiyang209/MindustryHarbor.git
 cd MindustryHarbor
-git sparse-checkout set docker eval_tasks train_tasks tools replays src THIRD_PARTY
+git sparse-checkout set docker eval_tasks train_tasks tools replays src skills THIRD_PARTY
 ```
 
 ## 选择运行方式
@@ -99,6 +99,8 @@ harbor run -p eval_tasks/stronghold-mobilization -a oracle -n 1 -k 1 --max-retri
 完整通关按[题面中的达标条件](eval_tasks/stronghold-mobilization/instruction.md#判分与结束)直接得 1.00，部分完成最高 0.99。训练题各有独立的目标与分项奖励。
 
 ## 训练题
+
+[训练数据构建技能](skills/harbor-game-curriculum/)展示如何从九局中的具体失误定位考点、设计同一初态下的对照并筛选难度。十张题卡附 109 组可重放的游戏指令。可用 `python -B skills/harbor-game-curriculum/scripts/review.py D01 --replay` 复核改令时间如何影响两座工厂的存活，无需模型密钥。
 
 针对评测轨迹中的失误，保留跨阶段的时间、资源和兵力约束，分别改变需要做出决策的场景。三张地图来自 Mindustry 官方战役，任务对初始军力、工事、物资、触发事件和目标做了定制。下表列出可下达指令的批次上限。
 

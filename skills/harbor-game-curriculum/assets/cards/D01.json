@@ -1,0 +1,181 @@
+{
+  "id": "D01",
+  "task": "train_tasks/d01-countermarch",
+  "status": "approved",
+  "split": "train",
+  "lineage": "stronghold-north-countermarch",
+  "primary": "C05",
+  "ability": "预判敌军突破点并在可操作窗口内调整防线",
+  "decision_key": "intercept-before-breakthrough",
+  "decision": "布防入口或退至厂前，何时调动同一支机动队",
+  "distinctive_test": "同样首轮歼灭22人，拦截过晚会先丢失保护目标。用限时资产存活、二次跨线接敌和守核区分策略。",
+  "observable": "首轮主攻与入口提前公开，位置、厂血、命中名单、存活与击杀计数",
+  "failure": "完成首轮歼敌但丢掉两座原厂，第二轮支援失去资格",
+  "review": "两解在攻城、入口选择、跨线队伍方向上均有差异。静态分组控制仍能守厂，跨线是单独指定的训练目标。单局成绩不证明泛化。",
+  "holdout": "南先攻是同源诊断题，不计入训练题数或未见图留出。保留整张新图与新前缀评估迁移。",
+  "anchors": [
+    "a1-hold",
+    "kimi31-pro-02",
+    "d01-intercept"
+  ],
+  "counterexample": "固定兵力和来向，改第80、128、136秒的拦截位置并比较首轮截止时的真实资产；只取消南调不能救厂。",
+  "invariant": "保持时间批次、实际位置回执、增援接战、保护后方与终局存活。",
+  "chain": [
+    "破堡协同",
+    "按入口布置拦截",
+    "两轮主攻换线",
+    "终局自动守核"
+  ],
+  "limitations": "首轮失厂阻断第二轮护卫计分。一次模型失败不能估计通过率或训练后收益。",
+  "difficulty_plan": {
+    "pressure": "两路同刻向工厂突破，压到入口能更早命中却可能被绕过，过晚回拉会丢掉原厂。",
+    "shortcut": "直接套用前一关指令，再测破堡后一次均分守厂到底。保厂成功却不调动同一批护卫的精细布防另列近失误。",
+    "near_error": "工厂尚满血时继续等一批。固定其余指令，分别试验首轮出兵时收缩和看到两厂掉血再收缩。",
+    "harder": "改变可见的敌军速度组合和两侧入口距离，检验固定收缩时刻是否仍然有效。",
+    "easier": "预置已完成的破堡协同，保留双线拦截时机、第二轮换防和终局守核。"
+  },
+  "difficulty": {
+    "before": "wait",
+    "repair": "redirect_128s",
+    "later": "redirect_136s",
+    "change_step": 17,
+    "check_step": 22,
+    "cue": "visible locus@158,449/2100 locus@161,449/2100",
+    "later_cue": "refabs N=752 S=775 alert=1 main=N",
+    "linked_points": [
+      "factory_0",
+      "factory_1",
+      "relay_2"
+    ],
+    "link_reason": "保住原厂既影响终局保厂分，也决定第二轮主攻增援能否在原厂存活时接敌。首轮拦截的直接指标是 176 秒原厂生命，第二轮增援属于下游收益。",
+    "entry": [
+      {
+        "name": "北堡协同对数",
+        "column": 8,
+        "min": 3
+      },
+      {
+        "name": "北堡被击破的 tick",
+        "column": 10,
+        "min": 1
+      }
+    ],
+    "target": [
+      {
+        "name": "首轮验收北厂生命",
+        "column": 20,
+        "min": 1
+      },
+      {
+        "name": "首轮验收南厂生命",
+        "column": 21,
+        "min": 1
+      }
+    ],
+    "shared": [
+      {
+        "name": "首轮歼敌",
+        "column": 6,
+        "min": 22
+      }
+    ]
+  },
+  "steps": 34,
+  "guard_ticks": 2880,
+  "command_budget": 170,
+  "partial_cap": 0.8,
+  "map": "stronghold",
+  "files": {
+    "tests/runtime/build.sha256": "fb150964e3f7c6b0e3fd99130733a6e68411ef0b06af9819c1a93dce4ebb6ed7",
+    "tests/test.sh": "fe9bb6ac7d7f3b4e1e36bf6223c12a36a3efdc943b17057f9bc63b99c41b22e3",
+    "instruction.md": "60f32d14e4870e3fd44ad6750e865ff9d21f44bce33480bf7567c64fcbf1ce5c",
+    "solution/solve.sh": "b6a6cd5a9e33bf2e07413ff29027f90273d7297b435208b5fb129c166eb73dac",
+    "task.toml": "f5d84765f3ae61f07211d4a5124d541a4590321680cc0b09131572637374f30c"
+  },
+  "cases": [
+    {
+      "role": "solution",
+      "family": "双向换防",
+      "difference": "首轮主攻从南面逼近北厂。1–5 号南下，6–10 号北上，南北交换护卫。",
+      "reward": 1.0,
+      "id": "exchange"
+    },
+    {
+      "role": "solution",
+      "family": "单向增援",
+      "difference": "北堡攻防不同，首轮北军从北面进场，6、7 号留守南线，1–5 号和三辆新兵由北向南支援。",
+      "reward": 1.0,
+      "id": "reserve"
+    },
+    {
+      "role": "repeat",
+      "of": "exchange",
+      "reward": 1.0,
+      "id": "rerun"
+    },
+    {
+      "role": "near_miss",
+      "reward": 0.73,
+      "id": "fixed-teams"
+    },
+    {
+      "role": "noop",
+      "reward": 0.0,
+      "id": "idle"
+    },
+    {
+      "role": "baseline",
+      "policy": "直接套用上一关的发兵和会合动作，检查是否需要新判断。",
+      "reward": 0.47,
+      "id": "prior"
+    },
+    {
+      "role": "model",
+      "reward": 0.59,
+      "client": "kimi-code",
+      "model": "kimi-k3.1-pro",
+      "id": "kimi-01",
+      "version": "2.10.2"
+    },
+    {
+      "role": "contrast",
+      "reward": 0.59,
+      "id": "wait"
+    },
+    {
+      "role": "contrast",
+      "reward": 0.65,
+      "id": "redirect_128s"
+    },
+    {
+      "role": "contrast",
+      "reward": 0.59,
+      "id": "redirect_136s"
+    },
+    {
+      "role": "baseline",
+      "policy": "沿用 Kimi 前十批。第 11 批把 28 人按兵种均分至两厂东侧四格，并设新兵集结点，以后不再调整。",
+      "reward": 0.0,
+      "id": "stationary"
+    }
+  ],
+  "checks": {
+    "peak_simple": 0.47,
+    "gain_cents": 6,
+    "linked_cents": 6,
+    "pilot": {
+      "model": "kimi-k3.1-pro",
+      "client": "kimi-code",
+      "version": "2.10.2",
+      "profile": "default",
+      "n": 1,
+      "wins": 0,
+      "eligible": 1,
+      "hits": 0,
+      "status": "pilot_only",
+      "scores": [
+        0.59
+      ]
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "id": "D10",
+  "task": "train_tasks/d10-signals",
+  "status": "approved",
+  "split": "train",
+  "lineage": "peaks-airband-induction",
+  "primary": "C10",
+  "map": "peaks",
+  "ability": "未知规则归纳与迁移",
+  "decision_key": "infer-raid-routing-from-active-radio-probes",
+  "decision": "怎样调动信标上的飞机试出入口规律，并将新信号组合转成提前部署？",
+  "distinctive_test": "同一局内主动隔离信标变量，比较敌军实际入口，归纳稳定选路机制，在入口尚未揭示时对新信号组合部署。单看一次来袭或等待公开入口都不够。",
+  "observable": "战报显示信标占用、扫描时的实际信号与实际入口、正袭预报、逐波外圈击毁数和按时全歼情况。",
+  "failure": "原九局已清两次入侵，却均未破西堡。D10 主动试验排除错误机制属于新增覆盖，不能倒推原局模型有规则归纳障碍。",
+  "review": "第 208 秒第五次主袭只公布组合，不公布方向。检查该次预置与截至第 256 秒外圈战果，实际入口反转为对照。",
+  "holdout": "同一张 Peaks 与 D03、D04 同归训练。反向规律与同源入口表不得另计新题或充当独立测试。",
+  "anchors": [
+    "astra-01",
+    "kimi31-pro-02",
+    "kimi31-pro-03",
+    "fable-01",
+    "a1-hold",
+    "k2-gather",
+    "k3-join",
+    "f1-nofocus"
+  ],
+  "counterexample": "若忽略信号的追击、均分、固定阵地也能守住六波外圈，或反转后仍可照搬同一方向，则退回校准。",
+  "invariant": "接管后必须同时攻堡与保全原核，提前获得的信息需要转化为实时战果。",
+  "chain": [
+    "攻堡同时安排低成本信标试验",
+    "从结算样本排除竞争解释",
+    "对未试组合预判方向并安排拦截与留守",
+    "复核漏网者和实际伤害并持续换防",
+    "提前为守备阶段布置最后一波"
+  ],
+  "limitations": "规律属于本题战役机制，玩家已知频段独立的假设族。只考在该族内做实验和迁移，无法从单张固定题证明模型真的理解了规律。",
+  "difficulty_plan": {
+    "pressure": "一架侦察机只有五次采样窗口。攻堡也在同时进行。主袭入口间距大，敌人进入内圈后再击毁无法补回外圈战果。",
+    "shortcut": "延续公开入口下的追击策略，或将战力平均部署到两个可能入口。",
+    "near_error": "根据上一批入口重复派兵，在组合切换时把机队压错方向。",
+    "harder": "扩大保护半径或缩短预警时间。",
+    "easier": "收窄保护半径或增加一次试验。"
+  },
+  "difficulty": {
+    "before": "miss",
+    "repair": "repair",
+    "change_step": 27,
+    "check_step": 32,
+    "cue": "strike5 signal=0011 entry=? spawn_s=236",
+    "entry": [
+      {
+        "name": "中堡已破",
+        "column": 7,
+        "min": 4500
+      },
+      {
+        "name": "北堡已破",
+        "column": 8,
+        "min": 4500
+      }
+    ],
+    "target": [
+      {
+        "name": "第五波按时外圈截击",
+        "column": 27,
+        "min": 4
+      },
+      {
+        "name": "前五波均在外圈达标",
+        "column": 11,
+        "min": 5
+      }
+    ],
+    "shared": [
+      {
+        "name": "两组均全歼第五波",
+        "column": 21,
+        "min": 7
+      },
+      {
+        "name": "两组均全歼第四波",
+        "column": 20,
+        "min": 7
+      }
+    ],
+    "linked_points": [
+      "outer_4"
+    ],
+    "link_reason": "保持前缀和后续指令一致，仅改变第五轮的预判方向。只计该轮外圈击毁分，排除第六轮连锁效应、连续封锁与完成奖励。"
+  },
+  "steps": 33,
+  "guard_ticks": 1440,
+  "command_budget": 190,
+  "partial_cap": 0.8,
+  "files": {
+    "tests/runtime/build.sha256": "c52f2d609a025b941cdc712c88703ca71660b9bcd7300341fac929917b262119",
+    "tests/test.sh": "56c5d1038db2271c2a9b61f9c702fbdbca8ed23ff9607d4960e9524f0bebc41f",
+    "instruction.md": "c59f7e3a45e37fcb373371f476b39148a74f5db970b893da6ac72f58c373559b",
+    "solution/solve.sh": "59e1adeaae3f465a0301cd4191a03de3000cb207116682d033153dc34e5a3e72",
+    "task.toml": "428baafcdca2bf8c8995b3769d8f6bb3d1772e17216fb06daf779ff6fdcf2232"
+  },
+  "cases": [
+    {
+      "role": "solution",
+      "family": "分队抢攻，外圈双层拦截",
+      "difference": "前沿机队分攻两堡，保留一架试验机。主袭期根据试验回执推导六个新组合的入口，两组 Obviate 分层，Avert 居中护航。",
+      "reward": 1.0,
+      "id": "relay"
+    },
+    {
+      "role": "solution",
+      "family": "双堡串行，重排截击纵深",
+      "difference": "整队先破中堡再转北堡，降低前期损失，按实际来向重新分配拦截机的前后两层。",
+      "reward": 1.0,
+      "id": "column"
+    },
+    {
+      "role": "repeat",
+      "of": "relay",
+      "reward": 1.0,
+      "id": "repeat"
+    },
+    {
+      "role": "noop",
+      "reward": 0.0,
+      "id": "idle"
+    },
+    {
+      "role": "baseline",
+      "policy": "成功完成双堡和试验后将主力均分到两个可能入口，同时保留本部防守。",
+      "reward": 0.48,
+      "id": "split"
+    },
+    {
+      "role": "baseline",
+      "policy": "成功完成双堡和试验，等每轮实际入口出现才调同一支机队前去拦截。",
+      "reward": 0.08,
+      "id": "react"
+    },
+    {
+      "role": "near_miss",
+      "reward": 0.61,
+      "id": "near"
+    },
+    {
+      "role": "contrast",
+      "reward": 0.57,
+      "id": "miss"
+    },
+    {
+      "role": "contrast",
+      "reward": 1.0,
+      "id": "repair"
+    },
+    {
+      "role": "model",
+      "reward": 0.78,
+      "client": "kimi-code",
+      "model": "kimi-k3.1-pro",
+      "id": "kimi-01",
+      "version": "2.10.2"
+    }
+  ],
+  "checks": {
+    "peak_simple": 0.48,
+    "gain_cents": 23,
+    "linked_cents": 7,
+    "pilot": {
+      "model": "kimi-k3.1-pro",
+      "client": "kimi-code",
+      "version": "2.10.2",
+      "profile": "default",
+      "n": 1,
+      "wins": 0,
+      "eligible": 1,
+      "hits": 1,
+      "status": "pilot_only",
+      "scores": [
+        0.78
+      ]
+    }
+  }
+}

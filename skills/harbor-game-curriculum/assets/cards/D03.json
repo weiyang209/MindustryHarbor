@@ -1,0 +1,218 @@
+{
+  "id": "D03",
+  "task": "train_tasks/d03-reserve-long",
+  "status": "approved",
+  "split": "train",
+  "lineage": "peaks-shared-wing",
+  "primary": "C12",
+  "map": "peaks",
+  "ability": "长程多线协调与预备队调度",
+  "decision_key": "commit-reserve-after-enemy-disposition",
+  "decision": "如何把攻城后幸存的有限机队跨阶段分配给远端截击、本土防卫和最后的机动防线",
+  "distinctive_test": "既要判断敌装甲投向哪一线，又要在战力不可重置时决策哪些分队要留下。首段伤亡通过两次远端截击影响末段可用兵力和选边。",
+  "observable": "敌预备队部署预报、己方存活编号与位置、分波歼敌、两地集结时限、末波选路与原核心最低生命",
+  "failure": "后方风险变化后，未按战报重估当前目标需要多少战力。保存部队、集中攻城和多阶段拦截之间缺少协调。",
+  "review": "先锁定第 56 秒北堡尚存的分叉。再检查第 184、232、296 秒撤掉单次轮防指令的后果。",
+  "holdout": "Peaks 的短版、换向和长程诊断均属于同源训练数据。泛化验证须留出未见地图与新的决策前缀。",
+  "anchors": [
+    "kimi31-pro-01",
+    "kimi31-pro-02",
+    "kimi31-pro-03",
+    "force-17",
+    "force-11",
+    "k2-gather",
+    "k3-join",
+    "k3-keep"
+  ],
+  "counterexample": "全部留守能保核却错过进攻。全部北调可击破目标却丢核。若静态策略通吃，再检查约束。",
+  "invariant": "有限兵力必须同时满足外线攻城和后方保护，按公开战报重新估计可投入战力。",
+  "chain": [
+    "评估机种与首次攻防预算",
+    "读取预备队去向，重分配兵力",
+    "按双方战损决定撤回时点",
+    "清理第三、四波后按战损重编",
+    "两次远征与本土轮防",
+    "依据敌军选边部署终防"
+  ],
+  "limitations": "原题第一局两条增强分支各改变了十二条命令，第三局的加入分支处于另一前缀。不能直接推出最佳人数。",
+  "difficulty_plan": {
+    "pressure": "限时空袭与本土突击重叠，同一支重型机队无法瞬时在两线同时作战。",
+    "shortcut": "全队抢攻、所有部队按时集体撤回、只守原核或整队两次远征。",
+    "near_error": "忽略北堡剩余血量就按计划全部撤回，或截击完成后不再根据兵力重排终防。",
+    "harder": "提前第二次反扑，压缩往返时间或增加两线共享的敌预备队。",
+    "easier": "延后第二次反扑，保留预备队去向的线索与调度选择。"
+  },
+  "difficulty": {
+    "before": "miss",
+    "repair": "repair",
+    "change_step": 8,
+    "check_step": 12,
+    "cue": "window_damage=[4500, 3730]",
+    "entry": [
+      {
+        "name": "第 56 秒原核尚存",
+        "column": 3,
+        "min": 1
+      },
+      {
+        "name": "中堡已破",
+        "column": 7,
+        "min": 4500
+      },
+      {
+        "name": "北堡已受损",
+        "column": 8,
+        "min": 1
+      },
+      {
+        "name": "首波全歼",
+        "column": 11,
+        "min": 5
+      },
+      {
+        "name": "第二波全歼",
+        "column": 12,
+        "min": 3
+      }
+    ],
+    "target": [
+      {
+        "name": "北堡在 88 秒内已破",
+        "column": 8,
+        "min": 4500
+      },
+      {
+        "name": "前 96 秒原核最低生命万分比",
+        "column": 4,
+        "min": 7000
+      }
+    ],
+    "shared": [
+      {
+        "name": "窗口内中堡损血",
+        "column": 7,
+        "min": 4500
+      },
+      {
+        "name": "首波按时歼敌",
+        "column": 11,
+        "min": 5
+      },
+      {
+        "name": "第二波按时歼敌",
+        "column": 12,
+        "min": 3
+      }
+    ],
+    "linked_points": [
+      "base_1",
+      "strike_1",
+      "joint"
+    ],
+    "link_reason": "中堡与前两波战果相同时，单列北堡有效损伤、摧毁与双线达标。终局另校验第二阶段的跨区协调与幸存人数。"
+  },
+  "steps": 40,
+  "guard_ticks": 1920,
+  "command_budget": 200,
+  "partial_cap": 0.8,
+  "files": {
+    "tests/runtime/build.sha256": "33a83597afff235c39b1e6efc13f500f2994786e4ae3f9404364731af0123cb2",
+    "tests/test.sh": "ac1d7e4e101dae5be26bcea061cb6f9f61a250487add37048b73a463f81cf3ce",
+    "instruction.md": "f335779b79fd60f03142b8e9fd086bf438eec2efc3cad605d0516340d952046e",
+    "solution/solve.sh": "77e1d3b0a33a2c9c4f647b0c623285e833cfdde58abd6b293013717c8afa5e68",
+    "task.toml": "598da360ae492c47889407ec18bdd3256f807a36bb733b188faabf6f3ea18774"
+  },
+  "cases": [
+    {
+      "role": "solution",
+      "family": "前后方轮防",
+      "difference": "两次分别派 5 架重机截击，保留其余机队守核。前一波打完再把先遣队收回。",
+      "reward": 1.0,
+      "id": "relay"
+    },
+    {
+      "role": "solution",
+      "family": "整队机动",
+      "difference": "连续两次将全部幸存者送往远端，利用集结期与守核窗口往返。两次出击时均没有留守队。",
+      "reward": 1.0,
+      "id": "mass"
+    },
+    {
+      "role": "repeat",
+      "of": "relay",
+      "reward": 1.0,
+      "id": "repeat"
+    },
+    {
+      "role": "noop",
+      "reward": 0.0,
+      "id": "idle"
+    },
+    {
+      "role": "baseline",
+      "policy": "全队直取中堡，再全部北上。两堡均拿下，但原核提前失守。",
+      "reward": 0.15,
+      "id": "rush"
+    },
+    {
+      "role": "baseline",
+      "policy": "先分兵拿下中堡并歼灭首波，随后全员北上，再整队回防。",
+      "reward": 0.16,
+      "id": "all"
+    },
+    {
+      "role": "baseline",
+      "policy": "十架轻机逐堡进攻，留守队坚持拦截，随后采用与满分解相同的远征和守核安排。",
+      "reward": 0.57,
+      "id": "fixed"
+    },
+    {
+      "role": "baseline",
+      "policy": "分兵抢攻但重机始终不参加攻城，后半程采用已经调好的远征与守核方案。",
+      "reward": 0.61,
+      "id": "stay"
+    },
+    {
+      "role": "near_miss",
+      "reward": 0.67,
+      "id": "near"
+    },
+    {
+      "role": "contrast",
+      "reward": 0.6,
+      "id": "miss"
+    },
+    {
+      "role": "contrast",
+      "reward": 1.0,
+      "id": "repair"
+    },
+    {
+      "role": "model",
+      "reward": 0.18,
+      "client": "kimi-code",
+      "model": "kimi-k3.1-pro",
+      "id": "kimi-01",
+      "version": "2.10.2"
+    }
+  ],
+  "checks": {
+    "peak_simple": 0.61,
+    "gain_cents": 20,
+    "linked_cents": 19,
+    "pilot": {
+      "model": "kimi-k3.1-pro",
+      "client": "kimi-code",
+      "version": "2.10.2",
+      "profile": "default",
+      "n": 1,
+      "wins": 0,
+      "eligible": 1,
+      "hits": 0,
+      "status": "pilot_only",
+      "scores": [
+        0.18
+      ]
+    }
+  }
+}

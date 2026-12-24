@@ -1,0 +1,4 @@
+interface:
+  display_name: "Harbor 游戏训练题设计"
+  short_description: "从真实游戏失分设计多解训练题，校准难度并验证奖励和泛化"
+  default_prompt: "用 $harbor-game-curriculum 从失败轨迹选择一个可验证的决策缺陷，构造长程训练题和成对变体，核验不同策略、难度与判分。"

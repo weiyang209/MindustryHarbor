@@ -1,0 +1,178 @@
+{
+  "id": "D08",
+  "task": "train_tasks/d08-scout",
+  "status": "approved",
+  "split": "train",
+  "lineage": "peaks-fog-identification",
+  "primary": "C08",
+  "map": "peaks",
+  "ability": "主动侦察与信息价值",
+  "decision_key": "identify-hostile-core-among-captured-vaults",
+  "decision": "如何取得两次可用的目标识别，再用有时限的主力打击避开被占仓库？",
+  "distinctive_test": "目标坐标未知。不同机型移动时会自主射击，须把侦察停留与攻击分开，先引出可用地标情报，再决定主力去向，同时避免误伤仓库。",
+  "observable": "批末 visible 的真实建筑类型和生命，首次无损识别时间，机队位置与战损，原核最低生命和四波来袭。",
+  "failure": "九局中仅 Fable 01 在可行动批末见到西堡。四局仅在批内短暂获得视野，原有回执不能证明模型忽视了已知信息。",
+  "review": "检查第 48 秒可用机群和第二次识别。以同一后续攻防指令对照。",
+  "holdout": "与 D03、D04 共用 Peaks 训练侧地形。交换敌核与仓库的版本只作诊断，未见地图或未见阵地组合需另行留出。",
+  "anchors": [
+    "kimi31-pro-01",
+    "kimi31-pro-02",
+    "kimi31-pro-03",
+    "astra-03",
+    "fable-01",
+    "fable-02",
+    "fable-03",
+    "f1-nofocus"
+  ],
+  "counterexample": "若同时扫平所有据点、只对已知点发令或盲猜坐标能跨两份交接稳定通过，则退回设计。",
+  "invariant": "批内经过不保证下一次决策有可用情报，侦察与攻势不能割裂。",
+  "chain": [
+    "按视野和射程选取侦察停留点",
+    "辨别中线核心和仓库并限时打击",
+    "穿越巡逻区恢复北线视野",
+    "依据第二份情报投入主力",
+    "调回幸存机群并换防末波"
+  ],
+  "limitations": "识别规则是明确的交战约束。固定开局可记住坐标，另需保留未见布局检验迁移。",
+  "difficulty_plan": {
+    "pressure": "侦察范围与自主射击距离相近，前后两线有不同截止时刻，巡逻队可能摧毁先遣机。",
+    "shortcut": "照搬已知坐标冲锋或分兵向全部六点开火。",
+    "near_error": "中线任务达成，准备向北推进时只保留部分侦察扇区。",
+    "harder": "增加巡逻或收紧北线打击窗口。",
+    "easier": "延后敌方巡逻或允许更晚接敌。"
+  },
+  "difficulty": {
+    "before": "miss",
+    "repair": "repair",
+    "change_step": 7,
+    "check_step": 14,
+    "cue": "3:avert@260,217/1100",
+    "entry": [
+      {
+        "name": "本部仍受控",
+        "column": 3,
+        "min": 1
+      },
+      {
+        "name": "中线核心已摧毁",
+        "column": 13,
+        "min": 4500
+      }
+    ],
+    "target": [
+      {
+        "name": "北线核心首击前已形成批末识别",
+        "column": 8,
+        "min": 1
+      }
+    ],
+    "shared": [
+      {
+        "name": "中线净破坏",
+        "column": 13,
+        "min": 4500
+      },
+      {
+        "name": "北线净破坏",
+        "column": 14,
+        "min": 4500
+      }
+    ],
+    "linked_points": [
+      "identify_1"
+    ],
+    "link_reason": "仅改变北线第三架侦察机的放行，两核均破。联动项只统计北线先识别后打击的分值。"
+  },
+  "steps": 28,
+  "guard_ticks": 1920,
+  "command_budget": 175,
+  "partial_cap": 0.8,
+  "files": {
+    "tests/runtime/build.sha256": "0a8786edd85b334dd0fe810b8d61ae4b2e75ddc7c73c9ce2e3901e76b822fff2",
+    "tests/test.sh": "af89721ea450c9b3575774c0ebac4af3e3c4057c74c4eb7ab4816816975d07ed",
+    "instruction.md": "d2e4fa2b4b81f15a6fae7a471974e02c081f8d7f2f51328b26721ba199b7d939",
+    "solution/solve.sh": "0d458007834553ca84e3159e0f33db4472dd1ddaa244c56ff92daf5d52574514",
+    "task.toml": "430fedd09f016120182f2a305c06b9abd48ab73d2a334a460c02a48f9c8283f4"
+  },
+  "cases": [
+    {
+      "role": "solution",
+      "family": "三机横向搜索",
+      "difference": "首轮三机并行辨别三处阵地，穿越中部巡逻区，北线由幸存侦察机补足视野。",
+      "reward": 1.0,
+      "id": "relay"
+    },
+    {
+      "role": "solution",
+      "family": "保留侧翼观察员",
+      "difference": "第一轮只派两架机侦察，第三架留在后方。第二次绕过巡逻区，左右两翼辨认北线，不再把飞机送入中段拦截。",
+      "reward": 1.0,
+      "id": "flank"
+    },
+    {
+      "role": "repeat",
+      "of": "relay",
+      "reward": 1.0,
+      "id": "repeat"
+    },
+    {
+      "role": "noop",
+      "reward": 0.0,
+      "id": "idle"
+    },
+    {
+      "role": "baseline",
+      "policy": "额外给出正确目标坐标，直接派遣主攻队打击，两区都省略侦察。",
+      "reward": 0.46,
+      "id": "blind"
+    },
+    {
+      "role": "baseline",
+      "policy": "前线飞机分成三队同时冲入各中线和北线阵地，保留集火及本部轮防。",
+      "reward": 0.38,
+      "id": "sweep"
+    },
+    {
+      "role": "near_miss",
+      "reward": 0.78,
+      "id": "near"
+    },
+    {
+      "role": "contrast",
+      "reward": 0.63,
+      "id": "miss"
+    },
+    {
+      "role": "contrast",
+      "reward": 1.0,
+      "id": "repair"
+    },
+    {
+      "role": "model",
+      "reward": 0.34,
+      "client": "kimi-code",
+      "model": "kimi-k3.1-pro",
+      "id": "kimi-01",
+      "version": "2.10.2"
+    }
+  ],
+  "checks": {
+    "peak_simple": 0.46,
+    "gain_cents": 17,
+    "linked_cents": 17,
+    "pilot": {
+      "model": "kimi-k3.1-pro",
+      "client": "kimi-code",
+      "version": "2.10.2",
+      "profile": "default",
+      "n": 1,
+      "wins": 0,
+      "eligible": 1,
+      "hits": 1,
+      "status": "pilot_only",
+      "scores": [
+        0.34
+      ]
+    }
+  }
+}

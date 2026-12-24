@@ -1,0 +1,202 @@
+{
+  "id": "D09",
+  "task": "train_tasks/d09-counterstrike",
+  "status": "approved",
+  "split": "train",
+  "lineage": "peaks-tungsten-allocation",
+  "primary": "C03",
+  "map": "peaks",
+  "ability": "稀缺资源的跨用途分配与机会成本",
+  "decision_key": "ration-tungsten-between-ground-and-air",
+  "decision": "根据前线进度和补给实收量，本轮增产与给下一轮留出陆空整套配方如何取舍？",
+  "distinctive_test": "同一中盘多造机甲后，按实际新编号调兵能否按期空袭并阻止末波东西两侧合击？",
+  "observable": "核心余钨、实收量、机台缓存、出厂编号、三期命中、敌哨时钟、敌袭预告和原核生命。",
+  "failure": "增加生产总数与给新兵下令不必然带来西堡战果。有限原料下不同作战能力的边际贡献是新的训练假设。",
+  "review": "核查中段增产的机会成本，比较少发一批、修正配给和终局双线防御。仅使用 86 批正式构建对应的试跑。",
+  "holdout": "与 D04、D03 共用 Peaks。所有库存、配方和敌袭变体均留训练侧，不作未见地图。",
+  "anchors": [
+    "kimi31-pro-01",
+    "kimi31-pro-02",
+    "kimi31-pro-03",
+    "fable-01",
+    "astra-01",
+    "force-17",
+    "force-11",
+    "k2-gather",
+    "k3-keep"
+  ],
+  "counterexample": "若复制原满分局、重复首期配方或不做末期配给仍能满分，则无法证明长程配给的增量。",
+  "invariant": "同一库存的跨期不可逆分配。战果影响下一批补给和末期攻势，产线缓存和存活老兵持续影响下一阶段。",
+  "chain": [
+    "首轮安排配给和提前空袭",
+    "核对第一批到货和余料",
+    "中段选择增产或留存",
+    "观测二次到货后重组编队",
+    "末段同时履行防卫和空袭"
+  ],
+  "limitations": "D09 与其他训练题共用 Peaks。固定开局的单局表现无法证明跨图迁移。",
+  "difficulty_plan": {
+    "pressure": "三期跨期配给。前两期的早攻红利改变最后一轮可投料量，未破堡会触发东线夹击。",
+    "shortcut": "首期一把投完、固定配方、末期不投料、上期多产后只修正编号。",
+    "near_error": "第41批机甲多收40钨，中期交付仍完成。末期缺少完整陆空编队，可能招致东线反击。",
+    "harder": "对照补给减10，验证开局是否存在余量和替代路线。",
+    "easier": "在对照中补回40，并按新编号重编。"
+  },
+  "difficulty": {
+    "before": "miss",
+    "repair": "repair",
+    "change_step": 41,
+    "check_step": 86,
+    "cue": "ItemModule{tungsten:70}",
+    "entry": [
+      {
+        "name": "首期 A 已破",
+        "column": 15,
+        "min": 4500
+      },
+      {
+        "name": "首期 B 已破",
+        "column": 16,
+        "min": 4500
+      }
+    ],
+    "target": [
+      {
+        "name": "第三期地面兵实际参战",
+        "column": 22,
+        "min": 3
+      },
+      {
+        "name": "第三期飞机实际参战",
+        "column": 25,
+        "min": 2
+      }
+    ],
+    "shared": [
+      {
+        "name": "第二期复攻已完成",
+        "column": 17,
+        "min": 4500
+      },
+      {
+        "name": "第八波按时全歼",
+        "column": 33,
+        "min": 7
+      }
+    ],
+    "linked_points": [
+      "ground_2",
+      "air_2",
+      "combined_2"
+    ],
+    "link_reason": "只比较第三期陆空实际参战的分项，剔除通关、建筑伤害和保全奖励。"
+  },
+  "steps": 86,
+  "guard_ticks": 1920,
+  "command_budget": 385,
+  "partial_cap": 0.8,
+  "files": {
+    "tests/runtime/build.sha256": "08505881781087c013f6afd167dfb72d594fa50db4e34fee93b08d887a7139c8",
+    "tests/test.sh": "d6a9b7597c2d5adb4febcf44c02af3271be1a0193a371e28b19645b223d244be",
+    "instruction.md": "c0ccfea1082da15015f386c94e62674df62b59d0c275bd1b69049e5f10225395",
+    "solution/solve.sh": "262f86ceea270a2d11ae350ecd4d993a88529eb27ba2c3bb8d3a7ba5ecd20698",
+    "task.toml": "e801bc548617f70fc5887c7ee77b25cfbf80460916f09ebf05e6ee8a8ba036bc"
+  },
+  "cases": [
+    {
+      "role": "solution",
+      "family": "混编与紧配给",
+      "difference": "第一期三坦克两机甲，第二期保持余量，最终耗尽三次供料，西翼前置拦截。",
+      "reward": 1.0,
+      "id": "mixed"
+    },
+    {
+      "role": "solution",
+      "family": "坦克梯队与留存",
+      "difference": "分批投产第四辆坦克，第一次换防分梯队，余钨跨两轮保留，西翼拦截靠近原核。",
+      "reward": 1.0,
+      "id": "heavy"
+    },
+    {
+      "role": "repeat",
+      "of": "mixed",
+      "reward": 1.0,
+      "id": "repeat"
+    },
+    {
+      "role": "noop",
+      "reward": 0.0,
+      "id": "idle"
+    },
+    {
+      "role": "baseline",
+      "policy": "原题满分 Kimi 逐批指令，之后不再发令。",
+      "reward": 0.14,
+      "id": "legacy"
+    },
+    {
+      "role": "baseline",
+      "policy": "三次重复开局配方，其他调度随参考计划。",
+      "reward": 0.22,
+      "id": "same"
+    },
+    {
+      "role": "baseline",
+      "policy": "完成前两轮后停止调度。",
+      "reward": 0.23,
+      "id": "cut"
+    },
+    {
+      "role": "near_miss",
+      "reward": 0.32,
+      "id": "near"
+    },
+    {
+      "role": "near_miss",
+      "reward": 0.29,
+      "id": "realign"
+    },
+    {
+      "role": "near_miss",
+      "reward": 0.29,
+      "id": "late"
+    },
+    {
+      "role": "contrast",
+      "reward": 0.26,
+      "id": "miss"
+    },
+    {
+      "role": "contrast",
+      "reward": 1.0,
+      "id": "repair"
+    },
+    {
+      "role": "model",
+      "reward": 0.2,
+      "client": "kimi-code",
+      "model": "kimi-k3.1-pro",
+      "id": "kimi-01",
+      "version": "2.10.2"
+    }
+  ],
+  "checks": {
+    "peak_simple": 0.23,
+    "gain_cents": 54,
+    "linked_cents": 11,
+    "pilot": {
+      "model": "kimi-k3.1-pro",
+      "client": "kimi-code",
+      "version": "2.10.2",
+      "profile": "default",
+      "n": 1,
+      "wins": 0,
+      "eligible": 1,
+      "hits": 0,
+      "status": "pilot_only",
+      "scores": [
+        0.2
+      ]
+    }
+  }
+}

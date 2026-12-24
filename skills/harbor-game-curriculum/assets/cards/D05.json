@@ -1,0 +1,185 @@
+{
+  "id": "D05",
+  "task": "train_tasks/d05-contact",
+  "status": "approved",
+  "split": "train",
+  "lineage": "siege-corridor-1",
+  "primary": "C13",
+  "map": "siege",
+  "ability": "在有限视野内组织可持续的第二轮有效火力",
+  "decision_key": "sustain-fire-before-rebuild",
+  "decision": "首轮已造成伤害时，重型机应继续压近、就地续攻还是脱离，如何让下一梯队保持火力和生存？",
+  "distinctive_test": "首轮伤害相近时，能否利用反馈调度下一梯队，防止输出中断并保住另一线",
+  "observable": "当前可见要塞和修复器、部队位置及血量、增援编号、回执、袭击预警和原核最低生命。",
+  "failure": "首轮集火产生的优势未能稳定保持，批末视野与可见时机并不总匹配。",
+  "review": "检查 120 秒已观测的敌堡损伤、可见投影与机群位置。保全目标须与净破坏联合判断。",
+  "holdout": "Siege 同一战役前缀、同地图配对和位置扰动留在训练侧。跨图、跨初态验证另行留出。",
+  "anchors": [
+    "f1-nofocus",
+    "fable-03"
+  ],
+  "counterexample": "只做首次集火、无条件等待所有增援均应在相反窗口中暴露问题",
+  "invariant": "先遣与增援到达时间不同。攻击依赖共享视野，破坏需能持续到验收窗口并兼顾本部。",
+  "chain": [
+    "预置兵力并守住首波",
+    "估计援军航程与敌方修复速度",
+    "依据共享视野和真实损伤决定是否压近",
+    "复核限时战果并保存重型机",
+    "兼顾本部剩余波次"
+  ],
+  "limitations": "短时可见但没有可执行战报属于接口边界。原题没有这组修复投影。准确预置可自主开火，不要求玩家必须发 attack。",
+  "difficulty_plan": {
+    "pressure": "前排维持视野、后队补位和本部守卫争用同一支机动力量。",
+    "shortcut": "反复向原目标集火，另测等所有部队到齐再打，核对第二窗口的实际伤害。",
+    "near_error": "首轮破防后不补视野，保持其他部署只改一批侦察命令，对照复击是否兑现。",
+    "harder": "让提前抽调侦察兵增加后方暴露，保留可辨别的第二轮预警。",
+    "easier": "直接交接首轮已破防的局面，保留续攻和回防的取舍。"
+  },
+  "difficulty": {
+    "before": "miss",
+    "repair": "repair",
+    "change_step": 16,
+    "check_step": 19,
+    "cue": "core-citadel@248,484 hp=12765",
+    "entry": [
+      {
+        "name": "批末已看见要塞",
+        "column": 11,
+        "min": 1
+      },
+      {
+        "name": "首次命中已发生",
+        "column": 8,
+        "min": 1
+      }
+    ],
+    "target": [
+      {
+        "name": "限时破堡",
+        "column": 7,
+        "min": 16000
+      },
+      {
+        "name": "破堡期保全重型机",
+        "column": 18,
+        "min": 2
+      }
+    ],
+    "shared": [
+      {
+        "name": "首波歼敌",
+        "column": 14,
+        "min": 3
+      },
+      {
+        "name": "次波歼敌",
+        "column": 15,
+        "min": 4
+      }
+    ],
+    "linked_points": [
+      "damage",
+      "finish",
+      "reserve"
+    ],
+    "link_reason": "移动压近与当前射程内集火改变持续伤害和兵力损耗。防守及通关加分分开报告。"
+  },
+  "steps": 40,
+  "guard_ticks": 1920,
+  "command_budget": 200,
+  "partial_cap": 0.8,
+  "files": {
+    "tests/runtime/build.sha256": "d8c30f3ebea5c47f259b3390b88651b1ce47f1d1842836da6a6867abe7fc66e4",
+    "tests/test.sh": "ac1d7e4e101dae5be26bcea061cb6f9f61a250487add37048b73a463f81cf3ce",
+    "instruction.md": "8394fc2564a6ca1f53851516f9f79997742d1eeebabba98de33284ed527db5b0",
+    "solution/solve.sh": "30b0e2d9ef71e74a672bc09a58093c76a008d411ff6a25246ed3718f0cf7b2ab",
+    "task.toml": "e77ebd7945b70223a95578ccd509895a86241085a14efa77218f5623ad31772d"
+  },
+  "cases": [
+    {
+      "role": "solution",
+      "family": "空中梯队同时接战",
+      "difference": "远程编队南侧部署，先遣队等候后切入，共享视野后两队续击，终局合队回防。",
+      "reward": 1.0,
+      "id": "relay"
+    },
+    {
+      "role": "solution",
+      "family": "前哨先突击，后队独立再攻",
+      "difference": "开局以先遣队削弱外围，接受全队损失，主力独立接战。终局把南方守军分成两层。",
+      "reward": 1.0,
+      "id": "draw"
+    },
+    {
+      "role": "repeat",
+      "of": "relay",
+      "reward": 1.0,
+      "id": "repeat"
+    },
+    {
+      "role": "noop",
+      "reward": 0.0,
+      "id": "idle"
+    },
+    {
+      "role": "baseline",
+      "policy": "开局先遣队直飞并集火，重型机抵达后也直飞并集火，后方按满分解轮防。",
+      "reward": 0.28,
+      "id": "rush"
+    },
+    {
+      "role": "baseline",
+      "policy": "按会合时刻调动两队，所有人直飞目标中心再集火，后方按满分解轮防。",
+      "reward": 0.62,
+      "id": "storm"
+    },
+    {
+      "role": "baseline",
+      "policy": "提供正确的远程阵位和南方轮防，只让重型机自主作战，先遣队始终不动。",
+      "reward": 0.59,
+      "id": "alone"
+    },
+    {
+      "role": "near_miss",
+      "reward": 0.51,
+      "id": "near"
+    },
+    {
+      "role": "contrast",
+      "reward": 0.4,
+      "id": "miss"
+    },
+    {
+      "role": "contrast",
+      "reward": 1.0,
+      "id": "repair"
+    },
+    {
+      "role": "model",
+      "reward": 0.77,
+      "client": "kimi-code",
+      "model": "kimi-k3.1-pro",
+      "id": "kimi-01",
+      "version": "2.10.2"
+    }
+  ],
+  "checks": {
+    "peak_simple": 0.62,
+    "gain_cents": 40,
+    "linked_cents": 33,
+    "pilot": {
+      "model": "kimi-k3.1-pro",
+      "client": "kimi-code",
+      "version": "2.10.2",
+      "profile": "default",
+      "n": 1,
+      "wins": 0,
+      "eligible": 1,
+      "hits": 1,
+      "status": "pilot_only",
+      "scores": [
+        0.77
+      ]
+    }
+  }
+}

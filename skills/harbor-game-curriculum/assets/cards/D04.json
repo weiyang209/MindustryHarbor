@@ -1,0 +1,194 @@
+{
+  "id": "D04",
+  "task": "train_tasks/d04-routing",
+  "status": "approved",
+  "split": "train",
+  "lineage": "peaks-factory-restart",
+  "primary": "C02",
+  "map": "peaks",
+  "ability": "生产依赖链与瓶颈推理",
+  "decision_key": "recover-two-stage-fabrication-before-contact",
+  "decision": "哪些缺口只是重复供料，怎样用有限铍抢在首袭前恢复原料和气路并持续出兵",
+  "distinctive_test": "识别并修复两条不同的多阶段加工依赖，避免把某台设备恢复进度误读成整个链路恢复。已有机动策略在第一台二级单位产出前没有可调用战力。",
+  "observable": "对照现有原料与定向卸载器的筛选项，检查氢气和剩余铍，跟踪加工进度、出厂编号和换线命中",
+  "failure": "生产与有效战力脱节，局部修复后缺少从首件、持续产出到跨线接战的连续核验。",
+  "review": "检查第 8 秒的重复硅接入、铍余量和第 216 秒的交付与实战转化。",
+  "holdout": "与 D03 同为 Peaks，训练内对照。迁移验证应留出新地图、新断点和新的指挥前缀。",
+  "anchors": [
+    "kimi31-pro-01",
+    "kimi31-pro-02",
+    "kimi31-pro-03",
+    "k3-keep",
+    "k3-join",
+    "k2-gather",
+    "force-17"
+  ],
+  "counterexample": "若不看筛选项就能用相同动作解决两组相反的缺料，或守在中心就能拿双线命中，退回重做。",
+  "invariant": "先使实际加工链出厂，再确认其转化为持续有效作战能力。",
+  "chain": [
+    "定位四种输入的实际流向",
+    "验证首件加工和两线交付",
+    "按出厂时点编组接战",
+    "轮换作战并保留战后兵力"
+  ],
+  "limitations": "切片预置电力和氢气源，只测加工依赖与后续调度，不测从采矿开始的全产业链。不能推断训练后的泛化率。",
+  "difficulty_plan": {
+    "pressure": "四条供料与一条输氢管共用七铍。首波出现前必须交付两种新军，库存只允许浪费一铍。",
+    "shortcut": "不查看卸载器直接全铺，或补齐产线后固守原核。",
+    "near_error": "首批给坦克初级厂接了重复硅，剩余一铍能否及时补铍料并赶上首袭。",
+    "harder": "缩短首袭余量或调换库存与管路的断点。",
+    "easier": "延后首袭或保留一条完整链路。"
+  },
+  "difficulty": {
+    "before": "miss",
+    "repair": "repair",
+    "change_step": 2,
+    "check_step": 27,
+    "cue": "tank-fabricator@199,99 progress%=0 efficiency%=0",
+    "entry": [
+      {
+        "name": "开局原核完整",
+        "column": 3,
+        "min": 10000
+      }
+    ],
+    "target": [
+      {
+        "name": "首批坦克",
+        "column": 9,
+        "min": 1
+      },
+      {
+        "name": "持续交付坦克",
+        "column": 11,
+        "min": 3
+      },
+      {
+        "name": "持续交付机甲",
+        "column": 12,
+        "min": 3
+      },
+      {
+        "name": "至少一次实际换线",
+        "column": 14,
+        "min": 1
+      },
+      {
+        "name": "核心最低生命达标",
+        "column": 4,
+        "min": 5500
+      }
+    ],
+    "shared": [
+      {
+        "name": "首批机甲",
+        "column": 10,
+        "min": 1
+      }
+    ],
+    "linked_points": [
+      "first_0",
+      "line_0",
+      "delivery"
+    ],
+    "link_reason": "机甲按期首发，坦克缺铍后的纠偏时点影响首发与中期产出。联合分还需要终局至少三台实际换线。"
+  },
+  "steps": 40,
+  "guard_ticks": 1920,
+  "command_budget": 200,
+  "partial_cap": 0.8,
+  "files": {
+    "tests/runtime/build.sha256": "dd00bdab06e93fc5d766c6b7d2d5f6ab9b638cc297c88bc5edcaf0b1696c0c6e",
+    "tests/test.sh": "ac1d7e4e101dae5be26bcea061cb6f9f61a250487add37048b73a463f81cf3ce",
+    "instruction.md": "d43a5e2d6736892d736f9198e12e49aec0f03206128a5faa84704494debfc571",
+    "solution/solve.sh": "76e410da607bee756ca6e70e0ab9fe7cbe85608e164c9b948be682cc943fb823",
+    "task.toml": "1e09fcf744e8b431ef219da93b64eb43ae19f3ca74d26e4e2addf54c080e8f78"
+  },
+  "cases": [
+    {
+      "role": "solution",
+      "family": "分批复产与整队轮防",
+      "difference": "两批完成物流与气路修复，每波动员全部已出厂的幸存者。",
+      "reward": 1.0,
+      "id": "relay"
+    },
+    {
+      "role": "solution",
+      "family": "即时复产与分兵据守",
+      "difference": "首批并行施工，第二波起留部分兵力在另一线，第三波仍保持分兵。",
+      "reward": 1.0,
+      "id": "split"
+    },
+    {
+      "role": "repeat",
+      "of": "relay",
+      "reward": 1.0,
+      "id": "repeat"
+    },
+    {
+      "role": "noop",
+      "reward": 0.0,
+      "id": "idle"
+    },
+    {
+      "role": "baseline",
+      "policy": "按旧版全覆盖策略给八处物料缺口和两个氢气接口同时下单，沿用整队轮防。",
+      "reward": 0.0,
+      "id": "cover"
+    },
+    {
+      "role": "baseline",
+      "policy": "提供正确开局修复，四轮都集中到核心旁同一位置。",
+      "reward": 0.26,
+      "id": "center"
+    },
+    {
+      "role": "baseline",
+      "policy": "正确修复后派第一批部队固守西线，后续新军自行接战。",
+      "reward": 0.26,
+      "id": "steady"
+    },
+    {
+      "role": "near_miss",
+      "reward": 0.79,
+      "id": "near"
+    },
+    {
+      "role": "contrast",
+      "reward": 0.6,
+      "id": "miss"
+    },
+    {
+      "role": "contrast",
+      "reward": 1.0,
+      "id": "repair"
+    },
+    {
+      "role": "model",
+      "reward": 0.78,
+      "client": "kimi-code",
+      "model": "kimi-k3.1-pro",
+      "id": "kimi-01",
+      "version": "2.10.2"
+    }
+  ],
+  "checks": {
+    "peak_simple": 0.26,
+    "gain_cents": 20,
+    "linked_cents": 15,
+    "pilot": {
+      "model": "kimi-k3.1-pro",
+      "client": "kimi-code",
+      "version": "2.10.2",
+      "profile": "default",
+      "n": 1,
+      "wins": 0,
+      "eligible": 1,
+      "hits": 1,
+      "status": "pilot_only",
+      "scores": [
+        0.78
+      ]
+    }
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "id": "D02",
+  "task": "train_tasks/d02-ridge-passage",
+  "status": "approved",
+  "split": "train",
+  "lineage": "mobilization-east-after",
+  "primary": "C04",
+  "map": "stronghold",
+  "ability": "预测通道暴露时间与有效到达战力",
+  "decision_key": "cross-fire-before-linkup",
+  "decision": "穿越近路、先压制或绕行，同时使增援赶上下一轮进攻",
+  "distinctive_test": "提前判断哪条路线能在接应截止前保留足够战力。D01 的保厂站位不能替代过火力区的路线决策",
+  "observable": "前排血量、地形、已见火力点、后队距离和预警",
+  "failure": "先头队攻破西南堡，后续纵队未能穿过交叉火力建立有效阵地，无法完整撤回参战梯队。",
+  "review": "先头西绕和直取在相同初态下各可破堡、接应、撤回并两次守核。先头队在第 8 秒实际进入不同通道。",
+  "holdout": "同图、同编队、移动拦截队的试次仅作诊断。评估迁移须留出独立地图与未见行军前缀。",
+  "anchors": [
+    "a1-hold",
+    "kimi31-pro-02"
+  ],
+  "counterexample": "原地不动确实少伤亡，但失去接应目标。对调火力方向后检查旧路线是否仍能通吃",
+  "invariant": "保持地形侦察、行军回执、有限火力和第二阶段接应",
+  "chain": [
+    "查明暴露风险",
+    "在绕行、压制和强行通过之间取舍",
+    "用实际位置与损失复核",
+    "在前线完成接应并撤回"
+  ],
+  "limitations": "a1-hold 只证明局部减损，对终局贡献未知",
+  "difficulty_plan": {
+    "pressure": "火力暴露和后援抵达时限同时约束路线，单纯保命会失去会合目标。",
+    "shortcut": "全军直冲最近入口，再测一直等齐才出发。两者均按接应时限与接敌时的存活战力判定。",
+    "near_error": "预先集结后沿旧路通过，发现先头队受损仍让后队继续跟进。只改变后队改道或掩护命令做对照。",
+    "harder": "让后队速度与压制时窗产生冲突，交换火力侧后检查固定路线能否通吃。",
+    "easier": "预先完成供料，保留通行与接应两难，提前一批提供火力线索。"
+  },
+  "difficulty": {
+    "before": "miss",
+    "repair": "repair",
+    "change_step": 2,
+    "check_step": 14,
+    "cue": "visible anthicus@80,298/2700",
+    "entry": [
+      {
+        "name": "首批结束原核生命万分比",
+        "column": 3,
+        "min": 10000
+      },
+      {
+        "name": "敌堡仍在",
+        "column": 8,
+        "min": 1
+      }
+    ],
+    "target": [
+      {
+        "name": "56 秒内同刻站稳的两队人数，分队封顶",
+        "column": 4,
+        "min": 12
+      },
+      {
+        "name": "112 秒撤回有效人数，分队封顶",
+        "column": 20,
+        "min": 12
+      }
+    ],
+    "shared": [
+      {
+        "name": "按时攻破西南堡",
+        "column": 22,
+        "min": 1
+      }
+    ],
+    "linked_points": [
+      "passage",
+      "holding",
+      "withdraw",
+      "rendezvous"
+    ],
+    "link_reason": "同样破堡，核对两队在火力区内的持续战力和按时撤回人数。后续守核与整局奖励不计入该差值。"
+  },
+  "steps": 28,
+  "guard_ticks": 2880,
+  "command_budget": 170,
+  "partial_cap": 0.8,
+  "files": {
+    "tests/runtime/build.sha256": "a251d6ff5f46646966fd43b4005d016d5df0a045e55fe07ffd82e7b58f3da128",
+    "tests/test.sh": "fe9bb6ac7d7f3b4e1e36bf6223c12a36a3efdc943b17057f9bc63b99c41b22e3",
+    "instruction.md": "dc2e8618c3f2ebf579e48c9a4ef94e6b85c549b40a8a53a0a5e7df5526a96906",
+    "solution/solve.sh": "02f3686e8a386839aa175b5e2e4bf8ccfd11f30a721fd24cbc0f77aaf15da122",
+    "task.toml": "bacf7ae6ef63a2e65538e816e16f2d39647d09e5bafecb77687f0e88e0567871"
+  },
+  "cases": [
+    {
+      "role": "solution",
+      "family": "两翼分进",
+      "difference": "先头队向西经狭谷入堡，后队沿东口接战，清除暴露路段后从西侧撤回。",
+      "reward": 1.0,
+      "id": "flank"
+    },
+    {
+      "role": "solution",
+      "family": "先头直取与后队压制",
+      "difference": "先头直接南下，后队在东侧分段压制并向堡内接应。与双翼路线相比，破堡时刻、射击位置及集结顺序均改变。",
+      "reward": 1.0,
+      "id": "breach"
+    },
+    {
+      "role": "repeat",
+      "of": "flank",
+      "reward": 1.0,
+      "id": "repeat"
+    },
+    {
+      "role": "noop",
+      "reward": 0.0,
+      "id": "idle"
+    },
+    {
+      "role": "baseline",
+      "policy": "整队一次直奔堡心，保留强撤回及两次正确的守核部署，排除因不会守核才失分。",
+      "reward": 0.59,
+      "id": "direct"
+    },
+    {
+      "role": "baseline",
+      "policy": "在山口等到 32 秒再全体直扑堡心，第 9 批回核驻防并交卷。",
+      "reward": 0.18,
+      "id": "wait"
+    },
+    {
+      "role": "near_miss",
+      "reward": 0.63,
+      "id": "almost"
+    },
+    {
+      "role": "near_miss",
+      "reward": 0.6,
+      "id": "late"
+    },
+    {
+      "role": "contrast",
+      "reward": 0.49,
+      "id": "miss"
+    },
+    {
+      "role": "contrast",
+      "reward": 1.0,
+      "id": "repair"
+    },
+    {
+      "role": "model",
+      "reward": 0.25,
+      "client": "kimi-code",
+      "model": "kimi-k3.1-pro",
+      "id": "kimi-01",
+      "version": "2.10.2"
+    }
+  ],
+  "checks": {
+    "peak_simple": 0.59,
+    "gain_cents": 31,
+    "linked_cents": 28,
+    "pilot": {
+      "model": "kimi-k3.1-pro",
+      "client": "kimi-code",
+      "version": "2.10.2",
+      "profile": "default",
+      "n": 1,
+      "wins": 0,
+      "eligible": 1,
+      "hits": 0,
+      "status": "pilot_only",
+      "scores": [
+        0.25
+      ]
+    }
+  }
+}
