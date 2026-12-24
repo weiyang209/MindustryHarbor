@@ -1,0 +1,7 @@
+#!/bin/bash
+set -euo pipefail
+cd /srv/hold
+if [[ "$1" != wire ]]; then
+    exec /opt/java/openjdk/bin/java -Xmx64m -cp /opt/hold/classes Broker "$1"
+fi
+exec /opt/java/openjdk/bin/java -XX:+UnlockExperimentalVMOptions -XX:hashCode=3 -XX:ActiveProcessorCount=2 -XX:+DisableAttachMechanism -Duser.home=/srv/hold -Xmx1140m -cp /opt/hold/classes:/opt/hold/server.jar Stronghold "$1" /opt/hold/handoff "$2"

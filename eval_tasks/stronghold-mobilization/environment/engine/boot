@@ -1,0 +1,11 @@
+#!/bin/bash
+set -euo pipefail
+test -r /sys/class/net/lo/flags
+for iface in /sys/class/net/*/flags; do
+    [ "$iface" = /sys/class/net/lo/flags ] && continue
+    flags=$(cat "$iface")
+    test $((flags & 1)) -eq 0
+done
+install -d -m 0755 -o keeper -g keeper /run/stronghold
+test ! -e /srv/hold/result
+exec runuser -u keeper -- /opt/hold/launch serve /srv/hold/result

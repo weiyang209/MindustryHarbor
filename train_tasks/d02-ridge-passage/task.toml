@@ -1,0 +1,33 @@
+schema_version = "1.4"
+artifacts = [{service = "engine", source = "/srv/hold/receipt", destination = "receipt"}]
+[task]
+name = "mindustry/d02-ridge-passage"
+version = "1.0.0"
+description = "Cross two exposed passes, secure a foothold with both columns and extract a fighting reserve before two counterattacks."
+[agent]
+user = "player"
+timeout_sec = 5400
+[environment]
+cpus = 2
+memory_mb = 2048
+storage_mb = 4096
+build_timeout_sec = 900
+[environment.healthcheck]
+command = "test -S /run/stronghold/game.sock"
+interval_sec = 1.0
+timeout_sec = 5.0
+retries = 140
+[verifier]
+environment_mode = "separate"
+user = "root"
+timeout_sec = 480
+[[verifier.collect]]
+service = "engine"
+user = "root"
+command = "/opt/hold/collect"
+timeout_sec = 480
+[verifier.environment]
+cpus = 2
+memory_mb = 2048
+storage_mb = 4096
+build_timeout_sec = 900

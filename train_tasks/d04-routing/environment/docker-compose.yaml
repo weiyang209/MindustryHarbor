@@ -1,0 +1,23 @@
+services:
+  main:
+    build:
+      network: none
+    network_mode: none
+    security_opt:
+      - no-new-privileges=true
+    volumes:
+      - orders:/run/stronghold:ro
+  engine:
+    image: mindustry-routing:5c910345de464ae64b637e783cdc3b83eae5cf1113d80dbf8a1484fc9e49d7ea
+    build:
+      context: ./engine
+      network: none
+    network_mode: none
+    security_opt:
+      - no-new-privileges=true
+    mem_limit: 2g
+    cpus: 2
+    volumes:
+      - orders:/run/stronghold
+volumes:
+  orders: {}

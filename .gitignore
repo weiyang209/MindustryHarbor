@@ -1,0 +1,14 @@
+.DS_Store
+._*
+__pycache__/
+*.pyc
+.venv/
+.env
+*.env
+.env.*
+*.key
+*.pem
+jobs/
+hf-tasks/
+work/
+*.log

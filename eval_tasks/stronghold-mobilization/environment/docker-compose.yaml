@@ -1,0 +1,22 @@
+services:
+  main:
+    build:
+      network: none
+    network_mode: none
+    security_opt:
+      - no-new-privileges=true
+    volumes:
+      - orders:/run/stronghold:ro
+  engine:
+    build:
+      context: ./engine
+      network: none
+    network_mode: none
+    security_opt:
+      - no-new-privileges=true
+    mem_limit: 2g
+    cpus: 2
+    volumes:
+      - orders:/run/stronghold
+volumes:
+  orders: {}

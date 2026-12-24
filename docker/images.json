@@ -1,0 +1,267 @@
+{
+  "platform": "linux/amd64",
+  "registry": "cr.hf.co/wei-1-yang/mindustry-harbor",
+  "images": {
+    "player-v1": {
+      "registry_digest": "sha256:b61b5993809e55e65821ba3015cdcc696b57ef88f1bd4da07971a02eb91f827b",
+      "size_bytes": 99246568
+    },
+    "eval-engine-v1": {
+      "registry_digest": "sha256:5cbc3f498135ee78b5d1c79c2eb84705b0ac543402c86a9c2f6fd1bad58200af",
+      "size_bytes": 118300996,
+      "runtime_manifest_sha256": "3701ef5cbc8a6f179c97823f231d0389209f612465388039fdee55b9dc0aebf1"
+    },
+    "eval-verifier-v1": {
+      "registry_digest": "sha256:ce3d194560a7acb43df46e91df2dbcc3b5ce499c8a7a954a90e67b930db28361",
+      "size_bytes": 118300730,
+      "runtime_manifest_sha256": "3701ef5cbc8a6f179c97823f231d0389209f612465388039fdee55b9dc0aebf1"
+    },
+    "d01-engine-v1": {
+      "registry_digest": "sha256:fcae637a36f0827b8e852cae04a8fa0bc51b71631ca69cf4b2d8f12bfd54217f",
+      "size_bytes": 118215756,
+      "runtime_manifest_sha256": "fb150964e3f7c6b0e3fd99130733a6e68411ef0b06af9819c1a93dce4ebb6ed7"
+    },
+    "d01-verifier-v1": {
+      "registry_digest": "sha256:475860149aaaacc4de33752430704cd1206d963095ee48cf23a2c6a5607f1f01",
+      "size_bytes": 118215498,
+      "runtime_manifest_sha256": "fb150964e3f7c6b0e3fd99130733a6e68411ef0b06af9819c1a93dce4ebb6ed7"
+    },
+    "d02-engine-v1": {
+      "registry_digest": "sha256:82b5d7db67b7b8d8baef208ba28285687a3ef28ce6a398478b1b6b335b0eb145",
+      "size_bytes": 118212400,
+      "runtime_manifest_sha256": "a251d6ff5f46646966fd43b4005d016d5df0a045e55fe07ffd82e7b58f3da128"
+    },
+    "d02-verifier-v1": {
+      "registry_digest": "sha256:1448144a5e9e0ad5bebf53217a5af12eb9ede04bda4f57581885cc32c63b155d",
+      "size_bytes": 118212148,
+      "runtime_manifest_sha256": "a251d6ff5f46646966fd43b4005d016d5df0a045e55fe07ffd82e7b58f3da128"
+    },
+    "d03-engine-v1": {
+      "registry_digest": "sha256:1f986668635d5507ede817b47fa0f4e29f942d12c7170aa678d87df9eda8d3b2",
+      "size_bytes": 118208930,
+      "runtime_manifest_sha256": "33a83597afff235c39b1e6efc13f500f2994786e4ae3f9404364731af0123cb2"
+    },
+    "d03-verifier-v1": {
+      "registry_digest": "sha256:14da6d2e003a8470036b0476cf8a912930ca0dca2acc47b0b641048ea84f4c09",
+      "size_bytes": 118208678,
+      "runtime_manifest_sha256": "33a83597afff235c39b1e6efc13f500f2994786e4ae3f9404364731af0123cb2"
+    },
+    "d04-engine-v1": {
+      "registry_digest": "sha256:146a1b04c5bb148a82856e2bc251d4a216bffe697739b0166804d73bb10c5b73",
+      "size_bytes": 118208730,
+      "runtime_manifest_sha256": "dd00bdab06e93fc5d766c6b7d2d5f6ab9b638cc297c88bc5edcaf0b1696c0c6e"
+    },
+    "d04-verifier-v1": {
+      "registry_digest": "sha256:7f8a99d6ca83d355223aa20ced863f2f5dc0aaf1c6ea8bca037d3726df29bdc0",
+      "size_bytes": 118208477,
+      "runtime_manifest_sha256": "dd00bdab06e93fc5d766c6b7d2d5f6ab9b638cc297c88bc5edcaf0b1696c0c6e"
+    },
+    "d05-engine-v1": {
+      "registry_digest": "sha256:3afd6fab5de2244d6e87e418a5e3fca3b9bbf2d6ff144d4b0b4aaa1f238d53c2",
+      "size_bytes": 118208880,
+      "runtime_manifest_sha256": "d8c30f3ebea5c47f259b3390b88651b1ce47f1d1842836da6a6867abe7fc66e4"
+    },
+    "d05-verifier-v1": {
+      "registry_digest": "sha256:eefb03bd6abfc92a59618fa8c8c2c3835e8ab46ac56c08e951b598e6275972be",
+      "size_bytes": 118208625,
+      "runtime_manifest_sha256": "d8c30f3ebea5c47f259b3390b88651b1ce47f1d1842836da6a6867abe7fc66e4"
+    },
+    "d06-engine-v1": {
+      "registry_digest": "sha256:e4bfae6211cc10d1b68ef29d9c429912b9fe338dec5dc42c0e16bab92f5b6c83",
+      "size_bytes": 118208857,
+      "runtime_manifest_sha256": "7e1db447d6adb0cc76aa2f902bfb1ddfe6a1fcf8d1be2412d5aaa6bfa85f7317"
+    },
+    "d06-verifier-v1": {
+      "registry_digest": "sha256:c5f1fa2e3077eb30392c7ba8c6b466b5a365eade4a751fff39cd98cb30ecb359",
+      "size_bytes": 118208598,
+      "runtime_manifest_sha256": "7e1db447d6adb0cc76aa2f902bfb1ddfe6a1fcf8d1be2412d5aaa6bfa85f7317"
+    },
+    "d07-engine-v1": {
+      "registry_digest": "sha256:4b07a146181ad94fc0e1d1ed173f97b4668f20fbb06836ba0093cda0805de53c",
+      "size_bytes": 118209992,
+      "runtime_manifest_sha256": "015306204c2f32e0028d2224243d52e2f6279711535c69094bec14c6c3e63788"
+    },
+    "d07-verifier-v1": {
+      "registry_digest": "sha256:9400d38c129f16f0a201808095a3a4d3a42b09ca728fc00f655be6fc61d3784e",
+      "size_bytes": 118209733,
+      "runtime_manifest_sha256": "015306204c2f32e0028d2224243d52e2f6279711535c69094bec14c6c3e63788"
+    },
+    "d08-engine-v1": {
+      "registry_digest": "sha256:7afa7cbcc6e5b6cc9d856aa7a16175103fd4e36bdb06aab959be65796007be17",
+      "size_bytes": 118208421,
+      "runtime_manifest_sha256": "0a8786edd85b334dd0fe810b8d61ae4b2e75ddc7c73c9ce2e3901e76b822fff2"
+    },
+    "d08-verifier-v1": {
+      "registry_digest": "sha256:551b9adad5080a148aa8d82518f2f1bf502e16260dae69a6a69ed024909a8d90",
+      "size_bytes": 118208161,
+      "runtime_manifest_sha256": "0a8786edd85b334dd0fe810b8d61ae4b2e75ddc7c73c9ce2e3901e76b822fff2"
+    },
+    "d09-engine-v1": {
+      "registry_digest": "sha256:0f9106fc63c5bee6d346d86d0282e31f6d173511d5280c54acdf4fa2743473ec",
+      "size_bytes": 118210993,
+      "runtime_manifest_sha256": "08505881781087c013f6afd167dfb72d594fa50db4e34fee93b08d887a7139c8"
+    },
+    "d09-verifier-v1": {
+      "registry_digest": "sha256:91a7ffeda8e3fc7d487d792679ba3fe56a3128cf93473edd8f23d90aff082dd2",
+      "size_bytes": 118210743,
+      "runtime_manifest_sha256": "08505881781087c013f6afd167dfb72d594fa50db4e34fee93b08d887a7139c8"
+    },
+    "d10-engine-v1": {
+      "registry_digest": "sha256:0682886f113c27a6d65cce91a79a3e1a712a41fb2ae2f249894b43e96f6ba25d",
+      "size_bytes": 118208609,
+      "runtime_manifest_sha256": "c52f2d609a025b941cdc712c88703ca71660b9bcd7300341fac929917b262119"
+    },
+    "d10-verifier-v1": {
+      "registry_digest": "sha256:4940a4822fc9cd7da13a5778f64b8a3af2c422aa0f8cbbded3cbd0580fc476ab",
+      "size_bytes": 118208348,
+      "runtime_manifest_sha256": "c52f2d609a025b941cdc712c88703ca71660b9bcd7300341fac929917b262119"
+    }
+  },
+  "tasks": {
+    "eval_tasks/stronghold-mobilization": {
+      "player": "player-v1",
+      "engine": "eval-engine-v1",
+      "verifier": "eval-verifier-v1"
+    },
+    "train_tasks/d01-countermarch": {
+      "player": "player-v1",
+      "engine": "d01-engine-v1",
+      "verifier": "d01-verifier-v1"
+    },
+    "train_tasks/d02-ridge-passage": {
+      "player": "player-v1",
+      "engine": "d02-engine-v1",
+      "verifier": "d02-verifier-v1"
+    },
+    "train_tasks/d03-reserve-long": {
+      "player": "player-v1",
+      "engine": "d03-engine-v1",
+      "verifier": "d03-verifier-v1"
+    },
+    "train_tasks/d04-routing": {
+      "player": "player-v1",
+      "engine": "d04-engine-v1",
+      "verifier": "d04-verifier-v1"
+    },
+    "train_tasks/d05-contact": {
+      "player": "player-v1",
+      "engine": "d05-engine-v1",
+      "verifier": "d05-verifier-v1"
+    },
+    "train_tasks/d06-pincer": {
+      "player": "player-v1",
+      "engine": "d06-engine-v1",
+      "verifier": "d06-verifier-v1"
+    },
+    "train_tasks/d07-airlift": {
+      "player": "player-v1",
+      "engine": "d07-engine-v1",
+      "verifier": "d07-verifier-v1"
+    },
+    "train_tasks/d08-scout": {
+      "player": "player-v1",
+      "engine": "d08-engine-v1",
+      "verifier": "d08-verifier-v1"
+    },
+    "train_tasks/d09-counterstrike": {
+      "player": "player-v1",
+      "engine": "d09-engine-v1",
+      "verifier": "d09-verifier-v1"
+    },
+    "train_tasks/d10-signals": {
+      "player": "player-v1",
+      "engine": "d10-engine-v1",
+      "verifier": "d10-verifier-v1"
+    }
+  },
+  "inputs": {
+    "eval_tasks/stronghold-mobilization": {
+      "instruction.md": "fd33546d175bcff0897d1d16b868c034e1737d7be3ad6981f74c54b76971c191",
+      "solution/solve.sh": "52c7a2a89acff3195f70c8659055b956ce58967000b28398ad3fb4933dfbdc7b",
+      "tests/test.sh": "21c4b04d94ba6ebe336bd41077474dc17774239b08bd5a50729df026005d068f",
+      "task.toml": "f929b01434065155c326b5a11bb12764141707938e73b03056217711962d6d8a",
+      "environment/docker-compose.yaml": "4158b7f2ae6d4ea873848bc7d0ff47c22e31b7dcf1066c658ec882fe8d4366ee",
+      "tests/docker-compose.yaml": "d292cda5dafaf82fb33620447652d569c9c70f2c2d44c2253c18e89e552b4514"
+    },
+    "train_tasks/d01-countermarch": {
+      "instruction.md": "60f32d14e4870e3fd44ad6750e865ff9d21f44bce33480bf7567c64fcbf1ce5c",
+      "solution/solve.sh": "b6a6cd5a9e33bf2e07413ff29027f90273d7297b435208b5fb129c166eb73dac",
+      "tests/test.sh": "fe9bb6ac7d7f3b4e1e36bf6223c12a36a3efdc943b17057f9bc63b99c41b22e3",
+      "task.toml": "f5d84765f3ae61f07211d4a5124d541a4590321680cc0b09131572637374f30c",
+      "environment/docker-compose.yaml": "7cf22cf379c94342aba8a0f68a4cdaffbb12f776b264f3c9fef8816dcefd94a7",
+      "tests/docker-compose.yaml": "d292cda5dafaf82fb33620447652d569c9c70f2c2d44c2253c18e89e552b4514"
+    },
+    "train_tasks/d02-ridge-passage": {
+      "instruction.md": "dc2e8618c3f2ebf579e48c9a4ef94e6b85c549b40a8a53a0a5e7df5526a96906",
+      "solution/solve.sh": "02f3686e8a386839aa175b5e2e4bf8ccfd11f30a721fd24cbc0f77aaf15da122",
+      "tests/test.sh": "fe9bb6ac7d7f3b4e1e36bf6223c12a36a3efdc943b17057f9bc63b99c41b22e3",
+      "task.toml": "bacf7ae6ef63a2e65538e816e16f2d39647d09e5bafecb77687f0e88e0567871",
+      "environment/docker-compose.yaml": "edf338fe7153e06c50d051df864f079f65dec122e77b233d9f2d669b295dcdf6",
+      "tests/docker-compose.yaml": "d292cda5dafaf82fb33620447652d569c9c70f2c2d44c2253c18e89e552b4514"
+    },
+    "train_tasks/d03-reserve-long": {
+      "instruction.md": "f335779b79fd60f03142b8e9fd086bf438eec2efc3cad605d0516340d952046e",
+      "solution/solve.sh": "77e1d3b0a33a2c9c4f647b0c623285e833cfdde58abd6b293013717c8afa5e68",
+      "tests/test.sh": "ac1d7e4e101dae5be26bcea061cb6f9f61a250487add37048b73a463f81cf3ce",
+      "task.toml": "598da360ae492c47889407ec18bdd3256f807a36bb733b188faabf6f3ea18774",
+      "environment/docker-compose.yaml": "788f74cca76610687ce43b8f8be02292fefeefcd70d98803f80e4bd3d47c4270",
+      "tests/docker-compose.yaml": "d292cda5dafaf82fb33620447652d569c9c70f2c2d44c2253c18e89e552b4514"
+    },
+    "train_tasks/d04-routing": {
+      "instruction.md": "d43a5e2d6736892d736f9198e12e49aec0f03206128a5faa84704494debfc571",
+      "solution/solve.sh": "76e410da607bee756ca6e70e0ab9fe7cbe85608e164c9b948be682cc943fb823",
+      "tests/test.sh": "ac1d7e4e101dae5be26bcea061cb6f9f61a250487add37048b73a463f81cf3ce",
+      "task.toml": "1e09fcf744e8b431ef219da93b64eb43ae19f3ca74d26e4e2addf54c080e8f78",
+      "environment/docker-compose.yaml": "536577b718b4c702d6a58a750a5b97be36de8f4119a7b63bd2d9f4ba483661d2",
+      "tests/docker-compose.yaml": "d292cda5dafaf82fb33620447652d569c9c70f2c2d44c2253c18e89e552b4514"
+    },
+    "train_tasks/d05-contact": {
+      "instruction.md": "8394fc2564a6ca1f53851516f9f79997742d1eeebabba98de33284ed527db5b0",
+      "solution/solve.sh": "30b0e2d9ef71e74a672bc09a58093c76a008d411ff6a25246ed3718f0cf7b2ab",
+      "tests/test.sh": "ac1d7e4e101dae5be26bcea061cb6f9f61a250487add37048b73a463f81cf3ce",
+      "task.toml": "e77ebd7945b70223a95578ccd509895a86241085a14efa77218f5623ad31772d",
+      "environment/docker-compose.yaml": "dafb762c7d4e44fe605c482b090f5460f980d59782f96f837a06907daecc20b9",
+      "tests/docker-compose.yaml": "d292cda5dafaf82fb33620447652d569c9c70f2c2d44c2253c18e89e552b4514"
+    },
+    "train_tasks/d06-pincer": {
+      "instruction.md": "3b29ad77c9f88e489f7b79df15f499ff953d5c0cd55147b1ec9e99fd410734e3",
+      "solution/solve.sh": "c567f0d639cb3f794147fdcef60a17f59d1cb4937135a8d9092d04c241f8f9f0",
+      "tests/test.sh": "56c5d1038db2271c2a9b61f9c702fbdbca8ed23ff9607d4960e9524f0bebc41f",
+      "task.toml": "72483409821ea997d4dec8253a064dfb08fadb23ae4a86a71b393e77d9e706b9",
+      "environment/docker-compose.yaml": "5146a7d50cd6b4322543894e3b27fb187562443b41721738acc7f7dbba30ba05",
+      "tests/docker-compose.yaml": "d292cda5dafaf82fb33620447652d569c9c70f2c2d44c2253c18e89e552b4514"
+    },
+    "train_tasks/d07-airlift": {
+      "instruction.md": "95ecd3a48d9b94d5e194e6661e7f2b64fd36e2b103449f0ba6e76b07a2625351",
+      "solution/solve.sh": "1907b7e2356b4b8b3c92818ffc4d394446d22175fc8e83401bec48c272ab518e",
+      "tests/test.sh": "87c199a97e1462482ae53898f76dd22ad2b1dacd7045d3f6871283e173201c8b",
+      "task.toml": "f75970b83066e74cea8170dc9f892b3a4fc86526166c346a2c7a6d1bd3da4d0e",
+      "environment/docker-compose.yaml": "b454d0e207cf5d07d45b3b9a8593d63ea8593edc69a5c19663000590129c7465",
+      "tests/docker-compose.yaml": "d292cda5dafaf82fb33620447652d569c9c70f2c2d44c2253c18e89e552b4514"
+    },
+    "train_tasks/d08-scout": {
+      "instruction.md": "d2e4fa2b4b81f15a6fae7a471974e02c081f8d7f2f51328b26721ba199b7d939",
+      "solution/solve.sh": "0d458007834553ca84e3159e0f33db4472dd1ddaa244c56ff92daf5d52574514",
+      "tests/test.sh": "af89721ea450c9b3575774c0ebac4af3e3c4057c74c4eb7ab4816816975d07ed",
+      "task.toml": "430fedd09f016120182f2a305c06b9abd48ab73d2a334a460c02a48f9c8283f4",
+      "environment/docker-compose.yaml": "c7f94c1d3ba284f7b40fa50402f91782bbf231c1e26a17fa8bb6972662c32037",
+      "tests/docker-compose.yaml": "d292cda5dafaf82fb33620447652d569c9c70f2c2d44c2253c18e89e552b4514"
+    },
+    "train_tasks/d09-counterstrike": {
+      "instruction.md": "c0ccfea1082da15015f386c94e62674df62b59d0c275bd1b69049e5f10225395",
+      "solution/solve.sh": "262f86ceea270a2d11ae350ecd4d993a88529eb27ba2c3bb8d3a7ba5ecd20698",
+      "tests/test.sh": "d6a9b7597c2d5adb4febcf44c02af3271be1a0193a371e28b19645b223d244be",
+      "task.toml": "e801bc548617f70fc5887c7ee77b25cfbf80460916f09ebf05e6ee8a8ba036bc",
+      "environment/docker-compose.yaml": "7bf4cbe3b6f4254bbc8e5649754788d7d38651632eea4251add0e78b6d0bca6f",
+      "tests/docker-compose.yaml": "d292cda5dafaf82fb33620447652d569c9c70f2c2d44c2253c18e89e552b4514"
+    },
+    "train_tasks/d10-signals": {
+      "instruction.md": "c59f7e3a45e37fcb373371f476b39148a74f5db970b893da6ac72f58c373559b",
+      "solution/solve.sh": "59e1adeaae3f465a0301cd4191a03de3000cb207116682d033153dc34e5a3e72",
+      "tests/test.sh": "56c5d1038db2271c2a9b61f9c702fbdbca8ed23ff9607d4960e9524f0bebc41f",
+      "task.toml": "428baafcdca2bf8c8995b3769d8f6bb3d1772e17216fb06daf779ff6fdcf2232",
+      "environment/docker-compose.yaml": "a25cf81d872cfaf8dd00c62d0caf4a457aec98e9abb05ef4495b7209cf85717a",
+      "tests/docker-compose.yaml": "d292cda5dafaf82fb33620447652d569c9c70f2c2d44c2253c18e89e552b4514"
+    }
+  }
+}

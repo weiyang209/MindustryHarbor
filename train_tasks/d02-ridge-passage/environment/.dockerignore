@@ -1,0 +1,9 @@
+*
+!Dockerfile
+!game
+!client/
+!client/**
+
+!docker-compose.yaml
+!engine/
+!engine/**

@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /opt/java/openjdk/bin/java -XX:TieredStopAtLevel=1 -Xmx64m -cp /opt/player Client "$@"

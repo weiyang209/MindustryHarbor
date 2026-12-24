@@ -1,0 +1,19 @@
+#!/bin/bash
+set -euo pipefail
+test "$(id -u)" = 0
+test -r /sys/class/net/lo/flags
+for iface in /sys/class/net/*/flags; do
+    [ "$iface" = /sys/class/net/lo/flags ] && continue
+    flags=$(cat "$iface")
+    test $((flags & 1)) -eq 0
+done
+cd /srv/hold
+test ! -e receipt
+umask 077
+/opt/java/openjdk/bin/java -Xmx64m -cp /opt/hold/classes Client submit > sealed
+cmp sealed result/final
+mkdir preparing
+cp result/{commands,frames,states,final} /opt/hold/build.sha256 preparing/
+cat /proc/sys/kernel/hostname > preparing/engine-host
+(cd preparing && sha256sum commands frames states final build.sha256 engine-host > manifest)
+mv -T preparing receipt
