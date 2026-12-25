@@ -2,7 +2,7 @@
 
 在一张有战争迷雾的地图上，怎样让后方新造出的部队及时赶到第二座敌堡？这套长程 Agent 评测把侦察、生产、调兵与防守放在同一条游戏时间线上。一次调度失误可能在几分钟后才显出代价。
 
-[技术报告（PDF，22 页）](MindustryHarbor-Technical-Report.pdf) · [评测题面](eval_tasks/stronghold-mobilization/instruction.md) · [九局轨迹与视频](rollouts/README.md) · [十道训练题](#训练题) · [RL 数据管线](skills/harbor-game-curriculum/) · [公开 Docker 镜像](https://huggingface.co/containers/wei-1-yang/mindustry-harbor) · [镜像使用说明](docker/README.md) · [源码与许可](THIRD_PARTY/README.md)
+[技术报告](MindustryHarbor-Technical-Report.pdf) · [评测题面](eval_tasks/stronghold-mobilization/instruction.md) · [九局轨迹与视频](rollouts/README.md) · [十道训练题](#训练题) · [RL 数据管线](skills/harbor-game-curriculum/) · [公开 Docker 镜像](https://huggingface.co/containers/wei-1-yang/mindustry-harbor) · [镜像使用说明](docker/README.md) · [源码与许可](THIRD_PARTY/README.md)
 
 | 游戏引擎 | 评测框架 | 环境 | 观测 | 判分 |
 |---|---|---|---|---|
